@@ -1,5 +1,5 @@
 {
-  "scan_time": "2026-11-29T15:44:30.387231",
+  "scan_time": "2026-12-01T15:44:44.894952",
   "total_scanned": 32,
   "valid_data": 32,
   "data_error": false,
@@ -15,52 +15,108 @@
         "technical": 1
       },
       "vote_notes": {
-        "fundamental": "PER 39.6｜偏貴(不否決)｜PBR 46.49",
+        "fundamental": "PER 38.9｜偏貴(不否決)｜PBR 45.90",
         "chip": "美股無台股法人",
-        "technical": "站上MA20+MA60（多頭排列）｜量比0.45x量縮"
+        "technical": "站上MA20+MA60（多頭排列）"
       },
       "weighted": 50.0,
-      "final_score": 56.7,
-      "strategy_score": 4,
+      "final_score": 50.0,
+      "strategy_score": 3,
       "signals": [
         "扣抵有利",
         "趨勢線",
-        "雙線GC+VCP",
-        "MACD+KD金叉"
+        "雙線GC+VCP"
       ],
       "action": "買進",
       "action_color": "#16a34a",
-      "price": 358.54,
-      "rsi": 66.3,
-      "vol_ratio": 0.45,
-      "chg_pct": 0.83,
-      "ma20": 349.04,
+      "price": 354.0,
+      "rsi": 53.8,
+      "vol_ratio": 1.24,
+      "chg_pct": -1.27,
+      "ma20": 349.52,
       "support": 331.65,
-      "chg5": 2.7,
+      "chg5": 3.3,
       "chg20": 2.8,
       "above_ma20": true,
-      "pe": 39.6,
-      "buy_price": 349.04,
+      "pe": 38.9,
+      "buy_price": 349.52,
       "stop_suggest": 325.02,
       "tf_scores": {
         "short": {
           "weighted": 80.0,
-          "final_score": 74.7,
+          "final_score": 68.0,
           "action": "強力買進",
           "action_color": "#16a34a",
-          "buy_price": 349.04,
+          "buy_price": 349.52,
           "stop_suggest": 325.02
         },
         "medium": {
           "weighted": 50.0,
-          "final_score": 56.7,
+          "final_score": 50.0,
           "action": "買進",
           "action_color": "#16a34a",
-          "buy_price": 349.04,
+          "buy_price": 349.52,
           "stop_suggest": 325.02
         }
       },
       "earnings_date": "2027-01-29"
+    },
+    {
+      "stock_id": "AMZN",
+      "name": "亞馬遜",
+      "sector": "科技巨頭",
+      "market": "US",
+      "votes": {
+        "fundamental": 0,
+        "chip": 0,
+        "technical": 1
+      },
+      "vote_notes": {
+        "fundamental": "PER 21.3｜中性｜PBR 4.56",
+        "chip": "美股無台股法人",
+        "technical": "站上MA20+MA60（多頭排列）"
+      },
+      "weighted": 50.0,
+      "final_score": 50.0,
+      "strategy_score": 3,
+      "signals": [
+        "扣抵有利",
+        "趨勢線",
+        "雙線GC+VCP"
+      ],
+      "action": "買進",
+      "action_color": "#16a34a",
+      "price": 258.74,
+      "rsi": 45.1,
+      "vol_ratio": 0.92,
+      "chg_pct": 1.82,
+      "ma20": 258.62,
+      "support": 244.43,
+      "chg5": 4.8,
+      "chg20": 7.7,
+      "above_ma20": true,
+      "pe": 21.3,
+      "buy_price": 258.62,
+      "stop_suggest": 239.54,
+      "tf_scores": {
+        "short": {
+          "weighted": 80.0,
+          "final_score": 68.0,
+          "action": "強力買進",
+          "action_color": "#16a34a",
+          "buy_price": 258.62,
+          "stop_suggest": 239.54
+        },
+        "medium": {
+          "weighted": 50.0,
+          "final_score": 50.0,
+          "action": "買進",
+          "action_color": "#16a34a",
+          "buy_price": 258.62,
+          "stop_suggest": 239.54
+        }
+      },
+      "earnings_date": "2027-02-05"
     },
     {
       "stock_id": "TSLA",
@@ -73,56 +129,56 @@
         "technical": 1
       },
       "vote_notes": {
-        "fundamental": "PER 416.7｜偏貴(不否決)｜PBR 17.71",
+        "fundamental": "PER 454.6｜偏貴(不否決)｜PBR 18.32",
         "chip": "美股無台股法人",
-        "technical": "站上MA20+MA60（多頭排列）｜量比0.74x量縮"
+        "technical": "站上MA20+MA60（多頭排列）"
       },
       "weighted": 50.0,
       "final_score": 50.0,
       "strategy_score": 3,
       "signals": [
+        "扣抵有利",
         "趨勢線",
-        "雙線GC+VCP",
-        "MACD+KD金叉"
+        "雙線GC+VCP"
       ],
       "action": "買進",
       "action_color": "#16a34a",
-      "price": 400.0,
-      "rsi": 62.8,
-      "vol_ratio": 0.74,
-      "chg_pct": 5.22,
-      "ma20": 381.98,
+      "price": 413.73,
+      "rsi": 61.3,
+      "vol_ratio": 1.29,
+      "chg_pct": 3.43,
+      "ma20": 382.68,
       "support": 343.69,
-      "chg5": 6.8,
-      "chg20": -0.8,
+      "chg5": 19.6,
+      "chg20": 3.5,
       "above_ma20": true,
-      "pe": 416.7,
-      "buy_price": 381.98,
-      "stop_suggest": 351.42,
+      "pe": 454.6,
+      "buy_price": 382.68,
+      "stop_suggest": 352.07,
       "tf_scores": {
         "short": {
           "weighted": 80.0,
           "final_score": 68.0,
           "action": "強力買進",
           "action_color": "#16a34a",
-          "buy_price": 381.98,
-          "stop_suggest": 351.42
+          "buy_price": 382.68,
+          "stop_suggest": 352.07
         },
         "medium": {
           "weighted": 50.0,
           "final_score": 50.0,
           "action": "買進",
           "action_color": "#16a34a",
-          "buy_price": 381.98,
-          "stop_suggest": 351.42
+          "buy_price": 382.68,
+          "stop_suggest": 352.07
         }
       },
       "earnings_date": "2027-01-28"
     },
     {
-      "stock_id": "QCOM",
-      "name": "高通",
-      "sector": "半導體設備/IDM",
+      "stock_id": "NET",
+      "name": "Cloudflare",
+      "sector": "軟體/雲端",
       "market": "US",
       "votes": {
         "fundamental": 0,
@@ -130,9 +186,65 @@
         "technical": 1
       },
       "vote_notes": {
-        "fundamental": "PER 13.3｜中性｜PBR 6.32",
+        "fundamental": "PER 178.0｜偏貴(不否決)｜PBR 81.13",
         "chip": "美股無台股法人",
-        "technical": "站上MA20+MA60（多頭排列）｜量比0.62x量縮"
+        "technical": "站上MA20+MA60（多頭排列）｜量比1.5x放量"
+      },
+      "weighted": 50.0,
+      "final_score": 43.3,
+      "strategy_score": 2,
+      "signals": [
+        "Breakout突破",
+        "扣抵有利"
+      ],
+      "action": "中性偏多觀望",
+      "action_color": "#84cc16",
+      "price": 331.75,
+      "rsi": 60.6,
+      "vol_ratio": 1.5,
+      "chg_pct": 11.78,
+      "ma20": 290.28,
+      "support": 244.51,
+      "chg5": 20.7,
+      "chg20": 18.2,
+      "above_ma20": true,
+      "pe": 178.0,
+      "buy_price": 331.75,
+      "stop_suggest": 305.21,
+      "tf_scores": {
+        "short": {
+          "weighted": 80.0,
+          "final_score": 61.3,
+          "action": "強力買進",
+          "action_color": "#16a34a",
+          "buy_price": 331.75,
+          "stop_suggest": 305.21
+        },
+        "medium": {
+          "weighted": 50.0,
+          "final_score": 43.3,
+          "action": "中性偏多觀望",
+          "action_color": "#84cc16",
+          "buy_price": 331.75,
+          "stop_suggest": 305.21
+        }
+      },
+      "earnings_date": "2027-02-10"
+    },
+    {
+      "stock_id": "ON",
+      "name": "安森美",
+      "sector": "半導體設備/IDM",
+      "market": "US",
+      "votes": {
+        "fundamental": 1,
+        "chip": 0,
+        "technical": 0
+      },
+      "vote_notes": {
+        "fundamental": "四維89分(A 體質優)｜強成長 YoY+37%｜毛利42.8%｜ROE8.3%",
+        "chip": "美股無台股法人",
+        "technical": "站上MA20但未站MA60（中性偏多）"
       },
       "weighted": 50.0,
       "final_score": 30.0,
@@ -140,34 +252,89 @@
       "signals": [],
       "action": "觀察候選",
       "action_color": "#f59e0b",
-      "price": 179.27,
-      "rsi": 59.4,
-      "vol_ratio": 0.62,
-      "chg_pct": 6.29,
-      "ma20": 167.15,
-      "support": 149.94,
-      "chg5": 10.7,
-      "chg20": -3.3,
+      "price": 68.29,
+      "rsi": 48.9,
+      "vol_ratio": 0.89,
+      "chg_pct": 3.09,
+      "ma20": 67.6,
+      "support": 60.84,
+      "chg5": 12.2,
+      "chg20": -4.7,
       "above_ma20": true,
-      "pe": 13.3,
-      "buy_price": 170.31,
-      "stop_suggest": 156.69,
+      "pe": null,
+      "buy_price": 67.6,
+      "stop_suggest": 62.19,
       "tf_scores": {
         "short": {
-          "weighted": 80.0,
-          "final_score": 48.0,
-          "action": "觀察候選",
-          "action_color": "#f59e0b",
-          "buy_price": 170.31,
-          "stop_suggest": 156.69
+          "weighted": 20.0,
+          "final_score": 12.0,
+          "action": "中性觀望",
+          "action_color": "#888",
+          "buy_price": null,
+          "stop_suggest": null
         },
         "medium": {
           "weighted": 50.0,
           "final_score": 30.0,
           "action": "觀察候選",
           "action_color": "#f59e0b",
-          "buy_price": 170.31,
-          "stop_suggest": 156.69
+          "buy_price": 67.6,
+          "stop_suggest": 62.19
+        }
+      },
+      "earnings_date": "2027-02-08"
+    },
+    {
+      "stock_id": "GOOGL",
+      "name": "Alphabet",
+      "sector": "科技巨頭",
+      "market": "US",
+      "votes": {
+        "fundamental": 0,
+        "chip": 0,
+        "technical": 0
+      },
+      "vote_notes": {
+        "fundamental": "PER 15.4｜中性｜PBR 5.50",
+        "chip": "美股無台股法人",
+        "technical": "站上MA20但未站MA60（中性偏多）｜量比1.77x放量"
+      },
+      "weighted": 0.0,
+      "final_score": 6.7,
+      "strategy_score": 1,
+      "signals": [
+        "扣抵有利"
+      ],
+      "action": "中性觀望",
+      "action_color": "#888",
+      "price": 295.16,
+      "rsi": 53.6,
+      "vol_ratio": 1.77,
+      "chg_pct": 7.35,
+      "ma20": 283.37,
+      "support": 265.29,
+      "chg5": 11.3,
+      "chg20": 5.5,
+      "above_ma20": true,
+      "pe": 15.4,
+      "buy_price": null,
+      "stop_suggest": null,
+      "tf_scores": {
+        "short": {
+          "weighted": 0.0,
+          "final_score": 6.7,
+          "action": "中性觀望",
+          "action_color": "#888",
+          "buy_price": null,
+          "stop_suggest": null
+        },
+        "medium": {
+          "weighted": 0.0,
+          "final_score": 6.7,
+          "action": "中性觀望",
+          "action_color": "#888",
+          "buy_price": null,
+          "stop_suggest": null
         }
       },
       "earnings_date": "2027-02-04"
@@ -183,35 +350,34 @@
         "technical": 0
       },
       "vote_notes": {
-        "fundamental": "PER 20.8｜中性｜PBR 5.90",
+        "fundamental": "PER 21.6｜中性｜PBR 5.94",
         "chip": "美股無台股法人",
-        "technical": "站上MA20但未站MA60（中性偏多）｜量比0.64x量縮"
+        "technical": "站上MA20但未站MA60（中性偏多）"
       },
       "weighted": 0.0,
-      "final_score": 13.3,
-      "strategy_score": 2,
+      "final_score": 6.7,
+      "strategy_score": 1,
       "signals": [
-        "扣抵有利",
-        "MACD+KD金叉"
+        "扣抵有利"
       ],
       "action": "中性觀望",
       "action_color": "#888",
-      "price": 628.96,
-      "rsi": 54.1,
-      "vol_ratio": 0.64,
-      "chg_pct": 3.13,
-      "ma20": 615.49,
+      "price": 633.47,
+      "rsi": 48.1,
+      "vol_ratio": 1.14,
+      "chg_pct": 0.72,
+      "ma20": 616.41,
       "support": 560.84,
-      "chg5": 5.5,
-      "chg20": 0.7,
+      "chg5": 13.0,
+      "chg20": 3.0,
       "above_ma20": true,
-      "pe": 20.8,
+      "pe": 21.6,
       "buy_price": null,
       "stop_suggest": null,
       "tf_scores": {
         "short": {
           "weighted": 0.0,
-          "final_score": 13.3,
+          "final_score": 6.7,
           "action": "中性觀望",
           "action_color": "#888",
           "buy_price": null,
@@ -219,7 +385,7 @@
         },
         "medium": {
           "weighted": 0.0,
-          "final_score": 13.3,
+          "final_score": 6.7,
           "action": "中性觀望",
           "action_color": "#888",
           "buy_price": null,
@@ -227,6 +393,116 @@
         }
       },
       "earnings_date": "2027-01-28"
+    },
+    {
+      "stock_id": "SNOW",
+      "name": "Snowflake",
+      "sector": "軟體/雲端",
+      "market": "US",
+      "votes": {
+        "fundamental": 0,
+        "chip": 0,
+        "technical": 0
+      },
+      "vote_notes": {
+        "fundamental": "PER 94.2｜偏貴(不否決)｜PBR 47.75",
+        "chip": "美股無台股法人",
+        "technical": "站上MA20但未站MA60（中性偏多）｜量比2.24x放量"
+      },
+      "weighted": 0.0,
+      "final_score": 6.7,
+      "strategy_score": 1,
+      "signals": [
+        "量能爆量2.3x"
+      ],
+      "action": "中性觀望",
+      "action_color": "#888",
+      "price": 291.21,
+      "rsi": 50.0,
+      "vol_ratio": 2.24,
+      "chg_pct": 5.4,
+      "ma20": 281.68,
+      "support": 254.82,
+      "chg5": 14.3,
+      "chg20": -4.9,
+      "above_ma20": true,
+      "pe": 94.2,
+      "buy_price": null,
+      "stop_suggest": null,
+      "tf_scores": {
+        "short": {
+          "weighted": 0.0,
+          "final_score": 6.7,
+          "action": "中性觀望",
+          "action_color": "#888",
+          "buy_price": null,
+          "stop_suggest": null
+        },
+        "medium": {
+          "weighted": 0.0,
+          "final_score": 6.7,
+          "action": "中性觀望",
+          "action_color": "#888",
+          "buy_price": null,
+          "stop_suggest": null
+        }
+      },
+      "earnings_date": "2026-12-03"
+    },
+    {
+      "stock_id": "CRWD",
+      "name": "CrowdStrike",
+      "sector": "軟體/雲端",
+      "market": "US",
+      "votes": {
+        "fundamental": 0,
+        "chip": 0,
+        "technical": 0
+      },
+      "vote_notes": {
+        "fundamental": "PER 1960.3｜偏貴(不否決)｜PBR 41.00",
+        "chip": "美股無台股法人",
+        "technical": "站上MA20但未站MA60（中性偏多）"
+      },
+      "weighted": 0.0,
+      "final_score": 6.7,
+      "strategy_score": 1,
+      "signals": [
+        "MACD+KD金叉"
+      ],
+      "action": "中性觀望",
+      "action_color": "#888",
+      "price": 235.24,
+      "rsi": 53.2,
+      "vol_ratio": 1.46,
+      "chg_pct": 8.31,
+      "ma20": 226.79,
+      "support": 208.97,
+      "chg5": 2.5,
+      "chg20": -6.1,
+      "above_ma20": true,
+      "pe": 1960.3,
+      "buy_price": null,
+      "stop_suggest": null,
+      "tf_scores": {
+        "short": {
+          "weighted": 0.0,
+          "final_score": 6.7,
+          "action": "中性觀望",
+          "action_color": "#888",
+          "buy_price": null,
+          "stop_suggest": null
+        },
+        "medium": {
+          "weighted": 0.0,
+          "final_score": 6.7,
+          "action": "中性觀望",
+          "action_color": "#888",
+          "buy_price": null,
+          "stop_suggest": null
+        }
+      },
+      "earnings_date": "2027-03-02"
     },
     {
       "stock_id": "MU",
@@ -239,9 +515,9 @@
         "technical": -1
       },
       "vote_notes": {
-        "fundamental": "PER 8.1｜偏便宜｜PBR 5.29",
+        "fundamental": "PER 9.3｜偏便宜｜PBR 5.64",
         "chip": "美股無台股法人",
-        "technical": "跌破MA20（弱勢）｜量比0.72x量縮"
+        "technical": "跌破MA20（弱勢）"
       },
       "weighted": 0.0,
       "final_score": 0.0,
@@ -249,16 +525,16 @@
       "signals": [],
       "action": "中性觀望",
       "action_color": "#888",
-      "price": 646.95,
-      "rsi": 46.5,
-      "vol_ratio": 0.72,
-      "chg_pct": 7.6,
-      "ma20": 728.44,
+      "price": 690.46,
+      "rsi": 46.6,
+      "vol_ratio": 1.1,
+      "chg_pct": 6.73,
+      "ma20": 718.72,
       "support": 594.51,
-      "chg5": -6.3,
-      "chg20": -30.8,
+      "chg5": 16.1,
+      "chg20": -22.0,
       "above_ma20": false,
-      "pe": 8.1,
+      "pe": 9.3,
       "buy_price": null,
       "stop_suggest": null,
       "tf_scores": {
@@ -282,19 +558,19 @@
       "earnings_date": "2026-12-18"
     },
     {
-      "stock_id": "ON",
-      "name": "安森美",
+      "stock_id": "INTC",
+      "name": "英特爾",
       "sector": "半導體設備/IDM",
       "market": "US",
       "votes": {
-        "fundamental": 1,
+        "fundamental": 0,
         "chip": 0,
-        "technical": -1
+        "technical": 0
       },
       "vote_notes": {
-        "fundamental": "四維89分(A 體質優)｜強成長 YoY+37%｜毛利42.8%｜ROE8.3%",
+        "fundamental": "四維55分(C 體質中)｜成長平緩 YoY+25%｜毛利38.9%｜ROE-10.7%",
         "chip": "美股無台股法人",
-        "technical": "跌破MA20（弱勢）｜量比0.53x量縮"
+        "technical": "站上MA20但未站MA60（中性偏多）"
       },
       "weighted": 0.0,
       "final_score": 0.0,
@@ -302,24 +578,24 @@
       "signals": [],
       "action": "中性觀望",
       "action_color": "#888",
-      "price": 66.24,
-      "rsi": 53.7,
-      "vol_ratio": 0.53,
-      "chg_pct": 6.02,
-      "ma20": 67.77,
-      "support": 60.84,
-      "chg5": 0.8,
-      "chg20": -12.0,
-      "above_ma20": false,
+      "price": 59.2,
+      "rsi": 49.8,
+      "vol_ratio": 0.89,
+      "chg_pct": 3.14,
+      "ma20": 57.3,
+      "support": 51.28,
+      "chg5": 15.4,
+      "chg20": -10.0,
+      "above_ma20": true,
       "pe": null,
       "buy_price": null,
       "stop_suggest": null,
       "tf_scores": {
         "short": {
-          "weighted": -60.0,
-          "final_score": -36.0,
-          "action": "賣出/避開",
-          "action_color": "#dc2626",
+          "weighted": 0.0,
+          "final_score": 0.0,
+          "action": "中性觀望",
+          "action_color": "#888",
           "buy_price": null,
           "stop_suggest": null
         },
@@ -332,7 +608,113 @@
           "stop_suggest": null
         }
       },
-      "earnings_date": "2027-02-08"
+      "earnings_date": "2027-01-29"
+    },
+    {
+      "stock_id": "QCOM",
+      "name": "高通",
+      "sector": "半導體設備/IDM",
+      "market": "US",
+      "votes": {
+        "fundamental": 0,
+        "chip": 0,
+        "technical": 0
+      },
+      "vote_notes": {
+        "fundamental": "PER 12.8｜中性｜PBR 6.02",
+        "chip": "美股無台股法人",
+        "technical": "站上MA20但未站MA60（中性偏多）"
+      },
+      "weighted": 0.0,
+      "final_score": 0.0,
+      "strategy_score": 0,
+      "signals": [],
+      "action": "中性觀望",
+      "action_color": "#888",
+      "price": 170.73,
+      "rsi": 49.5,
+      "vol_ratio": 1.44,
+      "chg_pct": -4.76,
+      "ma20": 167.45,
+      "support": 149.94,
+      "chg5": 13.9,
+      "chg20": 3.6,
+      "above_ma20": true,
+      "pe": 12.8,
+      "buy_price": null,
+      "stop_suggest": null,
+      "tf_scores": {
+        "short": {
+          "weighted": 0.0,
+          "final_score": 0.0,
+          "action": "中性觀望",
+          "action_color": "#888",
+          "buy_price": null,
+          "stop_suggest": null
+        },
+        "medium": {
+          "weighted": 0.0,
+          "final_score": 0.0,
+          "action": "中性觀望",
+          "action_color": "#888",
+          "buy_price": null,
+          "stop_suggest": null
+        }
+      },
+      "earnings_date": "2027-02-04"
+    },
+    {
+      "stock_id": "KLAC",
+      "name": "科磊",
+      "sector": "半導體設備/IDM",
+      "market": "US",
+      "votes": {
+        "fundamental": 0,
+        "chip": 0,
+        "technical": 0
+      },
+      "vote_notes": {
+        "fundamental": "PER 37.9｜偏貴(不否決)｜PBR 29.16",
+        "chip": "美股無台股法人",
+        "technical": "站上MA20但未站MA60（中性偏多）"
+      },
+      "weighted": 0.0,
+      "final_score": 0.0,
+      "strategy_score": 0,
+      "signals": [],
+      "action": "中性觀望",
+      "action_color": "#888",
+      "price": 145.97,
+      "rsi": 47.1,
+      "vol_ratio": 1.22,
+      "chg_pct": 3.63,
+      "ma20": 145.12,
+      "support": 126.87,
+      "chg5": 15.1,
+      "chg20": -7.4,
+      "above_ma20": true,
+      "pe": 37.9,
+      "buy_price": null,
+      "stop_suggest": null,
+      "tf_scores": {
+        "short": {
+          "weighted": 0.0,
+          "final_score": 0.0,
+          "action": "中性觀望",
+          "action_color": "#888",
+          "buy_price": null,
+          "stop_suggest": null
+        },
+        "medium": {
+          "weighted": 0.0,
+          "final_score": 0.0,
+          "action": "中性觀望",
+          "action_color": "#888",
+          "buy_price": null,
+          "stop_suggest": null
+        }
+      },
+      "earnings_date": "2027-01-29"
     },
     {
       "stock_id": "PLTR",
@@ -345,9 +727,9 @@
         "technical": 0
       },
       "vote_notes": {
-        "fundamental": "PER 121.2｜偏貴(不否決)｜PBR 36.94",
+        "fundamental": "PER 113.0｜偏貴(不否決)｜PBR 36.13",
         "chip": "美股無台股法人",
-        "technical": "站上MA20但未站MA60（中性偏多）｜量比0.59x量縮"
+        "technical": "站上MA20但未站MA60（中性偏多）"
       },
       "weighted": 0.0,
       "final_score": 0.0,
@@ -355,16 +737,16 @@
       "signals": [],
       "action": "中性觀望",
       "action_color": "#888",
-      "price": 172.17,
-      "rsi": 58.4,
-      "vol_ratio": 0.59,
-      "chg_pct": 5.24,
-      "ma20": 165.1,
+      "price": 168.39,
+      "rsi": 49.4,
+      "vol_ratio": 1.17,
+      "chg_pct": -2.2,
+      "ma20": 164.31,
       "support": 143.49,
-      "chg5": 12.0,
-      "chg20": -12.3,
+      "chg5": 17.4,
+      "chg20": -8.5,
       "above_ma20": true,
-      "pe": 121.2,
+      "pe": 113.0,
       "buy_price": null,
       "stop_suggest": null,
       "tf_scores": {
@@ -388,9 +770,9 @@
       "earnings_date": "2027-02-02"
     },
     {
-      "stock_id": "NET",
-      "name": "Cloudflare",
-      "sector": "軟體/雲端",
+      "stock_id": "NOK",
+      "name": "諾基亞",
+      "sector": "通訊/其他",
       "market": "US",
       "votes": {
         "fundamental": 0,
@@ -398,9 +780,9 @@
         "technical": 0
       },
       "vote_notes": {
-        "fundamental": "PER 159.3｜偏貴(不否決)｜PBR 72.58",
+        "fundamental": "四維68分(B 體質良)｜成長平緩 YoY+8%｜毛利45.5%｜ROE3.5%",
         "chip": "美股無台股法人",
-        "technical": "站上MA20但未站MA60（中性偏多）｜量比0.36x量縮"
+        "technical": "站上MA20但未站MA60（中性偏多）"
       },
       "weighted": 0.0,
       "final_score": 0.0,
@@ -408,16 +790,16 @@
       "signals": [],
       "action": "中性觀望",
       "action_color": "#888",
-      "price": 296.79,
-      "rsi": 58.3,
-      "vol_ratio": 0.36,
-      "chg_pct": 4.76,
-      "ma20": 287.73,
-      "support": 244.51,
-      "chg5": -2.3,
-      "chg20": -4.4,
+      "price": 7.91,
+      "rsi": 46.0,
+      "vol_ratio": 0.99,
+      "chg_pct": 4.35,
+      "ma20": 7.81,
+      "support": 6.88,
+      "chg5": 15.0,
+      "chg20": -7.6,
       "above_ma20": true,
-      "pe": 159.3,
+      "pe": null,
       "buy_price": null,
       "stop_suggest": null,
       "tf_scores": {
@@ -438,7 +820,62 @@
           "stop_suggest": null
         }
       },
-      "earnings_date": "2027-02-10"
+      "earnings_date": "2027-01-28"
+    },
+    {
+      "stock_id": "TXN",
+      "name": "德州儀器",
+      "sector": "半導體設備/IDM",
+      "market": "US",
+      "votes": {
+        "fundamental": 0,
+        "chip": 0,
+        "technical": -1
+      },
+      "vote_notes": {
+        "fundamental": "PER 36.9｜偏貴(不否決)｜PBR 13.55",
+        "chip": "美股無台股法人",
+        "technical": "跌破MA20（弱勢）"
+      },
+      "weighted": -50.0,
+      "final_score": -23.3,
+      "strategy_score": 1,
+      "signals": [
+        "趨勢線"
+      ],
+      "action": "中性觀望",
+      "action_color": "#888",
+      "price": 284.44,
+      "rsi": 46.4,
+      "vol_ratio": 1.02,
+      "chg_pct": 0.92,
+      "ma20": 291.09,
+      "support": 258.44,
+      "chg5": 7.8,
+      "chg20": -5.5,
+      "above_ma20": false,
+      "pe": 36.9,
+      "buy_price": null,
+      "stop_suggest": null,
+      "tf_scores": {
+        "short": {
+          "weighted": -80.0,
+          "final_score": -41.3,
+          "action": "賣出/避開",
+          "action_color": "#dc2626",
+          "buy_price": null,
+          "stop_suggest": null
+        },
+        "medium": {
+          "weighted": -50.0,
+          "final_score": -23.3,
+          "action": "中性觀望",
+          "action_color": "#888",
+          "buy_price": null,
+          "stop_suggest": null
+        }
+      },
+      "earnings_date": "2027-01-27"
     },
     {
       "stock_id": "NVDA",
@@ -451,9 +888,9 @@
         "technical": -1
       },
       "vote_notes": {
-        "fundamental": "PER 16.0｜中性｜PBR 13.60",
+        "fundamental": "PER 16.6｜中性｜PBR 13.79",
         "chip": "美股無台股法人",
-        "technical": "跌破MA20（弱勢）｜量比0.52x量縮"
+        "technical": "跌破MA20（弱勢）｜量比0.78x量縮"
       },
       "weighted": -50.0,
       "final_score": -30.0,
@@ -461,16 +898,16 @@
       "signals": [],
       "action": "賣出/避開",
       "action_color": "#dc2626",
-      "price": 150.49,
-      "rsi": 35.8,
-      "vol_ratio": 0.52,
-      "chg_pct": 0.8,
-      "ma20": 169.32,
+      "price": 152.55,
+      "rsi": 39.2,
+      "vol_ratio": 0.78,
+      "chg_pct": 1.37,
+      "ma20": 166.71,
       "support": 125.53,
-      "chg5": 3.1,
-      "chg20": -29.6,
+      "chg5": 21.5,
+      "chg20": -25.5,
       "above_ma20": false,
-      "pe": 16.0,
+      "pe": 16.6,
       "buy_price": null,
       "stop_suggest": null,
       "tf_scores": {
@@ -491,7 +928,7 @@
           "stop_suggest": null
         }
       },
-      "earnings_date": null
+      "earnings_date": "2027-02-25"
     },
     {
       "stock_id": "AMD",
@@ -504,9 +941,9 @@
         "technical": -1
       },
       "vote_notes": {
-        "fundamental": "PER 86.8｜偏貴(不否決)｜PBR 10.18",
+        "fundamental": "PER 92.2｜偏貴(不否決)｜PBR 10.26",
         "chip": "美股無台股法人",
-        "technical": "跌破MA20（弱勢）｜量比0.47x量縮"
+        "technical": "跌破MA20（弱勢）｜量比0.61x量縮"
       },
       "weighted": -50.0,
       "final_score": -30.0,
@@ -514,16 +951,16 @@
       "signals": [],
       "action": "賣出/避開",
       "action_color": "#dc2626",
-      "price": 424.54,
-      "rsi": 47.3,
-      "vol_ratio": 0.47,
-      "chg_pct": 4.56,
-      "ma20": 482.13,
+      "price": 427.78,
+      "rsi": 39.6,
+      "vol_ratio": 0.61,
+      "chg_pct": 0.76,
+      "ma20": 478.28,
       "support": 404.4,
-      "chg5": -13.2,
-      "chg20": -25.0,
+      "chg5": 0.8,
+      "chg20": -15.3,
       "above_ma20": false,
-      "pe": 86.8,
+      "pe": 92.2,
       "buy_price": null,
       "stop_suggest": null,
       "tf_scores": {
@@ -557,9 +994,9 @@
         "technical": -1
       },
       "vote_notes": {
-        "fundamental": "PER 39.9｜偏貴(不否決)｜PBR 14.96",
+        "fundamental": "PER 39.9｜偏貴(不否決)｜PBR 15.53",
         "chip": "美股無台股法人",
-        "technical": "跌破MA20（弱勢）｜量比0.53x量縮"
+        "technical": "跌破MA20（弱勢）"
       },
       "weighted": -50.0,
       "final_score": -30.0,
@@ -567,14 +1004,14 @@
       "signals": [],
       "action": "賣出/避開",
       "action_color": "#dc2626",
-      "price": 312.34,
-      "rsi": 54.5,
-      "vol_ratio": 0.53,
-      "chg_pct": 3.82,
-      "ma20": 325.36,
+      "price": 324.3,
+      "rsi": 51.3,
+      "vol_ratio": 1.1,
+      "chg_pct": 3.83,
+      "ma20": 325.27,
       "support": 291.53,
-      "chg5": -9.9,
-      "chg20": -9.5,
+      "chg5": 6.5,
+      "chg20": -0.5,
       "above_ma20": false,
       "pe": 39.9,
       "buy_price": null,
@@ -610,9 +1047,9 @@
         "technical": -1
       },
       "vote_notes": {
-        "fundamental": "PER 22.2｜中性｜PBR 67.87",
+        "fundamental": "PER 23.7｜中性｜PBR 70.18",
         "chip": "美股無台股法人",
-        "technical": "跌破MA20（弱勢）｜量比0.49x量縮"
+        "technical": "跌破MA20（弱勢）"
       },
       "weighted": -50.0,
       "final_score": -30.0,
@@ -620,16 +1057,16 @@
       "signals": [],
       "action": "賣出/避開",
       "action_color": "#dc2626",
-      "price": 353.34,
-      "rsi": 44.9,
-      "vol_ratio": 0.49,
-      "chg_pct": 3.21,
-      "ma20": 375.58,
+      "price": 365.37,
+      "rsi": 44.6,
+      "vol_ratio": 0.91,
+      "chg_pct": 3.4,
+      "ma20": 373.54,
       "support": 318.71,
-      "chg5": 0.4,
-      "chg20": -18.2,
+      "chg5": 14.6,
+      "chg20": -10.0,
       "above_ma20": false,
-      "pe": 22.2,
+      "pe": 23.7,
       "buy_price": null,
       "stop_suggest": null,
       "tf_scores": {
@@ -663,9 +1100,9 @@
         "technical": -1
       },
       "vote_notes": {
-        "fundamental": "PER 32.1｜偏貴(不否決)｜PBR 1138.41",
+        "fundamental": "PER 32.4｜偏貴(不否決)｜PBR 1130.09",
         "chip": "美股無台股法人",
-        "technical": "跌破MA20（弱勢）｜量比0.53x量縮"
+        "technical": "跌破MA20（弱勢）"
       },
       "weighted": -50.0,
       "final_score": -30.0,
@@ -673,16 +1110,16 @@
       "signals": [],
       "action": "賣出/避開",
       "action_color": "#dc2626",
-      "price": 1325.82,
-      "rsi": 42.2,
-      "vol_ratio": 0.53,
-      "chg_pct": 1.75,
-      "ma20": 1431.3,
+      "price": 1316.13,
+      "rsi": 32.2,
+      "vol_ratio": 0.88,
+      "chg_pct": -0.73,
+      "ma20": 1418.81,
       "support": 1266.22,
-      "chg5": -2.2,
-      "chg20": -20.9,
+      "chg5": 3.9,
+      "chg20": -16.0,
       "above_ma20": false,
-      "pe": 32.1,
+      "pe": 32.4,
       "buy_price": null,
       "stop_suggest": null,
       "tf_scores": {
@@ -716,9 +1153,9 @@
         "technical": -1
       },
       "vote_notes": {
-        "fundamental": "PER 43.1｜偏貴(不否決)｜PBR 6.65",
+        "fundamental": "PER 47.7｜偏貴(不否決)｜PBR 6.86",
         "chip": "美股無台股法人",
-        "technical": "跌破MA20（弱勢）｜量比0.54x量縮"
+        "technical": "跌破MA20（弱勢）"
       },
       "weighted": -50.0,
       "final_score": -30.0,
@@ -726,16 +1163,16 @@
       "signals": [],
       "action": "賣出/避開",
       "action_color": "#dc2626",
-      "price": 140.54,
-      "rsi": 49.7,
-      "vol_ratio": 0.54,
-      "chg_pct": 7.34,
-      "ma20": 151.07,
+      "price": 144.93,
+      "rsi": 45.9,
+      "vol_ratio": 1.01,
+      "chg_pct": 3.12,
+      "ma20": 148.5,
       "support": 122.28,
-      "chg5": 1.5,
-      "chg20": -35.6,
+      "chg5": 18.5,
+      "chg20": -26.2,
       "above_ma20": false,
-      "pe": 43.1,
+      "pe": 47.7,
       "buy_price": null,
       "stop_suggest": null,
       "tf_scores": {
@@ -769,9 +1206,9 @@
         "technical": -1
       },
       "vote_notes": {
-        "fundamental": "PER 186.5｜偏貴(不否決)｜PBR 20.20",
+        "fundamental": "PER 196.9｜偏貴(不否決)｜PBR 20.17",
         "chip": "美股無台股法人",
-        "technical": "跌破MA20（弱勢）｜量比0.44x量縮"
+        "technical": "跌破MA20（弱勢）"
       },
       "weighted": -50.0,
       "final_score": -30.0,
@@ -779,16 +1216,16 @@
       "signals": [],
       "action": "賣出/避開",
       "action_color": "#dc2626",
-      "price": 171.55,
-      "rsi": 49.0,
-      "vol_ratio": 0.44,
-      "chg_pct": 6.22,
-      "ma20": 182.09,
+      "price": 171.32,
+      "rsi": 44.8,
+      "vol_ratio": 0.83,
+      "chg_pct": -0.13,
+      "ma20": 180.35,
       "support": 152.2,
-      "chg5": -3.2,
-      "chg20": -25.0,
+      "chg5": 12.6,
+      "chg20": -16.8,
       "above_ma20": false,
-      "pe": 186.5,
+      "pe": 196.9,
       "buy_price": null,
       "stop_suggest": null,
       "tf_scores": {
@@ -812,112 +1249,6 @@
       "earnings_date": "2027-02-04"
     },
     {
-      "stock_id": "INTC",
-      "name": "英特爾",
-      "sector": "半導體設備/IDM",
-      "market": "US",
-      "votes": {
-        "fundamental": 0,
-        "chip": 0,
-        "technical": -1
-      },
-      "vote_notes": {
-        "fundamental": "四維55分(C 體質中)｜成長平緩 YoY+25%｜毛利38.9%｜ROE-10.7%",
-        "chip": "美股無台股法人",
-        "technical": "跌破MA20（弱勢）｜量比0.48x量縮"
-      },
-      "weighted": -50.0,
-      "final_score": -30.0,
-      "strategy_score": 0,
-      "signals": [],
-      "action": "賣出/避開",
-      "action_color": "#dc2626",
-      "price": 57.4,
-      "rsi": 51.5,
-      "vol_ratio": 0.48,
-      "chg_pct": 5.38,
-      "ma20": 57.63,
-      "support": 51.28,
-      "chg5": 3.0,
-      "chg20": -37.7,
-      "above_ma20": false,
-      "pe": null,
-      "buy_price": null,
-      "stop_suggest": null,
-      "tf_scores": {
-        "short": {
-          "weighted": -80.0,
-          "final_score": -48.0,
-          "action": "賣出/避開",
-          "action_color": "#dc2626",
-          "buy_price": null,
-          "stop_suggest": null
-        },
-        "medium": {
-          "weighted": -50.0,
-          "final_score": -30.0,
-          "action": "賣出/避開",
-          "action_color": "#dc2626",
-          "buy_price": null,
-          "stop_suggest": null
-        }
-      },
-      "earnings_date": "2027-01-29"
-    },
-    {
-      "stock_id": "TXN",
-      "name": "德州儀器",
-      "sector": "半導體設備/IDM",
-      "market": "US",
-      "votes": {
-        "fundamental": 0,
-        "chip": 0,
-        "technical": -1
-      },
-      "vote_notes": {
-        "fundamental": "PER 35.1｜偏貴(不否決)｜PBR 13.43",
-        "chip": "美股無台股法人",
-        "technical": "跌破MA20（弱勢）｜量比0.73x量縮"
-      },
-      "weighted": -50.0,
-      "final_score": -30.0,
-      "strategy_score": 0,
-      "signals": [],
-      "action": "賣出/避開",
-      "action_color": "#dc2626",
-      "price": 281.85,
-      "rsi": 51.3,
-      "vol_ratio": 0.73,
-      "chg_pct": 4.32,
-      "ma20": 291.91,
-      "support": 258.44,
-      "chg5": -1.4,
-      "chg20": -9.5,
-      "above_ma20": false,
-      "pe": 35.1,
-      "buy_price": null,
-      "stop_suggest": null,
-      "tf_scores": {
-        "short": {
-          "weighted": -80.0,
-          "final_score": -48.0,
-          "action": "賣出/避開",
-          "action_color": "#dc2626",
-          "buy_price": null,
-          "stop_suggest": null
-        },
-        "medium": {
-          "weighted": -50.0,
-          "final_score": -30.0,
-          "action": "賣出/避開",
-          "action_color": "#dc2626",
-          "buy_price": null,
-          "stop_suggest": null
-        }
-      },
-      "earnings_date": "2027-01-27"
-    },
-    {
       "stock_id": "ADI",
       "name": "亞德諾",
       "sector": "半導體設備/IDM",
@@ -928,9 +1259,9 @@
         "technical": -1
       },
       "vote_notes": {
-        "fundamental": "PER 32.6｜偏貴(不否決)｜PBR 4.93",
+        "fundamental": "PER 34.8｜偏貴(不否決)｜PBR 4.99",
         "chip": "美股無台股法人",
-        "technical": "跌破MA20（弱勢）｜量比0.69x量縮"
+        "technical": "跌破MA20（弱勢）"
       },
       "weighted": -50.0,
       "final_score": -30.0,
@@ -938,16 +1269,16 @@
       "signals": [],
       "action": "賣出/避開",
       "action_color": "#dc2626",
-      "price": 346.0,
-      "rsi": 46.4,
-      "vol_ratio": 0.69,
-      "chg_pct": 3.87,
-      "ma20": 381.39,
+      "price": 350.87,
+      "rsi": 40.0,
+      "vol_ratio": 1.42,
+      "chg_pct": 1.41,
+      "ma20": 378.08,
       "support": 312.95,
-      "chg5": -8.3,
-      "chg20": -20.1,
+      "chg5": 1.4,
+      "chg20": -15.9,
       "above_ma20": false,
-      "pe": 32.6,
+      "pe": 34.8,
       "buy_price": null,
       "stop_suggest": null,
       "tf_scores": {
@@ -981,9 +1312,9 @@
         "technical": -1
       },
       "vote_notes": {
-        "fundamental": "PER 27.6｜中性｜PBR 17.31",
+        "fundamental": "PER 28.3｜中性｜PBR 17.79",
         "chip": "美股無台股法人",
-        "technical": "跌破MA20（弱勢）｜量比0.52x量縮"
+        "technical": "跌破MA20（弱勢）"
       },
       "weighted": -50.0,
       "final_score": -30.0,
@@ -991,16 +1322,16 @@
       "signals": [],
       "action": "賣出/避開",
       "action_color": "#dc2626",
-      "price": 192.69,
-      "rsi": 47.4,
-      "vol_ratio": 0.52,
-      "chg_pct": 4.15,
-      "ma20": 212.37,
+      "price": 198.08,
+      "rsi": 41.3,
+      "vol_ratio": 1.27,
+      "chg_pct": 2.8,
+      "ma20": 210.32,
       "support": 183.27,
-      "chg5": -5.4,
-      "chg20": -24.3,
+      "chg5": 8.1,
+      "chg20": -17.2,
       "above_ma20": false,
-      "pe": 27.6,
+      "pe": 28.3,
       "buy_price": null,
       "stop_suggest": null,
       "tf_scores": {
@@ -1034,9 +1365,9 @@
         "technical": -1
       },
       "vote_notes": {
-        "fundamental": "PER 24.7｜中性｜PBR 9.78",
+        "fundamental": "PER 27.1｜中性｜PBR 10.07",
         "chip": "美股無台股法人",
-        "technical": "跌破MA20（弱勢）｜量比0.55x量縮"
+        "technical": "跌破MA20（弱勢）"
       },
       "weighted": -50.0,
       "final_score": -30.0,
@@ -1044,16 +1375,16 @@
       "signals": [],
       "action": "賣出/避開",
       "action_color": "#dc2626",
-      "price": 322.04,
-      "rsi": 48.0,
-      "vol_ratio": 0.55,
-      "chg_pct": 3.49,
-      "ma20": 352.35,
+      "price": 331.63,
+      "rsi": 41.4,
+      "vol_ratio": 1.11,
+      "chg_pct": 2.98,
+      "ma20": 349.46,
       "support": 302.63,
-      "chg5": -5.0,
-      "chg20": -23.5,
+      "chg5": 9.6,
+      "chg20": -14.9,
       "above_ma20": false,
-      "pe": 24.7,
+      "pe": 27.1,
       "buy_price": null,
       "stop_suggest": null,
       "tf_scores": {
@@ -1077,59 +1408,6 @@
       "earnings_date": "2027-02-12"
     },
     {
-      "stock_id": "KLAC",
-      "name": "科磊",
-      "sector": "半導體設備/IDM",
-      "market": "US",
-      "votes": {
-        "fundamental": 0,
-        "chip": 0,
-        "technical": -1
-      },
-      "vote_notes": {
-        "fundamental": "PER 33.6｜偏貴(不否決)｜PBR 28.14",
-        "chip": "美股無台股法人",
-        "technical": "跌破MA20（弱勢）｜量比0.57x量縮"
-      },
-      "weighted": -50.0,
-      "final_score": -30.0,
-      "strategy_score": 0,
-      "signals": [],
-      "action": "賣出/避開",
-      "action_color": "#dc2626",
-      "price": 140.86,
-      "rsi": 51.3,
-      "vol_ratio": 0.57,
-      "chg_pct": 4.96,
-      "ma20": 145.71,
-      "support": 126.87,
-      "chg5": -0.4,
-      "chg20": -15.7,
-      "above_ma20": false,
-      "pe": 33.6,
-      "buy_price": null,
-      "stop_suggest": null,
-      "tf_scores": {
-        "short": {
-          "weighted": -80.0,
-          "final_score": -48.0,
-          "action": "賣出/避開",
-          "action_color": "#dc2626",
-          "buy_price": null,
-          "stop_suggest": null
-        },
-        "medium": {
-          "weighted": -50.0,
-          "final_score": -30.0,
-          "action": "賣出/避開",
-          "action_color": "#dc2626",
-          "buy_price": null,
-          "stop_suggest": null
-        }
-      },
-      "earnings_date": "2027-01-29"
-    },
-    {
       "stock_id": "MSFT",
       "name": "微軟",
       "sector": "科技巨頭",
@@ -1140,9 +1418,9 @@
         "technical": -1
       },
       "vote_notes": {
-        "fundamental": "PER 25.6｜中性｜PBR 7.78",
+        "fundamental": "PER 25.1｜中性｜PBR 7.69",
         "chip": "美股無台股法人",
-        "technical": "跌破MA20（弱勢）｜量比0.43x量縮"
+        "technical": "跌破MA20（弱勢）｜RSI 20.2 超賣"
       },
       "weighted": -50.0,
       "final_score": -30.0,
@@ -1150,16 +1428,16 @@
       "signals": [],
       "action": "賣出/避開",
       "action_color": "#dc2626",
-      "price": 492.85,
-      "rsi": 32.4,
-      "vol_ratio": 0.43,
-      "chg_pct": 0.6,
-      "ma20": 514.56,
+      "price": 487.2,
+      "rsi": 20.2,
+      "vol_ratio": 1.36,
+      "chg_pct": -1.15,
+      "ma20": 512.88,
       "support": 484.52,
-      "chg5": -1.1,
-      "chg20": -6.9,
+      "chg5": 0.6,
+      "chg20": -6.5,
       "above_ma20": false,
-      "pe": 25.6,
+      "pe": 25.1,
       "buy_price": null,
       "stop_suggest": null,
       "tf_scores": {
@@ -1183,112 +1461,6 @@
       "earnings_date": "2027-01-28"
     },
     {
-      "stock_id": "GOOGL",
-      "name": "Alphabet",
-      "sector": "科技巨頭",
-      "market": "US",
-      "votes": {
-        "fundamental": 0,
-        "chip": 0,
-        "technical": -1
-      },
-      "vote_notes": {
-        "fundamental": "PER 14.3｜中性｜PBR 5.13",
-        "chip": "美股無台股法人",
-        "technical": "跌破MA20（弱勢）｜量比0.57x量縮"
-      },
-      "weighted": -50.0,
-      "final_score": -30.0,
-      "strategy_score": 0,
-      "signals": [],
-      "action": "賣出/避開",
-      "action_color": "#dc2626",
-      "price": 274.96,
-      "rsi": 43.9,
-      "vol_ratio": 0.57,
-      "chg_pct": 0.68,
-      "ma20": 282.61,
-      "support": 265.29,
-      "chg5": 0.8,
-      "chg20": -3.1,
-      "above_ma20": false,
-      "pe": 14.3,
-      "buy_price": null,
-      "stop_suggest": null,
-      "tf_scores": {
-        "short": {
-          "weighted": -80.0,
-          "final_score": -48.0,
-          "action": "賣出/避開",
-          "action_color": "#dc2626",
-          "buy_price": null,
-          "stop_suggest": null
-        },
-        "medium": {
-          "weighted": -50.0,
-          "final_score": -30.0,
-          "action": "賣出/避開",
-          "action_color": "#dc2626",
-          "buy_price": null,
-          "stop_suggest": null
-        }
-      },
-      "earnings_date": "2027-02-04"
-    },
-    {
-      "stock_id": "AMZN",
-      "name": "亞馬遜",
-      "sector": "科技巨頭",
-      "market": "US",
-      "votes": {
-        "fundamental": 0,
-        "chip": 0,
-        "technical": -1
-      },
-      "vote_notes": {
-        "fundamental": "PER 19.8｜中性｜PBR 4.48",
-        "chip": "美股無台股法人",
-        "technical": "跌破MA20（弱勢）｜量比0.52x量縮"
-      },
-      "weighted": -50.0,
-      "final_score": -30.0,
-      "strategy_score": 0,
-      "signals": [],
-      "action": "賣出/避開",
-      "action_color": "#dc2626",
-      "price": 254.12,
-      "rsi": 47.0,
-      "vol_ratio": 0.52,
-      "chg_pct": 3.96,
-      "ma20": 257.7,
-      "support": 240.35,
-      "chg5": -1.3,
-      "chg20": 4.2,
-      "above_ma20": false,
-      "pe": 19.8,
-      "buy_price": null,
-      "stop_suggest": null,
-      "tf_scores": {
-        "short": {
-          "weighted": -80.0,
-          "final_score": -48.0,
-          "action": "賣出/避開",
-          "action_color": "#dc2626",
-          "buy_price": null,
-          "stop_suggest": null
-        },
-        "medium": {
-          "weighted": -50.0,
-          "final_score": -30.0,
-          "action": "賣出/避開",
-          "action_color": "#dc2626",
-          "buy_price": null,
-          "stop_suggest": null
-        }
-      },
-      "earnings_date": "2027-02-05"
-    },
-    {
       "stock_id": "CRM",
       "name": "Salesforce",
       "sector": "軟體/雲端",
@@ -1299,9 +1471,9 @@
         "technical": -1
       },
       "vote_notes": {
-        "fundamental": "PER 18.1｜中性｜PBR 4.25",
+        "fundamental": "PER 17.6｜中性｜PBR 4.15",
         "chip": "美股無台股法人",
-        "technical": "跌破MA20（弱勢）｜量比0.35x量縮"
+        "technical": "跌破MA20（弱勢）｜量比1.6x放量"
       },
       "weighted": -50.0,
       "final_score": -30.0,
@@ -1309,16 +1481,16 @@
       "signals": [],
       "action": "賣出/避開",
       "action_color": "#dc2626",
-      "price": 198.21,
-      "rsi": 37.7,
-      "vol_ratio": 0.35,
-      "chg_pct": 0.51,
-      "ma20": 208.02,
+      "price": 193.56,
+      "rsi": 33.8,
+      "vol_ratio": 1.6,
+      "chg_pct": -2.35,
+      "ma20": 206.24,
       "support": 180.62,
-      "chg5": 8.1,
-      "chg20": -14.2,
+      "chg5": 7.2,
+      "chg20": -15.5,
       "above_ma20": false,
-      "pe": 18.1,
+      "pe": 17.6,
       "buy_price": null,
       "stop_suggest": null,
       "tf_scores": {
@@ -1352,9 +1524,9 @@
         "technical": -1
       },
       "vote_notes": {
-        "fundamental": "PER 66.3｜偏貴(不否決)｜PBR 7.35",
+        "fundamental": "PER 64.8｜偏貴(不否決)｜PBR 7.19",
         "chip": "美股無台股法人",
-        "technical": "跌破MA20（弱勢）｜量比0.41x量縮"
+        "technical": "跌破MA20（弱勢）"
       },
       "weighted": -50.0,
       "final_score": -30.0,
@@ -1362,16 +1534,16 @@
       "signals": [],
       "action": "賣出/避開",
       "action_color": "#dc2626",
-      "price": 92.8,
-      "rsi": 35.0,
-      "vol_ratio": 0.41,
-      "chg_pct": 0.69,
-      "ma20": 98.46,
+      "price": 90.68,
+      "rsi": 31.1,
+      "vol_ratio": 1.23,
+      "chg_pct": -2.28,
+      "ma20": 97.74,
       "support": 87.61,
-      "chg5": 4.4,
-      "chg20": -15.4,
+      "chg5": 3.5,
+      "chg20": -13.7,
       "above_ma20": false,
-      "pe": 66.3,
+      "pe": 64.8,
       "buy_price": null,
       "stop_suggest": null,
       "tf_scores": {
@@ -1395,112 +1567,6 @@
       "earnings_date": "2027-01-28"
     },
     {
-      "stock_id": "SNOW",
-      "name": "Snowflake",
-      "sector": "軟體/雲端",
-      "market": "US",
-      "votes": {
-        "fundamental": 0,
-        "chip": 0,
-        "technical": -1
-      },
-      "vote_notes": {
-        "fundamental": "PER 89.4｜偏貴(不否決)｜PBR 45.30",
-        "chip": "美股無台股法人",
-        "technical": "跌破MA20（弱勢）｜量比0.62x量縮"
-      },
-      "weighted": -50.0,
-      "final_score": -30.0,
-      "strategy_score": 0,
-      "signals": [],
-      "action": "賣出/避開",
-      "action_color": "#dc2626",
-      "price": 276.29,
-      "rsi": 50.2,
-      "vol_ratio": 0.62,
-      "chg_pct": 3.2,
-      "ma20": 282.43,
-      "support": 254.82,
-      "chg5": 2.9,
-      "chg20": -16.3,
-      "above_ma20": false,
-      "pe": 89.4,
-      "buy_price": null,
-      "stop_suggest": null,
-      "tf_scores": {
-        "short": {
-          "weighted": -80.0,
-          "final_score": -48.0,
-          "action": "賣出/避開",
-          "action_color": "#dc2626",
-          "buy_price": null,
-          "stop_suggest": null
-        },
-        "medium": {
-          "weighted": -50.0,
-          "final_score": -30.0,
-          "action": "賣出/避開",
-          "action_color": "#dc2626",
-          "buy_price": null,
-          "stop_suggest": null
-        }
-      },
-      "earnings_date": "2026-12-03"
-    },
-    {
-      "stock_id": "CRWD",
-      "name": "CrowdStrike",
-      "sector": "軟體/雲端",
-      "market": "US",
-      "votes": {
-        "fundamental": 0,
-        "chip": 0,
-        "technical": -1
-      },
-      "vote_notes": {
-        "fundamental": "PER 1810.0｜偏貴(不否決)｜PBR 37.86",
-        "chip": "美股無台股法人",
-        "technical": "跌破MA20（弱勢）｜量比0.76x量縮"
-      },
-      "weighted": -50.0,
-      "final_score": -30.0,
-      "strategy_score": 0,
-      "signals": [],
-      "action": "賣出/避開",
-      "action_color": "#dc2626",
-      "price": 217.2,
-      "rsi": 50.2,
-      "vol_ratio": 0.76,
-      "chg_pct": 3.77,
-      "ma20": 227.55,
-      "support": 208.97,
-      "chg5": -10.8,
-      "chg20": -16.8,
-      "above_ma20": false,
-      "pe": 1810.0,
-      "buy_price": null,
-      "stop_suggest": null,
-      "tf_scores": {
-        "short": {
-          "weighted": -80.0,
-          "final_score": -48.0,
-          "action": "賣出/避開",
-          "action_color": "#dc2626",
-          "buy_price": null,
-          "stop_suggest": null
-        },
-        "medium": {
-          "weighted": -50.0,
-          "final_score": -30.0,
-          "action": "賣出/避開",
-          "action_color": "#dc2626",
-          "buy_price": null,
-          "stop_suggest": null
-        }
-      },
-      "earnings_date": null
-    },
-    {
       "stock_id": "ORCL",
       "name": "甲骨文",
       "sector": "軟體/雲端",
@@ -1511,9 +1577,9 @@
         "technical": -1
       },
       "vote_notes": {
-        "fundamental": "PER 16.3｜中性｜PBR 5.24",
+        "fundamental": "PER 17.3｜中性｜PBR 5.40",
         "chip": "美股無台股法人",
-        "technical": "跌破MA20（弱勢）｜量比0.39x量縮"
+        "technical": "跌破MA20（弱勢）"
       },
       "weighted": -50.0,
       "final_score": -30.0,
@@ -1521,16 +1587,16 @@
       "signals": [],
       "action": "賣出/避開",
       "action_color": "#dc2626",
-      "price": 107.13,
-      "rsi": 43.5,
-      "vol_ratio": 0.39,
-      "chg_pct": 3.13,
-      "ma20": 117.18,
+      "price": 110.44,
+      "rsi": 43.2,
+      "vol_ratio": 0.91,
+      "chg_pct": 3.09,
+      "ma20": 116.17,
       "support": 101.19,
-      "chg5": -3.1,
-      "chg20": -23.2,
+      "chg5": 9.1,
+      "chg20": -15.5,
       "above_ma20": false,
-      "pe": 16.3,
+      "pe": 17.3,
       "buy_price": null,
       "stop_suggest": null,
       "tf_scores": {
@@ -1564,9 +1630,9 @@
         "technical": -1
       },
       "vote_notes": {
-        "fundamental": "PER 13.0｜中性｜PBR 7.80",
+        "fundamental": "PER 12.6｜中性｜PBR 7.53",
         "chip": "美股無台股法人",
-        "technical": "跌破MA20（弱勢）｜量比0.45x量縮"
+        "technical": "跌破MA20（弱勢）｜量比1.61x放量"
       },
       "weighted": -50.0,
       "final_score": -30.0,
@@ -1574,16 +1640,16 @@
       "signals": [],
       "action": "賣出/避開",
       "action_color": "#dc2626",
-      "price": 234.79,
-      "rsi": 46.1,
-      "vol_ratio": 0.45,
-      "chg_pct": 0.84,
-      "ma20": 237.31,
+      "price": 226.43,
+      "rsi": 41.4,
+      "vol_ratio": 1.61,
+      "chg_pct": -3.56,
+      "ma20": 236.12,
       "support": 217.71,
-      "chg5": 5.9,
-      "chg20": -5.4,
+      "chg5": 4.0,
+      "chg20": -9.5,
       "above_ma20": false,
-      "pe": 13.0,
+      "pe": 12.6,
       "buy_price": null,
       "stop_suggest": null,
       "tf_scores": {
@@ -1607,59 +1673,6 @@
       "earnings_date": "2026-12-10"
     },
     {
-      "stock_id": "NOK",
-      "name": "諾基亞",
-      "sector": "通訊/其他",
-      "market": "US",
-      "votes": {
-        "fundamental": 0,
-        "chip": 0,
-        "technical": -1
-      },
-      "vote_notes": {
-        "fundamental": "四維68分(B 體質良)｜成長平緩 YoY+8%｜毛利45.5%｜ROE3.5%",
-        "chip": "美股無台股法人",
-        "technical": "跌破MA20（弱勢）｜量比0.47x量縮"
-      },
-      "weighted": -50.0,
-      "final_score": -30.0,
-      "strategy_score": 0,
-      "signals": [],
-      "action": "賣出/避開",
-      "action_color": "#dc2626",
-      "price": 7.58,
-      "rsi": 48.9,
-      "vol_ratio": 0.47,
-      "chg_pct": 3.84,
-      "ma20": 7.85,
-      "support": 6.88,
-      "chg5": 1.1,
-      "chg20": -18.6,
-      "above_ma20": false,
-      "pe": null,
-      "buy_price": null,
-      "stop_suggest": null,
-      "tf_scores": {
-        "short": {
-          "weighted": -80.0,
-          "final_score": -48.0,
-          "action": "賣出/避開",
-          "action_color": "#dc2626",
-          "buy_price": null,
-          "stop_suggest": null
-        },
-        "medium": {
-          "weighted": -50.0,
-          "final_score": -30.0,
-          "action": "賣出/避開",
-          "action_color": "#dc2626",
-          "buy_price": null,
-          "stop_suggest": null
-        }
-      },
-      "earnings_date": "2027-01-28"
-    },
-    {
       "stock_id": "ADBG",
       "name": "ADBG",
       "sector": "通訊/其他",
@@ -1672,7 +1685,7 @@
       "vote_notes": {
         "fundamental": "無估值資料（可能ETF/ADR）",
         "chip": "美股無台股法人",
-        "technical": "跌破MA20（弱勢）｜量比0.28x量縮"
+        "technical": "跌破MA20（弱勢）｜量比0.78x量縮"
       },
       "weighted": -50.0,
       "final_score": -30.0,
@@ -1680,14 +1693,14 @@
       "signals": [],
       "action": "賣出/避開",
       "action_color": "#dc2626",
-      "price": 3.41,
-      "rsi": 44.3,
-      "vol_ratio": 0.28,
-      "chg_pct": 2.1,
-      "ma20": 3.52,
+      "price": 3.16,
+      "rsi": 40.0,
+      "vol_ratio": 0.78,
+      "chg_pct": -7.33,
+      "ma20": 3.48,
       "support": 2.94,
-      "chg5": 11.4,
-      "chg20": -12.1,
+      "chg5": 7.5,
+      "chg20": -20.0,
       "above_ma20": false,
       "pe": null,
       "buy_price": null,
@@ -1725,48 +1738,47 @@
         "technical": 1
       },
       "vote_notes": {
-        "fundamental": "PER 39.6｜偏貴(不否決)｜PBR 46.49",
+        "fundamental": "PER 38.9｜偏貴(不否決)｜PBR 45.90",
         "chip": "美股無台股法人",
-        "technical": "站上MA20+MA60（多頭排列）｜量比0.45x量縮"
+        "technical": "站上MA20+MA60（多頭排列）"
       },
       "weighted": 50.0,
-      "final_score": 56.7,
-      "strategy_score": 4,
+      "final_score": 50.0,
+      "strategy_score": 3,
       "signals": [
         "扣抵有利",
         "趨勢線",
-        "雙線GC+VCP",
-        "MACD+KD金叉"
+        "雙線GC+VCP"
       ],
       "action": "買進",
       "action_color": "#16a34a",
-      "price": 358.54,
-      "rsi": 66.3,
-      "vol_ratio": 0.45,
-      "chg_pct": 0.83,
-      "ma20": 349.04,
+      "price": 354.0,
+      "rsi": 53.8,
+      "vol_ratio": 1.24,
+      "chg_pct": -1.27,
+      "ma20": 349.52,
       "support": 331.65,
-      "chg5": 2.7,
+      "chg5": 3.3,
       "chg20": 2.8,
       "above_ma20": true,
-      "pe": 39.6,
-      "buy_price": 349.04,
+      "pe": 38.9,
+      "buy_price": 349.52,
       "stop_suggest": 325.02,
       "tf_scores": {
         "short": {
           "weighted": 80.0,
-          "final_score": 74.7,
+          "final_score": 68.0,
           "action": "強力買進",
           "action_color": "#16a34a",
-          "buy_price": 349.04,
+          "buy_price": 349.52,
           "stop_suggest": 325.02
         },
         "medium": {
           "weighted": 50.0,
-          "final_score": 56.7,
+          "final_score": 50.0,
           "action": "買進",
           "action_color": "#16a34a",
-          "buy_price": 349.04,
+          "buy_price": 349.52,
           "stop_suggest": 325.02
         }
       },
@@ -1776,6 +1788,11 @@
   "buy_folded": {
     "科技巨頭": [
       {
+        "stock_id": "AMZN",
+        "name": "亞馬遜",
+        "score": 50.0
+      },
+      {
         "stock_id": "TSLA",
         "name": "特斯拉",
         "score": 50.0
@@ -1784,19 +1801,19 @@
   },
   "watch_top": [
     {
-      "stock_id": "QCOM",
-      "name": "高通",
+      "stock_id": "ON",
+      "name": "安森美",
       "sector": "半導體設備/IDM",
       "market": "US",
       "votes": {
-        "fundamental": 0,
+        "fundamental": 1,
         "chip": 0,
-        "technical": 1
+        "technical": 0
       },
       "vote_notes": {
-        "fundamental": "PER 13.3｜中性｜PBR 6.32",
+        "fundamental": "四維89分(A 體質優)｜強成長 YoY+37%｜毛利42.8%｜ROE8.3%",
         "chip": "美股無台股法人",
-        "technical": "站上MA20+MA60（多頭排列）｜量比0.62x量縮"
+        "technical": "站上MA20但未站MA60（中性偏多）"
       },
       "weighted": 50.0,
       "final_score": 30.0,
@@ -1804,37 +1821,37 @@
       "signals": [],
       "action": "觀察候選",
       "action_color": "#f59e0b",
-      "price": 179.27,
-      "rsi": 59.4,
-      "vol_ratio": 0.62,
-      "chg_pct": 6.29,
-      "ma20": 167.15,
-      "support": 149.94,
-      "chg5": 10.7,
-      "chg20": -3.3,
+      "price": 68.29,
+      "rsi": 48.9,
+      "vol_ratio": 0.89,
+      "chg_pct": 3.09,
+      "ma20": 67.6,
+      "support": 60.84,
+      "chg5": 12.2,
+      "chg20": -4.7,
       "above_ma20": true,
-      "pe": 13.3,
-      "buy_price": 170.31,
-      "stop_suggest": 156.69,
+      "pe": null,
+      "buy_price": 67.6,
+      "stop_suggest": 62.19,
       "tf_scores": {
         "short": {
-          "weighted": 80.0,
-          "final_score": 48.0,
-          "action": "觀察候選",
-          "action_color": "#f59e0b",
-          "buy_price": 170.31,
-          "stop_suggest": 156.69
+          "weighted": 20.0,
+          "final_score": 12.0,
+          "action": "中性觀望",
+          "action_color": "#888",
+          "buy_price": null,
+          "stop_suggest": null
         },
         "medium": {
           "weighted": 50.0,
           "final_score": 30.0,
           "action": "觀察候選",
           "action_color": "#f59e0b",
-          "buy_price": 170.31,
-          "stop_suggest": 156.69
+          "buy_price": 67.6,
+          "stop_suggest": 62.19
         }
       },
-      "earnings_date": "2027-02-04"
+      "earnings_date": "2027-02-08"
     }
   ],
   "sell_top": [
@@ -1849,9 +1866,9 @@
         "technical": -1
       },
       "vote_notes": {
-        "fundamental": "PER 16.0｜中性｜PBR 13.60",
+        "fundamental": "PER 16.6｜中性｜PBR 13.79",
         "chip": "美股無台股法人",
-        "technical": "跌破MA20（弱勢）｜量比0.52x量縮"
+        "technical": "跌破MA20（弱勢）｜量比0.78x量縮"
       },
       "weighted": -50.0,
       "final_score": -30.0,
@@ -1859,16 +1876,16 @@
       "signals": [],
       "action": "賣出/避開",
       "action_color": "#dc2626",
-      "price": 150.49,
-      "rsi": 35.8,
-      "vol_ratio": 0.52,
-      "chg_pct": 0.8,
-      "ma20": 169.32,
+      "price": 152.55,
+      "rsi": 39.2,
+      "vol_ratio": 0.78,
+      "chg_pct": 1.37,
+      "ma20": 166.71,
       "support": 125.53,
-      "chg5": 3.1,
-      "chg20": -29.6,
+      "chg5": 21.5,
+      "chg20": -25.5,
       "above_ma20": false,
-      "pe": 16.0,
+      "pe": 16.6,
       "buy_price": null,
       "stop_suggest": null,
       "tf_scores": {
@@ -1889,7 +1906,7 @@
           "stop_suggest": null
         }
       },
-      "earnings_date": null
+      "earnings_date": "2027-02-25"
     },
     {
       "stock_id": "AMD",
@@ -1902,9 +1919,9 @@
         "technical": -1
       },
       "vote_notes": {
-        "fundamental": "PER 86.8｜偏貴(不否決)｜PBR 10.18",
+        "fundamental": "PER 92.2｜偏貴(不否決)｜PBR 10.26",
         "chip": "美股無台股法人",
-        "technical": "跌破MA20（弱勢）｜量比0.47x量縮"
+        "technical": "跌破MA20（弱勢）｜量比0.61x量縮"
       },
       "weighted": -50.0,
       "final_score": -30.0,
@@ -1912,16 +1929,16 @@
       "signals": [],
       "action": "賣出/避開",
       "action_color": "#dc2626",
-      "price": 424.54,
-      "rsi": 47.3,
-      "vol_ratio": 0.47,
-      "chg_pct": 4.56,
-      "ma20": 482.13,
+      "price": 427.78,
+      "rsi": 39.6,
+      "vol_ratio": 0.61,
+      "chg_pct": 0.76,
+      "ma20": 478.28,
       "support": 404.4,
-      "chg5": -13.2,
-      "chg20": -25.0,
+      "chg5": 0.8,
+      "chg20": -15.3,
       "above_ma20": false,
-      "pe": 86.8,
+      "pe": 92.2,
       "buy_price": null,
       "stop_suggest": null,
       "tf_scores": {
@@ -1955,9 +1972,9 @@
         "technical": -1
       },
       "vote_notes": {
-        "fundamental": "PER 39.9｜偏貴(不否決)｜PBR 14.96",
+        "fundamental": "PER 39.9｜偏貴(不否決)｜PBR 15.53",
         "chip": "美股無台股法人",
-        "technical": "跌破MA20（弱勢）｜量比0.53x量縮"
+        "technical": "跌破MA20（弱勢）"
       },
       "weighted": -50.0,
       "final_score": -30.0,
@@ -1965,14 +1982,14 @@
       "signals": [],
       "action": "賣出/避開",
       "action_color": "#dc2626",
-      "price": 312.34,
-      "rsi": 54.5,
-      "vol_ratio": 0.53,
-      "chg_pct": 3.82,
-      "ma20": 325.36,
+      "price": 324.3,
+      "rsi": 51.3,
+      "vol_ratio": 1.1,
+      "chg_pct": 3.83,
+      "ma20": 325.27,
       "support": 291.53,
-      "chg5": -9.9,
-      "chg20": -9.5,
+      "chg5": 6.5,
+      "chg20": -0.5,
       "above_ma20": false,
       "pe": 39.9,
       "buy_price": null,
@@ -2008,9 +2025,9 @@
         "technical": -1
       },
       "vote_notes": {
-        "fundamental": "PER 22.2｜中性｜PBR 67.87",
+        "fundamental": "PER 23.7｜中性｜PBR 70.18",
         "chip": "美股無台股法人",
-        "technical": "跌破MA20（弱勢）｜量比0.49x量縮"
+        "technical": "跌破MA20（弱勢）"
       },
       "weighted": -50.0,
       "final_score": -30.0,
@@ -2018,16 +2035,16 @@
       "signals": [],
       "action": "賣出/避開",
       "action_color": "#dc2626",
-      "price": 353.34,
-      "rsi": 44.9,
-      "vol_ratio": 0.49,
-      "chg_pct": 3.21,
-      "ma20": 375.58,
+      "price": 365.37,
+      "rsi": 44.6,
+      "vol_ratio": 0.91,
+      "chg_pct": 3.4,
+      "ma20": 373.54,
       "support": 318.71,
-      "chg5": 0.4,
-      "chg20": -18.2,
+      "chg5": 14.6,
+      "chg20": -10.0,
       "above_ma20": false,
-      "pe": 22.2,
+      "pe": 23.7,
       "buy_price": null,
       "stop_suggest": null,
       "tf_scores": {
@@ -2061,9 +2078,9 @@
         "technical": -1
       },
       "vote_notes": {
-        "fundamental": "PER 32.1｜偏貴(不否決)｜PBR 1138.41",
+        "fundamental": "PER 32.4｜偏貴(不否決)｜PBR 1130.09",
         "chip": "美股無台股法人",
-        "technical": "跌破MA20（弱勢）｜量比0.53x量縮"
+        "technical": "跌破MA20（弱勢）"
       },
       "weighted": -50.0,
       "final_score": -30.0,
@@ -2071,16 +2088,16 @@
       "signals": [],
       "action": "賣出/避開",
       "action_color": "#dc2626",
-      "price": 1325.82,
-      "rsi": 42.2,
-      "vol_ratio": 0.53,
-      "chg_pct": 1.75,
-      "ma20": 1431.3,
+      "price": 1316.13,
+      "rsi": 32.2,
+      "vol_ratio": 0.88,
+      "chg_pct": -0.73,
+      "ma20": 1418.81,
       "support": 1266.22,
-      "chg5": -2.2,
-      "chg20": -20.9,
+      "chg5": 3.9,
+      "chg20": -16.0,
       "above_ma20": false,
-      "pe": 32.1,
+      "pe": 32.4,
       "buy_price": null,
       "stop_suggest": null,
       "tf_scores": {
@@ -2107,10 +2124,16 @@
   "by_timeframe": {
     "short": {
       "buy_ids": [
-        "AAPL"
+        "AAPL",
+        "NET"
       ],
       "buy_folded": {
         "科技巨頭": [
+          {
+            "stock_id": "AMZN",
+            "name": "亞馬遜",
+            "score": 68.0
+          },
           {
             "stock_id": "TSLA",
             "name": "特斯拉",
@@ -2118,12 +2141,10 @@
           }
         ]
       },
-      "watch_ids": [
-        "QCOM"
-      ],
+      "watch_ids": [],
       "sell_ids": [
         "MU",
-        "ON",
+        "TXN",
         "NVDA",
         "AMD",
         "AVGO"
@@ -2136,6 +2157,11 @@
       "buy_folded": {
         "科技巨頭": [
           {
+            "stock_id": "AMZN",
+            "name": "亞馬遜",
+            "score": 50.0
+          },
+          {
             "stock_id": "TSLA",
             "name": "特斯拉",
             "score": 50.0
@@ -2143,7 +2169,7 @@
         ]
       },
       "watch_ids": [
-        "QCOM"
+        "ON"
       ],
       "sell_ids": [
         "NVDA",
@@ -2156,8 +2182,8 @@
   },
   "market_regime": {
     "bull": false,
-    "index": 7297.5,
-    "ma200": 7354.3
+    "index": 7344.7,
+    "ma200": 7356.8
   },
   "note": "美股無台股法人，評分=(基本面50%+技術50%)×60% + 6價量策略×40%"
 }
