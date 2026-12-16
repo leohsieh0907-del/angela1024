@@ -1,5 +1,5 @@
 {
-  "scan_time": "2026-12-15T21:19:33.878591",
+  "scan_time": "2026-12-17T03:31:11.054440",
   "weight_source": "時間框架:中線",
   "weights": {
     "fundamental": 0.5,
@@ -12,45 +12,55 @@
     "verdict": "明顯 Risk-Off（資金避險）"
   },
   "risk_off_demoted": {
+    "short": [
+      "5388"
+    ],
+    "medium": [
+      "5388"
+    ],
     "long": [
+      "5388",
       "2345"
+    ],
+    "_top": [
+      "5388"
     ]
   },
   "strong_sectors": [
     {
-      "sector": "被動元件",
-      "chg": 2.13,
-      "consecutive": 1
-    },
-    {
-      "sector": "低軌衛星",
-      "chg": -0.49,
-      "consecutive": 3
-    },
-    {
-      "sector": "光學鏡頭",
-      "chg": -0.71,
-      "consecutive": 3
-    },
-    {
-      "sector": "重電廠務",
-      "chg": -0.8,
-      "consecutive": 3
-    },
-    {
-      "sector": "航運",
-      "chg": -1.59,
-      "consecutive": 1
+      "sector": "晶圓代工",
+      "chg": null,
+      "consecutive": 0
     },
     {
       "sector": "IC設計",
-      "chg": -1.87,
+      "chg": null,
+      "consecutive": 0
+    },
+    {
+      "sector": "AI伺服器",
+      "chg": null,
+      "consecutive": 0
+    },
+    {
+      "sector": "ABF載板",
+      "chg": null,
+      "consecutive": 0
+    },
+    {
+      "sector": "CPO光通訊",
+      "chg": 6.11,
+      "consecutive": 1
+    },
+    {
+      "sector": "IC測試",
+      "chg": 3.4,
       "consecutive": 1
     }
   ],
-  "scan_scope": "全21板塊×前3去重58檔",
-  "total_scanned": 58,
-  "valid_data": 58,
+  "scan_scope": "全21板塊×前3去重59檔",
+  "total_scanned": 59,
+  "valid_data": 59,
   "data_error": false,
   "results": [
     {
@@ -59,15 +69,15 @@
       "market": "TW",
       "votes": {
         "fundamental": 1,
-        "chip": 0.02,
+        "chip": 0.01,
         "technical": 1
       },
       "vote_notes": {
         "fundamental": "四維72分(B 體質良)｜強成長 YoY+521%·加速中｜毛利18.0%｜ROE20.4%",
-        "chip": "外資+19張(中性)",
+        "chip": "外資-159張(中性)",
         "technical": "站上MA20+MA60（多頭排列）"
       },
-      "weighted": 75.5,
+      "weighted": 75.2,
       "strategy_score": 6,
       "signals": [
         "📊 MA20>MA60多頭",
@@ -75,14 +85,14 @@
         "📐 上升趨勢",
         "🎯 雙線多頭排列"
       ],
-      "final_score": 75.3,
+      "final_score": 75.2,
       "positives": 3,
       "negatives": 0,
       "action": "強力買進",
       "action_color": "#16a34a",
       "price": 4090.0,
       "rsi": 59.2,
-      "vol_ratio": 1.22,
+      "vol_ratio": 1.17,
       "chg_pct": 1.24,
       "ma20": 3903.5,
       "support": 3240.0,
@@ -94,24 +104,24 @@
       "stop_suggest": 3591.22,
       "tf_scores": {
         "short": {
-          "weighted": 51.0,
-          "final_score": 60.6,
+          "weighted": 50.5,
+          "final_score": 60.3,
           "action": "強力買進",
           "action_color": "#16a34a",
           "buy_price": 3903.5,
           "stop_suggest": 3591.22
         },
         "medium": {
-          "weighted": 75.5,
-          "final_score": 75.3,
+          "weighted": 75.2,
+          "final_score": 75.2,
           "action": "強力買進",
           "action_color": "#16a34a",
           "buy_price": 3903.5,
           "stop_suggest": 3591.22
         },
         "long": {
-          "weighted": 80.4,
-          "final_score": 78.2,
+          "weighted": 80.2,
+          "final_score": 78.1,
           "action": "強力買進",
           "action_color": "#16a34a",
           "buy_price": 3903.5,
@@ -120,7 +130,7 @@
       },
       "earnings_date": "2027-03-05",
       "sector": "IC設計",
-      "streak_days": 2,
+      "streak_days": 3,
       "in_strong_sector": false
     },
     {
@@ -129,27 +139,27 @@
       "market": "TW",
       "votes": {
         "fundamental": 1,
-        "chip": -0.0,
+        "chip": 1.0,
         "technical": 1
       },
       "vote_notes": {
         "fundamental": "四維47分(C 體質中)｜強成長 YoY+75%｜毛利12.8%｜ROE12.6%",
-        "chip": "外資-104張(中性)",
+        "chip": "外資買超1,679張",
         "technical": "站上MA20+MA60（多頭排列）"
       },
-      "weighted": 75.0,
+      "weighted": 100.0,
       "strategy_score": 2,
       "signals": [
         "🔢 扣抵有利"
       ],
-      "final_score": 55.0,
-      "positives": 2,
+      "final_score": 70.0,
+      "positives": 3,
       "negatives": 0,
-      "action": "買進",
+      "action": "強力買進",
       "action_color": "#16a34a",
       "price": 72.0,
       "rsi": 66.0,
-      "vol_ratio": 1.27,
+      "vol_ratio": 1.26,
       "chg_pct": 0.0,
       "ma20": 69.45,
       "support": 65.8,
@@ -161,25 +171,25 @@
       "stop_suggest": 64.48,
       "tf_scores": {
         "short": {
-          "weighted": 50.0,
-          "final_score": 40.0,
-          "action": "中性偏多觀望",
-          "action_color": "#84cc16",
+          "weighted": 100.0,
+          "final_score": 70.0,
+          "action": "強力買進",
+          "action_color": "#16a34a",
           "buy_price": 69.45,
           "stop_suggest": 64.48
         },
         "medium": {
-          "weighted": 75.0,
-          "final_score": 55.0,
-          "action": "買進",
+          "weighted": 100.0,
+          "final_score": 70.0,
+          "action": "強力買進",
           "action_color": "#16a34a",
           "buy_price": 69.45,
           "stop_suggest": 64.48
         },
         "long": {
-          "weighted": 80.0,
-          "final_score": 58.0,
-          "action": "買進",
+          "weighted": 100.0,
+          "final_score": 70.0,
+          "action": "強力買進",
           "action_color": "#16a34a",
           "buy_price": 69.45,
           "stop_suggest": 64.48
@@ -187,7 +197,7 @@
       },
       "earnings_date": null,
       "sector": "低軌衛星",
-      "streak_days": 2,
+      "streak_days": 3,
       "in_strong_sector": false
     },
     {
@@ -196,27 +206,27 @@
       "market": "TW",
       "votes": {
         "fundamental": 1,
-        "chip": 0.66,
+        "chip": 0.76,
         "technical": 0
       },
       "vote_notes": {
         "fundamental": "四維52分(C 體質中)｜強成長 YoY+213%·加速中｜毛利12.2%｜ROE21.6%",
-        "chip": "外資-595張(中性)｜投信買超3,324張｜投信領先卡位",
+        "chip": "外資-459張(中性)｜投信買超2,792張｜券資比10.2%(軋空潛力)｜投信領先卡位",
         "technical": "站上MA20但未站MA60（中性偏多）"
       },
-      "weighted": 66.5,
+      "weighted": 69.0,
       "strategy_score": 2,
       "signals": [
         "🔢 扣抵有利"
       ],
-      "final_score": 49.9,
+      "final_score": 51.4,
       "positives": 2,
       "negatives": 0,
       "action": "買進",
       "action_color": "#16a34a",
       "price": 211.5,
       "rsi": 63.7,
-      "vol_ratio": 1.13,
+      "vol_ratio": 1.12,
       "chg_pct": 3.42,
       "ma20": 199.7,
       "support": 172.0,
@@ -228,24 +238,24 @@
       "stop_suggest": 184.85,
       "tf_scores": {
         "short": {
-          "weighted": 33.0,
-          "final_score": 29.8,
-          "action": "中性觀望",
-          "action_color": "#888",
-          "buy_price": null,
-          "stop_suggest": null
+          "weighted": 38.0,
+          "final_score": 32.8,
+          "action": "中性偏多觀望",
+          "action_color": "#84cc16",
+          "buy_price": 200.92,
+          "stop_suggest": 184.85
         },
         "medium": {
-          "weighted": 66.5,
-          "final_score": 49.9,
+          "weighted": 69.0,
+          "final_score": 51.4,
           "action": "買進",
           "action_color": "#16a34a",
           "buy_price": 200.92,
           "stop_suggest": 184.85
         },
         "long": {
-          "weighted": 78.2,
-          "final_score": 56.9,
+          "weighted": 80.2,
+          "final_score": 58.1,
           "action": "買進",
           "action_color": "#16a34a",
           "buy_price": 200.92,
@@ -254,7 +264,7 @@
       },
       "earnings_date": null,
       "sector": "低軌衛星",
-      "streak_days": 2,
+      "streak_days": 3,
       "in_strong_sector": false
     },
     {
@@ -263,27 +273,27 @@
       "market": "TW",
       "votes": {
         "fundamental": 1,
-        "chip": -0.01,
+        "chip": 0.11,
         "technical": 0
       },
       "vote_notes": {
         "fundamental": "四維56分(C 體質中)｜強成長 YoY+107%·加速中｜毛利17.6%｜ROE63.7%",
-        "chip": "外資-485張(中性)",
-        "technical": "站上MA20但未站MA60（中性偏多）｜量比0.65x量縮"
+        "chip": "外資-643張(中性)｜投信買超551張",
+        "technical": "站上MA20但未站MA60（中性偏多）｜量比0.63x量縮"
       },
-      "weighted": 49.8,
+      "weighted": 52.8,
       "strategy_score": 2,
       "signals": [
         "🔢 扣抵有利"
       ],
-      "final_score": 39.8,
-      "positives": 1,
-      "negatives": 1,
+      "final_score": 41.6,
+      "positives": 2,
+      "negatives": 0,
       "action": "中性偏多觀望",
       "action_color": "#84cc16",
       "price": 1585.0,
       "rsi": 54.4,
-      "vol_ratio": 0.65,
+      "vol_ratio": 0.63,
       "chg_pct": -4.23,
       "ma20": 1533.83,
       "support": 1230.0,
@@ -295,24 +305,24 @@
       "stop_suggest": 1411.12,
       "tf_scores": {
         "short": {
-          "weighted": -0.5,
-          "final_score": 9.7,
+          "weighted": 5.5,
+          "final_score": 13.3,
           "action": "中性觀望",
           "action_color": "#888",
           "buy_price": null,
           "stop_suggest": null
         },
         "medium": {
-          "weighted": 49.8,
-          "final_score": 39.8,
+          "weighted": 52.8,
+          "final_score": 41.6,
           "action": "中性偏多觀望",
           "action_color": "#84cc16",
           "buy_price": 1533.83,
           "stop_suggest": 1411.12
         },
         "long": {
-          "weighted": 64.8,
-          "final_score": 48.9,
+          "weighted": 67.2,
+          "final_score": 50.3,
           "action": "買進",
           "action_color": "#16a34a",
           "buy_price": 1533.83,
@@ -325,95 +335,30 @@
       "in_strong_sector": false
     },
     {
-      "stock_id": "3653",
-      "name": "健策",
-      "market": "TW",
-      "votes": {
-        "fundamental": 1,
-        "chip": 0.09,
-        "technical": 0
-      },
-      "vote_notes": {
-        "fundamental": "四維100分(A 體質優)｜強成長 YoY+108%·加速中｜毛利50.0%｜ROE43.0%",
-        "chip": "外資-418張(中性)",
-        "technical": "站上MA20但未站MA60（中性偏多）"
-      },
-      "weighted": 52.2,
-      "strategy_score": 0,
-      "signals": [],
-      "final_score": 31.3,
-      "positives": 2,
-      "negatives": 0,
-      "action": "觀察候選",
-      "action_color": "#f59e0b",
-      "price": 4800.0,
-      "rsi": 57.4,
-      "vol_ratio": 0.94,
-      "chg_pct": -4.48,
-      "ma20": 4685.25,
-      "support": 3685.0,
-      "chg5": -1.6,
-      "chg20": 10.7,
-      "above_ma20": true,
-      "pe": 87.5,
-      "buy_price": 4685.25,
-      "stop_suggest": 4310.43,
-      "tf_scores": {
-        "short": {
-          "weighted": 4.5,
-          "final_score": 2.7,
-          "action": "中性觀望",
-          "action_color": "#888",
-          "buy_price": null,
-          "stop_suggest": null
-        },
-        "medium": {
-          "weighted": 52.2,
-          "final_score": 31.3,
-          "action": "觀察候選",
-          "action_color": "#f59e0b",
-          "buy_price": 4685.25,
-          "stop_suggest": 4310.43
-        },
-        "long": {
-          "weighted": 66.8,
-          "final_score": 40.1,
-          "action": "觀察候選",
-          "action_color": "#f59e0b",
-          "buy_price": 4685.25,
-          "stop_suggest": 4310.43
-        }
-      },
-      "earnings_date": "2027-03-10",
-      "sector": "散熱電源",
-      "streak_days": 0,
-      "in_strong_sector": false
-    },
-    {
       "stock_id": "3443",
       "name": "創意",
       "market": "TW",
       "votes": {
         "fundamental": 1,
-        "chip": 0.02,
+        "chip": 0.24,
         "technical": 0
       },
       "vote_notes": {
         "fundamental": "四維74分(B 體質良)｜強成長 YoY+162%｜毛利20.6%｜ROE57.8%",
-        "chip": "外資+194張(中性)",
+        "chip": "外資-70張(中性)｜券資比6.5%(軋空潛力)",
         "technical": "站上MA20但未站MA60（中性偏多）"
       },
-      "weighted": 50.5,
+      "weighted": 56.0,
       "strategy_score": 0,
       "signals": [],
-      "final_score": 30.3,
+      "final_score": 33.6,
       "positives": 2,
       "negatives": 0,
       "action": "觀察候選",
       "action_color": "#f59e0b",
       "price": 6005.0,
       "rsi": 62.4,
-      "vol_ratio": 1.06,
+      "vol_ratio": 1.03,
       "chg_pct": 0.33,
       "ma20": 5993.0,
       "support": 5070.0,
@@ -425,24 +370,24 @@
       "stop_suggest": 5513.56,
       "tf_scores": {
         "short": {
-          "weighted": 1.0,
-          "final_score": 0.6,
+          "weighted": 12.0,
+          "final_score": 7.2,
           "action": "中性觀望",
           "action_color": "#888",
           "buy_price": null,
           "stop_suggest": null
         },
         "medium": {
-          "weighted": 50.5,
-          "final_score": 30.3,
+          "weighted": 56.0,
+          "final_score": 33.6,
           "action": "觀察候選",
           "action_color": "#f59e0b",
           "buy_price": 5993.0,
           "stop_suggest": 5513.56
         },
         "long": {
-          "weighted": 65.4,
-          "final_score": 39.2,
+          "weighted": 69.8,
+          "final_score": 41.9,
           "action": "觀察候選",
           "action_color": "#f59e0b",
           "buy_price": 5993.0,
@@ -455,8 +400,73 @@
       "in_strong_sector": false
     },
     {
-      "stock_id": "2327",
-      "name": "國巨",
+      "stock_id": "3653",
+      "name": "健策",
+      "market": "TW",
+      "votes": {
+        "fundamental": 1,
+        "chip": 0.05,
+        "technical": 0
+      },
+      "vote_notes": {
+        "fundamental": "四維100分(A 體質優)｜強成長 YoY+108%·加速中｜毛利50.0%｜ROE43.0%",
+        "chip": "外資-569張(中性)",
+        "technical": "站上MA20但未站MA60（中性偏多）"
+      },
+      "weighted": 51.2,
+      "strategy_score": 0,
+      "signals": [],
+      "final_score": 30.7,
+      "positives": 2,
+      "negatives": 0,
+      "action": "觀察候選",
+      "action_color": "#f59e0b",
+      "price": 4800.0,
+      "rsi": 57.4,
+      "vol_ratio": 0.92,
+      "chg_pct": -4.48,
+      "ma20": 4685.25,
+      "support": 3685.0,
+      "chg5": -1.6,
+      "chg20": 10.7,
+      "above_ma20": true,
+      "pe": 87.5,
+      "buy_price": 4685.25,
+      "stop_suggest": 4310.43,
+      "tf_scores": {
+        "short": {
+          "weighted": 2.5,
+          "final_score": 1.5,
+          "action": "中性觀望",
+          "action_color": "#888",
+          "buy_price": null,
+          "stop_suggest": null
+        },
+        "medium": {
+          "weighted": 51.2,
+          "final_score": 30.7,
+          "action": "觀察候選",
+          "action_color": "#f59e0b",
+          "buy_price": 4685.25,
+          "stop_suggest": 4310.43
+        },
+        "long": {
+          "weighted": 66.0,
+          "final_score": 39.6,
+          "action": "觀察候選",
+          "action_color": "#f59e0b",
+          "buy_price": 4685.25,
+          "stop_suggest": 4310.43
+        }
+      },
+      "earnings_date": "2027-03-10",
+      "sector": "散熱電源",
+      "streak_days": 0,
+      "in_strong_sector": false
+    },
+    {
+      "stock_id": "6770",
+      "name": "力積電",
       "market": "TW",
       "votes": {
         "fundamental": 1,
@@ -464,9 +474,9 @@
         "technical": -1
       },
       "vote_notes": {
-        "fundamental": "四維90分(A 體質優)｜強成長 YoY+88%·加速中｜毛利41.0%｜ROE25.3%",
-        "chip": "外資買超1,577張",
-        "technical": "跌破MA20（弱勢）"
+        "fundamental": "四維100分(A 體質優)｜強成長 YoY+312%·加速中｜毛利47.6%｜ROE19.3%",
+        "chip": "外資買超12,510張｜融資大減(籌碼沉澱)",
+        "technical": "跌破MA20（弱勢）｜量比0.68x量縮"
       },
       "weighted": 50.0,
       "strategy_score": 0,
@@ -476,18 +486,18 @@
       "negatives": 1,
       "action": "觀察候選",
       "action_color": "#f59e0b",
-      "price": 330.0,
-      "rsi": 54.8,
-      "vol_ratio": 0.82,
-      "chg_pct": 1.85,
-      "ma20": 347.93,
-      "support": 296.0,
-      "chg5": -7.8,
-      "chg20": -8.6,
+      "price": 44.2,
+      "rsi": 43.4,
+      "vol_ratio": 0.68,
+      "chg_pct": -3.91,
+      "ma20": 50.26,
+      "support": 44.1,
+      "chg5": -13.7,
+      "chg20": -14.2,
       "above_ma20": false,
-      "pe": 18.7,
-      "buy_price": 313.5,
-      "stop_suggest": 290.08,
+      "pe": 8.3,
+      "buy_price": 44.1,
+      "stop_suggest": 40.57,
       "tf_scores": {
         "short": {
           "weighted": 0.0,
@@ -502,153 +512,150 @@
           "final_score": 30.0,
           "action": "觀察候選",
           "action_color": "#f59e0b",
-          "buy_price": 313.5,
-          "stop_suggest": 290.08
+          "buy_price": 44.1,
+          "stop_suggest": 40.57
         },
         "long": {
           "weighted": 70.0,
           "final_score": 42.0,
           "action": "觀察候選",
           "action_color": "#f59e0b",
-          "buy_price": 313.5,
-          "stop_suggest": 290.08
-        }
-      },
-      "earnings_date": "2027-02-25",
-      "sector": "被動元件",
-      "streak_days": 0,
-      "in_strong_sector": true
-    },
-    {
-      "stock_id": "3491",
-      "name": "昇達科",
-      "market": "TW",
-      "votes": {
-        "fundamental": 1,
-        "chip": 0,
-        "technical": -1
-      },
-      "vote_notes": {
-        "fundamental": "四維96分(A 體質優)｜強成長 YoY+176%｜毛利49.9%｜ROE23.1%",
-        "chip": "查無此股當日法人資料",
-        "technical": "跌破MA20（弱勢）"
-      },
-      "weighted": 25.0,
-      "strategy_score": 3,
-      "signals": [
-        "📊 MA20>MA60多頭",
-        "🔢 扣抵有利"
-      ],
-      "final_score": 30.0,
-      "positives": 1,
-      "negatives": 1,
-      "action": "中性偏多觀望",
-      "action_color": "#84cc16",
-      "price": 1430.0,
-      "rsi": 55.9,
-      "vol_ratio": 1.32,
-      "chg_pct": 3.62,
-      "ma20": 1483.0,
-      "support": 1225.0,
-      "chg5": -11.5,
-      "chg20": -1.0,
-      "above_ma20": false,
-      "pe": 95.0,
-      "buy_price": 1358.5,
-      "stop_suggest": 1249.82,
-      "tf_scores": {
-        "short": {
-          "weighted": -50.0,
-          "final_score": -15.0,
-          "action": "中性觀望",
-          "action_color": "#888",
-          "buy_price": null,
-          "stop_suggest": null
-        },
-        "medium": {
-          "weighted": 25.0,
-          "final_score": 30.0,
-          "action": "中性偏多觀望",
-          "action_color": "#84cc16",
-          "buy_price": 1358.5,
-          "stop_suggest": 1249.82
-        },
-        "long": {
-          "weighted": 50.0,
-          "final_score": 45.0,
-          "action": "買進",
-          "action_color": "#16a34a",
-          "buy_price": 1358.5,
-          "stop_suggest": 1249.82
+          "buy_price": 44.1,
+          "stop_suggest": 40.57
         }
       },
       "earnings_date": null,
-      "sector": "低軌衛星",
+      "sector": "晶圓代工",
       "streak_days": 0,
       "in_strong_sector": false
     },
     {
-      "stock_id": "2408",
-      "name": "南亞科",
+      "stock_id": "3037",
+      "name": "欣興",
       "market": "TW",
       "votes": {
         "fundamental": 1,
-        "chip": 0.95,
+        "chip": 1.0,
         "technical": -1
       },
       "vote_notes": {
-        "fundamental": "四維100分(A 體質優)｜強成長 YoY+4980%｜毛利85.7%｜ROE85.4%",
-        "chip": "外資買超1,173張",
-        "technical": "跌破MA20（弱勢）｜量比0.69x量縮"
+        "fundamental": "四維88分(A 體質優)｜強成長 YoY+342%·加速中｜毛利28.8%｜ROE23.4%",
+        "chip": "外資買超1,362張｜投信賣超1,510張｜融資大減(籌碼沉澱)",
+        "technical": "跌破MA20（弱勢）"
       },
-      "weighted": 48.8,
+      "weighted": 50.0,
       "strategy_score": 0,
       "signals": [],
-      "final_score": 29.3,
+      "final_score": 30.0,
       "positives": 2,
       "negatives": 1,
-      "action": "中性觀望",
-      "action_color": "#888",
-      "price": 278.5,
-      "rsi": 50.0,
-      "vol_ratio": 0.69,
-      "chg_pct": -2.79,
-      "ma20": 316.4,
-      "support": 264.5,
-      "chg5": -15.2,
-      "chg20": -15.3,
+      "action": "觀察候選",
+      "action_color": "#f59e0b",
+      "price": 564.0,
+      "rsi": 48.1,
+      "vol_ratio": 0.92,
+      "chg_pct": -6.78,
+      "ma20": 660.25,
+      "support": 537.0,
+      "chg5": -16.7,
+      "chg20": -11.5,
       "above_ma20": false,
-      "pe": 5.4,
-      "buy_price": null,
-      "stop_suggest": null,
+      "pe": 27.6,
+      "buy_price": 537.0,
+      "stop_suggest": 494.04,
       "tf_scores": {
         "short": {
-          "weighted": -2.5,
-          "final_score": -1.5,
+          "weighted": 0.0,
+          "final_score": 0.0,
           "action": "中性觀望",
           "action_color": "#888",
           "buy_price": null,
           "stop_suggest": null
         },
         "medium": {
-          "weighted": 48.8,
-          "final_score": 29.3,
+          "weighted": 50.0,
+          "final_score": 30.0,
+          "action": "觀察候選",
+          "action_color": "#f59e0b",
+          "buy_price": 537.0,
+          "stop_suggest": 494.04
+        },
+        "long": {
+          "weighted": 70.0,
+          "final_score": 42.0,
+          "action": "觀察候選",
+          "action_color": "#f59e0b",
+          "buy_price": 537.0,
+          "stop_suggest": 494.04
+        }
+      },
+      "earnings_date": "2027-02-23",
+      "sector": "ABF載板",
+      "streak_days": 0,
+      "in_strong_sector": false
+    },
+    {
+      "stock_id": "4958",
+      "name": "臻鼎-KY",
+      "market": "TW",
+      "votes": {
+        "fundamental": 1,
+        "chip": 1.0,
+        "technical": -1
+      },
+      "vote_notes": {
+        "fundamental": "四維84分(A 體質優)｜強成長 YoY+63%·加速中｜毛利27.7%｜ROE16.5%",
+        "chip": "外資買超2,977張｜投信賣超564張｜融資大減(籌碼沉澱)",
+        "technical": "跌破MA20（弱勢）"
+      },
+      "weighted": 50.0,
+      "strategy_score": 0,
+      "signals": [],
+      "final_score": 30.0,
+      "positives": 2,
+      "negatives": 1,
+      "action": "觀察候選",
+      "action_color": "#f59e0b",
+      "price": 269.5,
+      "rsi": 39.1,
+      "vol_ratio": 1.35,
+      "chg_pct": -5.93,
+      "ma20": 354.35,
+      "support": 269.5,
+      "chg5": -26.4,
+      "chg20": -27.3,
+      "above_ma20": false,
+      "pe": 25.3,
+      "buy_price": 261.42,
+      "stop_suggest": 240.51,
+      "tf_scores": {
+        "short": {
+          "weighted": 0.0,
+          "final_score": 0.0,
           "action": "中性觀望",
           "action_color": "#888",
           "buy_price": null,
           "stop_suggest": null
         },
-        "long": {
-          "weighted": 69.0,
-          "final_score": 41.4,
+        "medium": {
+          "weighted": 50.0,
+          "final_score": 30.0,
           "action": "觀察候選",
           "action_color": "#f59e0b",
-          "buy_price": 264.57,
-          "stop_suggest": 259.21
+          "buy_price": 261.42,
+          "stop_suggest": 240.51
+        },
+        "long": {
+          "weighted": 70.0,
+          "final_score": 42.0,
+          "action": "觀察候選",
+          "action_color": "#f59e0b",
+          "buy_price": 261.42,
+          "stop_suggest": 240.51
         }
       },
-      "earnings_date": "2027-01-13",
-      "sector": "記憶體",
+      "earnings_date": "2027-03-09",
+      "sector": "ABF材料/CCL",
       "streak_days": 0,
       "in_strong_sector": false
     },
@@ -658,25 +665,25 @@
       "market": "TW",
       "votes": {
         "fundamental": 1,
-        "chip": 0.68,
+        "chip": 1.0,
         "technical": -1
       },
       "vote_notes": {
         "fundamental": "四維84分(A 體質優)｜強成長 YoY+42%｜毛利34.1%｜ROE32.8%",
-        "chip": "外資買超1,328張｜投信賣超1,589張",
-        "technical": "跌破MA20（弱勢）"
+        "chip": "外資買超1,755張",
+        "technical": "跌破MA20（弱勢）｜量比0.79x量縮"
       },
-      "weighted": 42.0,
+      "weighted": 50.0,
       "strategy_score": 0,
       "signals": [],
-      "final_score": 25.2,
+      "final_score": 30.0,
       "positives": 2,
       "negatives": 1,
-      "action": "中性觀望",
-      "action_color": "#888",
+      "action": "觀察候選",
+      "action_color": "#f59e0b",
       "price": 919.0,
       "rsi": 38.4,
-      "vol_ratio": 0.82,
+      "vol_ratio": 0.79,
       "chg_pct": -2.23,
       "ma20": 1063.95,
       "support": 900.0,
@@ -684,28 +691,28 @@
       "chg20": -12.9,
       "above_ma20": false,
       "pe": 27.6,
-      "buy_price": null,
-      "stop_suggest": null,
+      "buy_price": 900.0,
+      "stop_suggest": 828.0,
       "tf_scores": {
         "short": {
-          "weighted": -16.0,
-          "final_score": -9.6,
+          "weighted": 0.0,
+          "final_score": 0.0,
           "action": "中性觀望",
           "action_color": "#888",
           "buy_price": null,
           "stop_suggest": null
         },
         "medium": {
-          "weighted": 42.0,
-          "final_score": 25.2,
-          "action": "中性觀望",
-          "action_color": "#888",
-          "buy_price": null,
-          "stop_suggest": null
+          "weighted": 50.0,
+          "final_score": 30.0,
+          "action": "觀察候選",
+          "action_color": "#f59e0b",
+          "buy_price": 900.0,
+          "stop_suggest": 828.0
         },
         "long": {
-          "weighted": 63.6,
-          "final_score": 38.2,
+          "weighted": 70.0,
+          "final_score": 42.0,
           "action": "觀察候選",
           "action_color": "#f59e0b",
           "buy_price": 900.0,
@@ -718,67 +725,395 @@
       "in_strong_sector": false
     },
     {
-      "stock_id": "2609",
-      "name": "陽明",
+      "stock_id": "2337",
+      "name": "旺宏",
       "market": "TW",
       "votes": {
         "fundamental": 1,
-        "chip": 0.65,
+        "chip": 1.0,
         "technical": -1
       },
       "vote_notes": {
-        "fundamental": "四維94分(A 體質優)｜強成長 YoY+208%·加速中｜毛利37.2%｜ROE21.6%",
-        "chip": "外資買超2,553張｜投信賣超1,771張",
-        "technical": "跌破MA20（弱勢）｜量比0.67x量縮"
+        "fundamental": "四維100分(A 體質優)｜強成長 YoY+1274%·加速中｜毛利70.5%｜ROE59.7%",
+        "chip": "外資買超4,364張",
+        "technical": "跌破MA20（弱勢）"
       },
-      "weighted": 41.2,
+      "weighted": 50.0,
       "strategy_score": 0,
       "signals": [],
-      "final_score": 24.8,
+      "final_score": 30.0,
       "positives": 2,
       "negatives": 1,
-      "action": "中性觀望",
-      "action_color": "#888",
-      "price": 56.5,
-      "rsi": 52.8,
-      "vol_ratio": 0.67,
-      "chg_pct": -0.88,
-      "ma20": 56.66,
-      "support": 53.0,
-      "chg5": -2.8,
-      "chg20": -5.7,
+      "action": "觀察候選",
+      "action_color": "#f59e0b",
+      "price": 56.6,
+      "rsi": 44.2,
+      "vol_ratio": 0.91,
+      "chg_pct": -2.58,
+      "ma20": 65.94,
+      "support": 56.6,
+      "chg5": -15.9,
+      "chg20": -21.3,
       "above_ma20": false,
-      "pe": 7.0,
-      "buy_price": null,
-      "stop_suggest": null,
+      "pe": 5.6,
+      "buy_price": 54.9,
+      "stop_suggest": 50.51,
       "tf_scores": {
         "short": {
-          "weighted": -17.5,
-          "final_score": -10.5,
+          "weighted": 0.0,
+          "final_score": 0.0,
           "action": "中性觀望",
           "action_color": "#888",
           "buy_price": null,
           "stop_suggest": null
         },
         "medium": {
-          "weighted": 41.2,
-          "final_score": 24.8,
+          "weighted": 50.0,
+          "final_score": 30.0,
+          "action": "觀察候選",
+          "action_color": "#f59e0b",
+          "buy_price": 54.9,
+          "stop_suggest": 50.51
+        },
+        "long": {
+          "weighted": 70.0,
+          "final_score": 42.0,
+          "action": "觀察候選",
+          "action_color": "#f59e0b",
+          "buy_price": 54.9,
+          "stop_suggest": 50.51
+        }
+      },
+      "earnings_date": "2027-01-26",
+      "sector": "記憶體",
+      "streak_days": 0,
+      "in_strong_sector": false
+    },
+    {
+      "stock_id": "2353",
+      "name": "宏碁",
+      "market": "TW",
+      "votes": {
+        "fundamental": 1,
+        "chip": 1.0,
+        "technical": -1
+      },
+      "vote_notes": {
+        "fundamental": "四維47分(C 體質中)｜強成長 YoY+92%｜毛利11.9%｜ROE14.7%",
+        "chip": "外資買超2,508張｜投信買超2,608張｜融資大減(籌碼沉澱)｜投信領先卡位",
+        "technical": "跌破MA20（弱勢）｜量比0.64x量縮"
+      },
+      "weighted": 50.0,
+      "strategy_score": 0,
+      "signals": [],
+      "final_score": 30.0,
+      "positives": 2,
+      "negatives": 1,
+      "action": "觀察候選",
+      "action_color": "#f59e0b",
+      "price": 26.7,
+      "rsi": 45.2,
+      "vol_ratio": 0.64,
+      "chg_pct": -2.02,
+      "ma20": 27.79,
+      "support": 26.65,
+      "chg5": -5.2,
+      "chg20": -8.4,
+      "above_ma20": false,
+      "pe": 13.2,
+      "buy_price": 26.65,
+      "stop_suggest": 24.52,
+      "tf_scores": {
+        "short": {
+          "weighted": 0.0,
+          "final_score": 0.0,
+          "action": "中性觀望",
+          "action_color": "#888",
+          "buy_price": null,
+          "stop_suggest": null
+        },
+        "medium": {
+          "weighted": 50.0,
+          "final_score": 30.0,
+          "action": "觀察候選",
+          "action_color": "#f59e0b",
+          "buy_price": 26.65,
+          "stop_suggest": 24.52
+        },
+        "long": {
+          "weighted": 70.0,
+          "final_score": 42.0,
+          "action": "觀察候選",
+          "action_color": "#f59e0b",
+          "buy_price": 26.65,
+          "stop_suggest": 24.52
+        }
+      },
+      "earnings_date": "2027-03-11",
+      "sector": "PC品牌系統",
+      "streak_days": 0,
+      "in_strong_sector": false
+    },
+    {
+      "stock_id": "3491",
+      "name": "昇達科",
+      "market": "TW",
+      "votes": {
+        "fundamental": 1,
+        "chip": -0.01,
+        "technical": -1
+      },
+      "vote_notes": {
+        "fundamental": "四維96分(A 體質優)｜強成長 YoY+176%｜毛利49.9%｜ROE23.1%",
+        "chip": "外資-225張(中性)｜(TWSE暫無→FinMind備援)",
+        "technical": "跌破MA20（弱勢）"
+      },
+      "weighted": 24.8,
+      "strategy_score": 3,
+      "signals": [
+        "📊 MA20>MA60多頭",
+        "🔢 扣抵有利"
+      ],
+      "final_score": 29.9,
+      "positives": 1,
+      "negatives": 2,
+      "action": "中性觀望",
+      "action_color": "#888",
+      "price": 1430.0,
+      "rsi": 55.9,
+      "vol_ratio": 1.29,
+      "chg_pct": 3.62,
+      "ma20": 1483.0,
+      "support": 1225.0,
+      "chg5": -11.5,
+      "chg20": -1.0,
+      "above_ma20": false,
+      "pe": 95.0,
+      "buy_price": null,
+      "stop_suggest": null,
+      "tf_scores": {
+        "short": {
+          "weighted": -50.5,
+          "final_score": -15.3,
+          "action": "中性觀望",
+          "action_color": "#888",
+          "buy_price": null,
+          "stop_suggest": null
+        },
+        "medium": {
+          "weighted": 24.8,
+          "final_score": 29.9,
           "action": "中性觀望",
           "action_color": "#888",
           "buy_price": null,
           "stop_suggest": null
         },
         "long": {
-          "weighted": 63.0,
-          "final_score": 37.8,
-          "action": "觀察候選",
-          "action_color": "#f59e0b",
-          "buy_price": 53.67,
-          "stop_suggest": 51.94
+          "weighted": 49.8,
+          "final_score": 44.9,
+          "action": "中性偏多觀望",
+          "action_color": "#84cc16",
+          "buy_price": 1358.5,
+          "stop_suggest": 1249.82
         }
       },
-      "earnings_date": "2027-03-11",
-      "sector": "航運",
+      "earnings_date": null,
+      "sector": "低軌衛星",
+      "streak_days": 0,
+      "in_strong_sector": false
+    },
+    {
+      "stock_id": "8046",
+      "name": "南電",
+      "market": "TW",
+      "votes": {
+        "fundamental": 1,
+        "chip": 0.89,
+        "technical": -1
+      },
+      "vote_notes": {
+        "fundamental": "四維94分(A 體質優)｜強成長 YoY+355%·加速中｜毛利29.3%｜ROE25.0%",
+        "chip": "外資買超1,012張｜投信賣超1,562張｜券資比8.5%(軋空潛力)",
+        "technical": "跌破MA20（弱勢）"
+      },
+      "weighted": 47.2,
+      "strategy_score": 0,
+      "signals": [],
+      "final_score": 28.3,
+      "positives": 2,
+      "negatives": 1,
+      "action": "中性觀望",
+      "action_color": "#888",
+      "price": 483.5,
+      "rsi": 34.3,
+      "vol_ratio": 1.27,
+      "chg_pct": -6.3,
+      "ma20": 679.02,
+      "support": 483.5,
+      "chg5": -27.1,
+      "chg20": -39.0,
+      "above_ma20": false,
+      "pe": 38.7,
+      "buy_price": null,
+      "stop_suggest": null,
+      "tf_scores": {
+        "short": {
+          "weighted": -5.5,
+          "final_score": -3.3,
+          "action": "中性觀望",
+          "action_color": "#888",
+          "buy_price": null,
+          "stop_suggest": null
+        },
+        "medium": {
+          "weighted": 47.2,
+          "final_score": 28.3,
+          "action": "中性觀望",
+          "action_color": "#888",
+          "buy_price": null,
+          "stop_suggest": null
+        },
+        "long": {
+          "weighted": 67.8,
+          "final_score": 40.7,
+          "action": "觀察候選",
+          "action_color": "#f59e0b",
+          "buy_price": 469.0,
+          "stop_suggest": 431.48
+        }
+      },
+      "earnings_date": null,
+      "sector": "ABF載板",
+      "streak_days": 0,
+      "in_strong_sector": false
+    },
+    {
+      "stock_id": "3665",
+      "name": "貿聯",
+      "market": "TW",
+      "votes": {
+        "fundamental": 1,
+        "chip": 0.79,
+        "technical": -1
+      },
+      "vote_notes": {
+        "fundamental": "四維88分(A 體質優)｜強成長 YoY+69%·加速中｜毛利32.5%｜ROE25.6%",
+        "chip": "外資買超1,427張｜投信賣超1,071張",
+        "technical": "跌破MA20（弱勢）｜量比0.74x量縮"
+      },
+      "weighted": 44.8,
+      "strategy_score": 0,
+      "signals": [],
+      "final_score": 26.8,
+      "positives": 2,
+      "negatives": 1,
+      "action": "中性觀望",
+      "action_color": "#888",
+      "price": 1230.0,
+      "rsi": 34.0,
+      "vol_ratio": 0.74,
+      "chg_pct": -6.46,
+      "ma20": 1542.5,
+      "support": 1230.0,
+      "chg5": -14.6,
+      "chg20": -12.8,
+      "above_ma20": false,
+      "pe": 19.5,
+      "buy_price": null,
+      "stop_suggest": null,
+      "tf_scores": {
+        "short": {
+          "weighted": -10.5,
+          "final_score": -6.3,
+          "action": "中性觀望",
+          "action_color": "#888",
+          "buy_price": null,
+          "stop_suggest": null
+        },
+        "medium": {
+          "weighted": 44.8,
+          "final_score": 26.8,
+          "action": "中性觀望",
+          "action_color": "#888",
+          "buy_price": null,
+          "stop_suggest": null
+        },
+        "long": {
+          "weighted": 65.8,
+          "final_score": 39.5,
+          "action": "觀察候選",
+          "action_color": "#f59e0b",
+          "buy_price": 1193.1,
+          "stop_suggest": 1097.65
+        }
+      },
+      "earnings_date": "2027-03-12",
+      "sector": "AI連接器",
+      "streak_days": 0,
+      "in_strong_sector": false
+    },
+    {
+      "stock_id": "2344",
+      "name": "華邦電",
+      "market": "TW",
+      "votes": {
+        "fundamental": 1,
+        "chip": 0.72,
+        "technical": -1
+      },
+      "vote_notes": {
+        "fundamental": "四維100分(A 體質優)｜強成長 YoY+1066%·加速中｜毛利70.6%｜ROE64.7%",
+        "chip": "外資買超3,101張｜融資暴增(散戶追)",
+        "technical": "跌破MA20（弱勢）｜量比0.68x量縮"
+      },
+      "weighted": 43.0,
+      "strategy_score": 0,
+      "signals": [],
+      "final_score": 25.8,
+      "positives": 2,
+      "negatives": 1,
+      "action": "中性觀望",
+      "action_color": "#888",
+      "price": 93.5,
+      "rsi": 49.3,
+      "vol_ratio": 0.68,
+      "chg_pct": -3.01,
+      "ma20": 106.08,
+      "support": 89.2,
+      "chg5": -15.8,
+      "chg20": -13.8,
+      "above_ma20": false,
+      "pe": 5.8,
+      "buy_price": null,
+      "stop_suggest": null,
+      "tf_scores": {
+        "short": {
+          "weighted": -14.0,
+          "final_score": -8.4,
+          "action": "中性觀望",
+          "action_color": "#888",
+          "buy_price": null,
+          "stop_suggest": null
+        },
+        "medium": {
+          "weighted": 43.0,
+          "final_score": 25.8,
+          "action": "中性觀望",
+          "action_color": "#888",
+          "buy_price": null,
+          "stop_suggest": null
+        },
+        "long": {
+          "weighted": 64.4,
+          "final_score": 38.6,
+          "action": "觀察候選",
+          "action_color": "#f59e0b",
+          "buy_price": 89.2,
+          "stop_suggest": 82.06
+        }
+      },
+      "earnings_date": "2027-02-11",
+      "sector": "記憶體",
       "streak_days": 0,
       "in_strong_sector": false
     },
@@ -793,7 +1128,7 @@
       },
       "vote_notes": {
         "fundamental": "四維94分(A 體質優)｜強成長 YoY+114%·加速中｜毛利38.5%｜ROE30.9%",
-        "chip": "外資賣超4,800張｜投信買超3,764張｜投信領先卡位",
+        "chip": "外資賣超7,961張｜投信買超4,946張｜券資比5.1%(軋空潛力)｜投信領先卡位",
         "technical": "跌破MA20（弱勢）｜量比0.6x量縮"
       },
       "weighted": 32.5,
@@ -850,8 +1185,73 @@
       "in_strong_sector": false
     },
     {
-      "stock_id": "2368",
-      "name": "金像電",
+      "stock_id": "3711",
+      "name": "日月光投控",
+      "market": "TW",
+      "votes": {
+        "fundamental": 1,
+        "chip": 0.57,
+        "technical": -1
+      },
+      "vote_notes": {
+        "fundamental": "四維74分(B 體質良)｜強成長 YoY+145%·加速中｜毛利22.1%｜ROE26.4%",
+        "chip": "外資買超1,375張｜投信賣超2,165張",
+        "technical": "跌破MA20（弱勢）｜量比0.66x量縮"
+      },
+      "weighted": 39.2,
+      "strategy_score": 0,
+      "signals": [],
+      "final_score": 23.5,
+      "positives": 2,
+      "negatives": 1,
+      "action": "中性觀望",
+      "action_color": "#888",
+      "price": 482.5,
+      "rsi": 49.0,
+      "vol_ratio": 0.66,
+      "chg_pct": -4.27,
+      "ma20": 525.92,
+      "support": 457.0,
+      "chg5": -10.3,
+      "chg20": -7.2,
+      "above_ma20": false,
+      "pe": 27.5,
+      "buy_price": null,
+      "stop_suggest": null,
+      "tf_scores": {
+        "short": {
+          "weighted": -21.5,
+          "final_score": -12.9,
+          "action": "中性觀望",
+          "action_color": "#888",
+          "buy_price": null,
+          "stop_suggest": null
+        },
+        "medium": {
+          "weighted": 39.2,
+          "final_score": 23.5,
+          "action": "中性觀望",
+          "action_color": "#888",
+          "buy_price": null,
+          "stop_suggest": null
+        },
+        "long": {
+          "weighted": 61.4,
+          "final_score": 36.8,
+          "action": "觀察候選",
+          "action_color": "#f59e0b",
+          "buy_price": 458.38,
+          "stop_suggest": 447.86
+        }
+      },
+      "earnings_date": "2027-02-11",
+      "sector": "先進封裝",
+      "streak_days": 0,
+      "in_strong_sector": false
+    },
+    {
+      "stock_id": "3231",
+      "name": "緯創",
       "market": "TW",
       "votes": {
         "fundamental": 1,
@@ -859,8 +1259,8 @@
         "technical": -1
       },
       "vote_notes": {
-        "fundamental": "四維88分(A 體質優)｜強成長 YoY+88%｜毛利38.7%｜ROE47.8%",
-        "chip": "外資買超3,077張｜投信賣超3,625張",
+        "fundamental": "四維52分(C 體質中)｜強成長 YoY+143%·加速中｜毛利5.9%｜ROE48.7%",
+        "chip": "外資買超8,639張｜投信賣超7,835張",
         "technical": "跌破MA20（弱勢）"
       },
       "weighted": 32.5,
@@ -871,16 +1271,16 @@
       "negatives": 1,
       "action": "中性觀望",
       "action_color": "#888",
-      "price": 623.0,
-      "rsi": 30.6,
-      "vol_ratio": 1.21,
-      "chg_pct": -2.66,
-      "ma20": 827.4,
-      "support": 623.0,
-      "chg5": -20.8,
-      "chg20": -25.4,
+      "price": 141.0,
+      "rsi": 41.0,
+      "vol_ratio": 0.97,
+      "chg_pct": -3.75,
+      "ma20": 157.6,
+      "support": 141.0,
+      "chg5": -11.3,
+      "chg20": -10.2,
       "above_ma20": false,
-      "pe": 18.2,
+      "pe": 8.7,
       "buy_price": null,
       "stop_suggest": null,
       "tf_scores": {
@@ -905,18 +1305,83 @@
           "final_score": 33.6,
           "action": "觀察候選",
           "action_color": "#f59e0b",
-          "buy_price": 604.31,
-          "stop_suggest": 555.97
+          "buy_price": 136.77,
+          "stop_suggest": 125.83
         }
       },
-      "earnings_date": "2027-03-09",
+      "earnings_date": null,
+      "sector": "AI伺服器",
+      "streak_days": 0,
+      "in_strong_sector": false
+    },
+    {
+      "stock_id": "3189",
+      "name": "景碩",
+      "market": "TW",
+      "votes": {
+        "fundamental": 1,
+        "chip": 0.3,
+        "technical": -1
+      },
+      "vote_notes": {
+        "fundamental": "四維94分(A 體質優)｜強成長 YoY+513%·加速中｜毛利33.9%｜ROE23.5%",
+        "chip": "外資買超4,209張｜投信賣超5,796張",
+        "technical": "跌破MA20（弱勢）"
+      },
+      "weighted": 32.5,
+      "strategy_score": 0,
+      "signals": [],
+      "final_score": 19.5,
+      "positives": 2,
+      "negatives": 1,
+      "action": "中性觀望",
+      "action_color": "#888",
+      "price": 389.0,
+      "rsi": 37.2,
+      "vol_ratio": 1.41,
+      "chg_pct": -6.94,
+      "ma20": 514.05,
+      "support": 389.0,
+      "chg5": -22.2,
+      "chg20": -28.2,
+      "above_ma20": false,
+      "pe": 39.9,
+      "buy_price": null,
+      "stop_suggest": null,
+      "tf_scores": {
+        "short": {
+          "weighted": -35.0,
+          "final_score": -21.0,
+          "action": "中性觀望",
+          "action_color": "#888",
+          "buy_price": null,
+          "stop_suggest": null
+        },
+        "medium": {
+          "weighted": 32.5,
+          "final_score": 19.5,
+          "action": "中性觀望",
+          "action_color": "#888",
+          "buy_price": null,
+          "stop_suggest": null
+        },
+        "long": {
+          "weighted": 56.0,
+          "final_score": 33.6,
+          "action": "觀察候選",
+          "action_color": "#f59e0b",
+          "buy_price": 377.33,
+          "stop_suggest": 347.14
+        }
+      },
+      "earnings_date": "2027-01-29",
       "sector": "ABF載板",
       "streak_days": 0,
       "in_strong_sector": false
     },
     {
-      "stock_id": "4958",
-      "name": "臻鼎-KY",
+      "stock_id": "6147",
+      "name": "頎邦",
       "market": "TW",
       "votes": {
         "fundamental": 1,
@@ -924,8 +1389,8 @@
         "technical": -1
       },
       "vote_notes": {
-        "fundamental": "四維84分(A 體質優)｜強成長 YoY+63%·加速中｜毛利27.7%｜ROE16.5%",
-        "chip": "外資買超6,711張｜投信賣超4,693張",
+        "fundamental": "四維89分(A 體質優)｜強成長 YoY+112%·加速中｜毛利31.1%｜ROE12.3%",
+        "chip": "外資賣超1,182張｜投信買超2,435張｜投信領先卡位｜(TWSE暫無→FinMind備援)",
         "technical": "跌破MA20（弱勢）"
       },
       "weighted": 32.5,
@@ -936,16 +1401,16 @@
       "negatives": 1,
       "action": "中性觀望",
       "action_color": "#888",
-      "price": 269.5,
-      "rsi": 39.1,
-      "vol_ratio": 1.36,
-      "chg_pct": -5.93,
-      "ma20": 354.35,
-      "support": 269.5,
-      "chg5": -26.4,
-      "chg20": -27.3,
+      "price": 119.5,
+      "rsi": 47.8,
+      "vol_ratio": 0.8,
+      "chg_pct": -4.02,
+      "ma20": 132.7,
+      "support": 116.0,
+      "chg5": -7.0,
+      "chg20": -15.5,
       "above_ma20": false,
-      "pe": 25.3,
+      "pe": 21.9,
       "buy_price": null,
       "stop_suggest": null,
       "tf_scores": {
@@ -970,77 +1435,207 @@
           "final_score": 33.6,
           "action": "觀察候選",
           "action_color": "#f59e0b",
-          "buy_price": 261.42,
-          "stop_suggest": 240.51
+          "buy_price": 116.0,
+          "stop_suggest": 106.72
         }
       },
-      "earnings_date": "2027-03-09",
-      "sector": "ABF材料/CCL",
+      "earnings_date": null,
+      "sector": "先進封裝",
       "streak_days": 0,
       "in_strong_sector": false
     },
     {
-      "stock_id": "2357",
-      "name": "華碩",
+      "stock_id": "2327",
+      "name": "國巨",
       "market": "TW",
       "votes": {
         "fundamental": 1,
-        "chip": 0.09,
+        "chip": 0.3,
         "technical": -1
       },
       "vote_notes": {
-        "fundamental": "四維56分(C 體質中)｜強成長 YoY+105%·加速中｜毛利16.5%｜ROE26.4%",
-        "chip": "外資-263張(中性)",
-        "technical": "跌破MA20（弱勢）｜量比0.73x量縮"
+        "fundamental": "四維90分(A 體質優)｜強成長 YoY+88%·加速中｜毛利41.0%｜ROE25.3%",
+        "chip": "外資買超3,242張｜投信賣超4,184張",
+        "technical": "跌破MA20（弱勢）"
       },
-      "weighted": 27.2,
+      "weighted": 32.5,
       "strategy_score": 0,
       "signals": [],
-      "final_score": 16.3,
+      "final_score": 19.5,
       "positives": 2,
       "negatives": 1,
       "action": "中性觀望",
       "action_color": "#888",
-      "price": 713.0,
-      "rsi": 37.3,
-      "vol_ratio": 0.73,
-      "chg_pct": -3.91,
-      "ma20": 782.3,
-      "support": 713.0,
-      "chg5": -7.2,
-      "chg20": -13.7,
+      "price": 330.0,
+      "rsi": 54.8,
+      "vol_ratio": 0.81,
+      "chg_pct": 1.85,
+      "ma20": 347.93,
+      "support": 296.0,
+      "chg5": -7.8,
+      "chg20": -8.6,
       "above_ma20": false,
-      "pe": 8.6,
+      "pe": 18.7,
       "buy_price": null,
       "stop_suggest": null,
       "tf_scores": {
         "short": {
-          "weighted": -45.5,
-          "final_score": -27.3,
+          "weighted": -35.0,
+          "final_score": -21.0,
           "action": "中性觀望",
           "action_color": "#888",
           "buy_price": null,
           "stop_suggest": null
         },
         "medium": {
-          "weighted": 27.2,
-          "final_score": 16.3,
+          "weighted": 32.5,
+          "final_score": 19.5,
           "action": "中性觀望",
           "action_color": "#888",
           "buy_price": null,
           "stop_suggest": null
         },
         "long": {
-          "weighted": 51.8,
-          "final_score": 31.1,
+          "weighted": 56.0,
+          "final_score": 33.6,
           "action": "觀察候選",
           "action_color": "#f59e0b",
-          "buy_price": 691.61,
-          "stop_suggest": 636.28
+          "buy_price": 313.5,
+          "stop_suggest": 290.08
         }
       },
-      "earnings_date": "2027-03-09",
-      "sector": "PC品牌系統",
+      "earnings_date": "2027-02-25",
+      "sector": "被動元件",
+      "streak_days": 0,
+      "in_strong_sector": false
+    },
+    {
+      "stock_id": "2609",
+      "name": "陽明",
+      "market": "TW",
+      "votes": {
+        "fundamental": 1,
+        "chip": 0.3,
+        "technical": -1
+      },
+      "vote_notes": {
+        "fundamental": "四維94分(A 體質優)｜強成長 YoY+208%·加速中｜毛利37.2%｜ROE21.6%",
+        "chip": "外資賣超2,886張｜投信買超3,571張｜投信領先卡位",
+        "technical": "跌破MA20（弱勢）｜量比0.66x量縮"
+      },
+      "weighted": 32.5,
+      "strategy_score": 0,
+      "signals": [],
+      "final_score": 19.5,
+      "positives": 2,
+      "negatives": 1,
+      "action": "中性觀望",
+      "action_color": "#888",
+      "price": 56.5,
+      "rsi": 52.8,
+      "vol_ratio": 0.66,
+      "chg_pct": -0.88,
+      "ma20": 56.66,
+      "support": 53.0,
+      "chg5": -2.8,
+      "chg20": -5.7,
+      "above_ma20": false,
+      "pe": 7.0,
+      "buy_price": null,
+      "stop_suggest": null,
+      "tf_scores": {
+        "short": {
+          "weighted": -35.0,
+          "final_score": -21.0,
+          "action": "中性觀望",
+          "action_color": "#888",
+          "buy_price": null,
+          "stop_suggest": null
+        },
+        "medium": {
+          "weighted": 32.5,
+          "final_score": 19.5,
+          "action": "中性觀望",
+          "action_color": "#888",
+          "buy_price": null,
+          "stop_suggest": null
+        },
+        "long": {
+          "weighted": 56.0,
+          "final_score": 33.6,
+          "action": "觀察候選",
+          "action_color": "#f59e0b",
+          "buy_price": 53.67,
+          "stop_suggest": 51.94
+        }
+      },
+      "earnings_date": "2027-03-11",
+      "sector": "航運",
+      "streak_days": 0,
+      "in_strong_sector": false
+    },
+    {
+      "stock_id": "2382",
+      "name": "廣達",
+      "market": "TW",
+      "votes": {
+        "fundamental": 1,
+        "chip": 0.2,
+        "technical": -1
+      },
+      "vote_notes": {
+        "fundamental": "四維64分(B 體質良)｜強成長 YoY+125%·加速中｜毛利4.8%｜ROE33.3%",
+        "chip": "外資+267張(中性)｜投信買超1,024張",
+        "technical": "跌破MA20（弱勢）｜量比0.64x量縮"
+      },
+      "weighted": 30.0,
+      "strategy_score": 0,
+      "signals": [],
+      "final_score": 18.0,
+      "positives": 2,
+      "negatives": 1,
+      "action": "中性觀望",
+      "action_color": "#888",
+      "price": 258.5,
+      "rsi": 48.3,
+      "vol_ratio": 0.64,
+      "chg_pct": -2.45,
+      "ma20": 268.23,
+      "support": 252.0,
+      "chg5": -3.0,
+      "chg20": -1.5,
+      "above_ma20": false,
+      "pe": 10.0,
+      "buy_price": null,
+      "stop_suggest": null,
+      "tf_scores": {
+        "short": {
+          "weighted": -40.0,
+          "final_score": -24.0,
+          "action": "中性觀望",
+          "action_color": "#888",
+          "buy_price": null,
+          "stop_suggest": null
+        },
+        "medium": {
+          "weighted": 30.0,
+          "final_score": 18.0,
+          "action": "中性觀望",
+          "action_color": "#888",
+          "buy_price": null,
+          "stop_suggest": null
+        },
+        "long": {
+          "weighted": 54.0,
+          "final_score": 32.4,
+          "action": "觀察候選",
+          "action_color": "#f59e0b",
+          "buy_price": 252.0,
+          "stop_suggest": 231.84
+        }
+      },
+      "earnings_date": "2027-02-25",
+      "sector": "AI伺服器",
       "streak_days": 0,
       "in_strong_sector": false
     },
@@ -1050,25 +1645,25 @@
       "market": "TW",
       "votes": {
         "fundamental": 1,
-        "chip": 0.05,
+        "chip": 0.18,
         "technical": -1
       },
       "vote_notes": {
         "fundamental": "四維66分(B 體質良)｜強成長 YoY+138%·加速中｜毛利17.0%｜ROE25.9%",
-        "chip": "外資-153張(中性)",
-        "technical": "跌破MA20（弱勢）｜量比0.68x量縮"
+        "chip": "外資+78張(中性)｜投信買超920張",
+        "technical": "跌破MA20（弱勢）｜量比0.67x量縮"
       },
-      "weighted": 26.2,
+      "weighted": 29.5,
       "strategy_score": 0,
       "signals": [],
-      "final_score": 15.7,
+      "final_score": 17.7,
       "positives": 2,
       "negatives": 1,
       "action": "中性觀望",
       "action_color": "#888",
       "price": 114.0,
       "rsi": 40.0,
-      "vol_ratio": 0.68,
+      "vol_ratio": 0.67,
       "chg_pct": -2.15,
       "ma20": 125.45,
       "support": 114.0,
@@ -1080,24 +1675,24 @@
       "stop_suggest": null,
       "tf_scores": {
         "short": {
-          "weighted": -47.5,
-          "final_score": -28.5,
+          "weighted": -41.0,
+          "final_score": -24.6,
           "action": "中性觀望",
           "action_color": "#888",
           "buy_price": null,
           "stop_suggest": null
         },
         "medium": {
-          "weighted": 26.2,
-          "final_score": 15.7,
+          "weighted": 29.5,
+          "final_score": 17.7,
           "action": "中性觀望",
           "action_color": "#888",
           "buy_price": null,
           "stop_suggest": null
         },
         "long": {
-          "weighted": 51.0,
-          "final_score": 30.6,
+          "weighted": 53.6,
+          "final_score": 32.2,
           "action": "觀察候選",
           "action_color": "#f59e0b",
           "buy_price": 110.58,
@@ -1110,69 +1705,394 @@
       "in_strong_sector": false
     },
     {
-      "stock_id": "6669",
-      "name": "緯穎",
+      "stock_id": "6139",
+      "name": "亞翔",
       "market": "TW",
       "votes": {
         "fundamental": 1,
-        "chip": 0.04,
+        "chip": 0.07,
         "technical": -1
       },
       "vote_notes": {
-        "fundamental": "四維56分(C 體質中)｜強成長 YoY+77%·加速中｜毛利8.9%｜ROE49.7%",
-        "chip": "外資+265張(中性)",
-        "technical": "跌破MA20（弱勢）｜量比0.63x量縮"
+        "fundamental": "四維68分(B 體質良)｜強成長 YoY+44%｜毛利19.5%｜ROE75.0%",
+        "chip": "外資-201張(中性)",
+        "technical": "跌破MA20（弱勢）｜量比0.69x量縮"
       },
-      "weighted": 26.0,
+      "weighted": 26.7,
       "strategy_score": 0,
       "signals": [],
-      "final_score": 15.6,
+      "final_score": 16.0,
       "positives": 2,
       "negatives": 1,
       "action": "中性觀望",
       "action_color": "#888",
-      "price": 1370.0,
-      "rsi": 46.9,
-      "vol_ratio": 0.63,
-      "chg_pct": -1.79,
-      "ma20": 1499.0,
-      "support": 1325.0,
-      "chg5": -9.0,
-      "chg20": -5.5,
+      "price": 511.0,
+      "rsi": 42.7,
+      "vol_ratio": 0.69,
+      "chg_pct": -1.73,
+      "ma20": 574.85,
+      "support": 501.0,
+      "chg5": -11.7,
+      "chg20": -9.2,
       "above_ma20": false,
-      "pe": 5.0,
+      "pe": 9.4,
       "buy_price": null,
       "stop_suggest": null,
       "tf_scores": {
         "short": {
-          "weighted": -48.0,
-          "final_score": -28.8,
+          "weighted": -46.5,
+          "final_score": -27.9,
           "action": "中性觀望",
           "action_color": "#888",
           "buy_price": null,
           "stop_suggest": null
         },
         "medium": {
-          "weighted": 26.0,
-          "final_score": 15.6,
+          "weighted": 26.7,
+          "final_score": 16.0,
           "action": "中性觀望",
           "action_color": "#888",
           "buy_price": null,
           "stop_suggest": null
         },
         "long": {
-          "weighted": 50.8,
-          "final_score": 30.5,
+          "weighted": 51.4,
+          "final_score": 30.8,
           "action": "觀察候選",
           "action_color": "#f59e0b",
-          "buy_price": 1325.0,
-          "stop_suggest": 1219.0
+          "buy_price": 501.0,
+          "stop_suggest": 460.92
         }
       },
-      "earnings_date": "2027-02-25",
-      "sector": "AI伺服器",
+      "earnings_date": null,
+      "sector": "重電廠務",
       "streak_days": 0,
       "in_strong_sector": false
+    },
+    {
+      "stock_id": "3017",
+      "name": "奇鋐",
+      "market": "TW",
+      "votes": {
+        "fundamental": 1,
+        "chip": 0.06,
+        "technical": -1
+      },
+      "vote_notes": {
+        "fundamental": "四維78分(B 體質良)｜強成長 YoY+114%｜毛利33.9%｜ROE74.8%",
+        "chip": "外資-72張(中性)",
+        "technical": "跌破MA20（弱勢）"
+      },
+      "weighted": 26.5,
+      "strategy_score": 0,
+      "signals": [],
+      "final_score": 15.9,
+      "positives": 2,
+      "negatives": 1,
+      "action": "中性觀望",
+      "action_color": "#888",
+      "price": 2205.0,
+      "rsi": 41.1,
+      "vol_ratio": 0.82,
+      "chg_pct": -5.57,
+      "ma20": 2610.75,
+      "support": 2205.0,
+      "chg5": -15.7,
+      "chg20": -10.7,
+      "above_ma20": false,
+      "pe": 24.3,
+      "buy_price": null,
+      "stop_suggest": null,
+      "tf_scores": {
+        "short": {
+          "weighted": -47.0,
+          "final_score": -28.2,
+          "action": "中性觀望",
+          "action_color": "#888",
+          "buy_price": null,
+          "stop_suggest": null
+        },
+        "medium": {
+          "weighted": 26.5,
+          "final_score": 15.9,
+          "action": "中性觀望",
+          "action_color": "#888",
+          "buy_price": null,
+          "stop_suggest": null
+        },
+        "long": {
+          "weighted": 51.2,
+          "final_score": 30.7,
+          "action": "觀察候選",
+          "action_color": "#f59e0b",
+          "buy_price": 2138.85,
+          "stop_suggest": 1967.74
+        }
+      },
+      "earnings_date": "2027-03-10",
+      "sector": "散熱電源",
+      "streak_days": 0,
+      "in_strong_sector": false
+    },
+    {
+      "stock_id": "2357",
+      "name": "華碩",
+      "market": "TW",
+      "votes": {
+        "fundamental": 1,
+        "chip": 0.03,
+        "technical": -1
+      },
+      "vote_notes": {
+        "fundamental": "四維56分(C 體質中)｜強成長 YoY+105%·加速中｜毛利16.5%｜ROE26.4%",
+        "chip": "外資+179張(中性)",
+        "technical": "跌破MA20（弱勢）｜量比0.71x量縮"
+      },
+      "weighted": 25.7,
+      "strategy_score": 0,
+      "signals": [],
+      "final_score": 15.4,
+      "positives": 2,
+      "negatives": 1,
+      "action": "中性觀望",
+      "action_color": "#888",
+      "price": 713.0,
+      "rsi": 37.3,
+      "vol_ratio": 0.71,
+      "chg_pct": -3.91,
+      "ma20": 782.3,
+      "support": 713.0,
+      "chg5": -7.2,
+      "chg20": -13.7,
+      "above_ma20": false,
+      "pe": 8.6,
+      "buy_price": null,
+      "stop_suggest": null,
+      "tf_scores": {
+        "short": {
+          "weighted": -48.5,
+          "final_score": -29.1,
+          "action": "中性觀望",
+          "action_color": "#888",
+          "buy_price": null,
+          "stop_suggest": null
+        },
+        "medium": {
+          "weighted": 25.7,
+          "final_score": 15.4,
+          "action": "中性觀望",
+          "action_color": "#888",
+          "buy_price": null,
+          "stop_suggest": null
+        },
+        "long": {
+          "weighted": 50.6,
+          "final_score": 30.4,
+          "action": "觀察候選",
+          "action_color": "#f59e0b",
+          "buy_price": 691.61,
+          "stop_suggest": 636.28
+        }
+      },
+      "earnings_date": "2027-03-09",
+      "sector": "PC品牌系統",
+      "streak_days": 0,
+      "in_strong_sector": false
+    },
+    {
+      "stock_id": "2454",
+      "name": "聯發科",
+      "market": "TW",
+      "votes": {
+        "fundamental": 1,
+        "chip": 0.02,
+        "technical": -1
+      },
+      "vote_notes": {
+        "fundamental": "四維94分(A 體質優)｜強成長 YoY+52%·加速中｜毛利46.3%｜ROE24.2%",
+        "chip": "外資+380張(中性)",
+        "technical": "跌破MA20（弱勢）｜量比0.58x量縮"
+      },
+      "weighted": 25.5,
+      "strategy_score": 0,
+      "signals": [],
+      "final_score": 15.3,
+      "positives": 2,
+      "negatives": 1,
+      "action": "中性觀望",
+      "action_color": "#888",
+      "price": 3355.0,
+      "rsi": 42.7,
+      "vol_ratio": 0.58,
+      "chg_pct": -2.75,
+      "ma20": 3744.5,
+      "support": 3350.0,
+      "chg5": -11.1,
+      "chg20": -12.6,
+      "above_ma20": false,
+      "pe": 53.8,
+      "buy_price": null,
+      "stop_suggest": null,
+      "tf_scores": {
+        "short": {
+          "weighted": -49.0,
+          "final_score": -29.4,
+          "action": "中性觀望",
+          "action_color": "#888",
+          "buy_price": null,
+          "stop_suggest": null
+        },
+        "medium": {
+          "weighted": 25.5,
+          "final_score": 15.3,
+          "action": "中性觀望",
+          "action_color": "#888",
+          "buy_price": null,
+          "stop_suggest": null
+        },
+        "long": {
+          "weighted": 50.4,
+          "final_score": 30.2,
+          "action": "觀察候選",
+          "action_color": "#f59e0b",
+          "buy_price": 3350.0,
+          "stop_suggest": 3082.0
+        }
+      },
+      "earnings_date": "2027-02-11",
+      "sector": "IC設計",
+      "streak_days": 0,
+      "in_strong_sector": false
+    },
+    {
+      "stock_id": "6223",
+      "name": "旺矽",
+      "market": "TW",
+      "votes": {
+        "fundamental": 1,
+        "chip": 0.01,
+        "technical": -1
+      },
+      "vote_notes": {
+        "fundamental": "四維94分(A 體質優)｜強成長 YoY+106%·加速中｜毛利61.7%｜ROE41.4%",
+        "chip": "外資-71張(中性)｜(TWSE暫無→FinMind備援)",
+        "technical": "跌破MA20（弱勢）"
+      },
+      "weighted": 25.2,
+      "strategy_score": 0,
+      "signals": [],
+      "final_score": 15.1,
+      "positives": 2,
+      "negatives": 1,
+      "action": "中性觀望",
+      "action_color": "#888",
+      "price": 3700.0,
+      "rsi": 49.2,
+      "vol_ratio": 1.0,
+      "chg_pct": -5.73,
+      "ma20": 4206.25,
+      "support": 3560.0,
+      "chg5": -12.4,
+      "chg20": -7.4,
+      "above_ma20": false,
+      "pe": 64.8,
+      "buy_price": null,
+      "stop_suggest": null,
+      "tf_scores": {
+        "short": {
+          "weighted": -49.5,
+          "final_score": -29.7,
+          "action": "中性觀望",
+          "action_color": "#888",
+          "buy_price": null,
+          "stop_suggest": null
+        },
+        "medium": {
+          "weighted": 25.2,
+          "final_score": 15.1,
+          "action": "中性觀望",
+          "action_color": "#888",
+          "buy_price": null,
+          "stop_suggest": null
+        },
+        "long": {
+          "weighted": 50.2,
+          "final_score": 30.1,
+          "action": "觀察候選",
+          "action_color": "#f59e0b",
+          "buy_price": 3560.0,
+          "stop_suggest": 3275.2
+        }
+      },
+      "earnings_date": null,
+      "sector": "IC測試",
+      "streak_days": 0,
+      "in_strong_sector": true
+    },
+    {
+      "stock_id": "6515",
+      "name": "穎崴",
+      "market": "TW",
+      "votes": {
+        "fundamental": 1,
+        "chip": 0.01,
+        "technical": -1
+      },
+      "vote_notes": {
+        "fundamental": "四維100分(A 體質優)｜強成長 YoY+174%·加速中｜毛利40.5%｜ROE42.3%",
+        "chip": "外資+40張(中性)",
+        "technical": "跌破MA20（弱勢）"
+      },
+      "weighted": 25.2,
+      "strategy_score": 0,
+      "signals": [],
+      "final_score": 15.1,
+      "positives": 2,
+      "negatives": 1,
+      "action": "中性觀望",
+      "action_color": "#888",
+      "price": 2940.0,
+      "rsi": 48.7,
+      "vol_ratio": 1.09,
+      "chg_pct": -4.55,
+      "ma20": 3385.0,
+      "support": 2885.0,
+      "chg5": -15.6,
+      "chg20": -14.7,
+      "above_ma20": false,
+      "pe": 36.6,
+      "buy_price": null,
+      "stop_suggest": null,
+      "tf_scores": {
+        "short": {
+          "weighted": -49.5,
+          "final_score": -29.7,
+          "action": "中性觀望",
+          "action_color": "#888",
+          "buy_price": null,
+          "stop_suggest": null
+        },
+        "medium": {
+          "weighted": 25.2,
+          "final_score": 15.1,
+          "action": "中性觀望",
+          "action_color": "#888",
+          "buy_price": null,
+          "stop_suggest": null
+        },
+        "long": {
+          "weighted": 50.2,
+          "final_score": 30.1,
+          "action": "觀察候選",
+          "action_color": "#f59e0b",
+          "buy_price": 2885.0,
+          "stop_suggest": 2654.2
+        }
+      },
+      "earnings_date": null,
+      "sector": "IC測試",
+      "streak_days": 0,
+      "in_strong_sector": true
     },
     {
       "stock_id": "6274",
@@ -1180,12 +2100,12 @@
       "market": "TW",
       "votes": {
         "fundamental": 1,
-        "chip": 0,
+        "chip": -0.0,
         "technical": -1
       },
       "vote_notes": {
         "fundamental": "四維76分(B 體質良)｜強成長 YoY+260%·加速中｜毛利36.9%｜ROE54.8%",
-        "chip": "查無此股當日法人資料",
+        "chip": "外資+211張(中性)｜(TWSE暫無→FinMind備援)",
         "technical": "跌破MA20（弱勢）"
       },
       "weighted": 25.0,
@@ -1198,7 +2118,7 @@
       "action_color": "#888",
       "price": 553.0,
       "rsi": 34.6,
-      "vol_ratio": 0.83,
+      "vol_ratio": 0.82,
       "chg_pct": -2.12,
       "ma20": 718.85,
       "support": 553.0,
@@ -1250,7 +2170,7 @@
       },
       "vote_notes": {
         "fundamental": "四維94分(A 體質優)｜強成長 YoY+178%·加速中｜毛利47.4%｜ROE17.5%",
-        "chip": "外資+443張(中性)",
+        "chip": "外資+255張(中性)",
         "technical": "跌破MA20（弱勢）｜量比0.42x量縮"
       },
       "weighted": 25.0,
@@ -1302,21 +2222,21 @@
       "earnings_date": null,
       "sector": "CPO光通訊",
       "streak_days": 0,
-      "in_strong_sector": false
+      "in_strong_sector": true
     },
     {
-      "stock_id": "2481",
-      "name": "強茂",
+      "stock_id": "6442",
+      "name": "光聖",
       "market": "TW",
       "votes": {
         "fundamental": 1,
-        "chip": 0.0,
+        "chip": -0.0,
         "technical": -1
       },
       "vote_notes": {
-        "fundamental": "四維88分(A 體質優)｜強成長 YoY+115%·加速中｜毛利37.3%｜ROE17.3%",
-        "chip": "外資+69張(中性)",
-        "technical": "跌破MA20（弱勢）｜量比0.63x量縮"
+        "fundamental": "四維100分(A 體質優)｜強成長 YoY+123%·加速中｜毛利59.3%｜ROE33.1%",
+        "chip": "外資+181張(中性)",
+        "technical": "跌破MA20（弱勢）｜量比0.66x量縮"
       },
       "weighted": 25.0,
       "strategy_score": 0,
@@ -1326,16 +2246,16 @@
       "negatives": 1,
       "action": "中性觀望",
       "action_color": "#888",
-      "price": 80.7,
-      "rsi": 43.8,
-      "vol_ratio": 0.63,
-      "chg_pct": -2.65,
-      "ma20": 93.93,
-      "support": 80.7,
-      "chg5": -13.3,
-      "chg20": -23.5,
+      "price": 826.0,
+      "rsi": 44.7,
+      "vol_ratio": 0.66,
+      "chg_pct": -5.06,
+      "ma20": 988.7,
+      "support": 826.0,
+      "chg5": -16.6,
+      "chg20": -14.8,
       "above_ma20": false,
-      "pe": 17.3,
+      "pe": 18.6,
       "buy_price": null,
       "stop_suggest": null,
       "tf_scores": {
@@ -1360,209 +2280,14 @@
           "final_score": 30.0,
           "action": "觀察候選",
           "action_color": "#f59e0b",
-          "buy_price": 78.28,
-          "stop_suggest": 72.02
+          "buy_price": 801.22,
+          "stop_suggest": 737.12
         }
       },
       "earnings_date": null,
-      "sector": "先進封裝",
+      "sector": "CPO光通訊",
       "streak_days": 0,
-      "in_strong_sector": false
-    },
-    {
-      "stock_id": "6239",
-      "name": "力成",
-      "market": "TW",
-      "votes": {
-        "fundamental": 1,
-        "chip": 0.0,
-        "technical": -1
-      },
-      "vote_notes": {
-        "fundamental": "四維84分(A 體質優)｜強成長 YoY+71%｜毛利24.0%｜ROE25.1%",
-        "chip": "外資-366張(中性)",
-        "technical": "跌破MA20（弱勢）｜量比0.6x量縮"
-      },
-      "weighted": 25.0,
-      "strategy_score": 0,
-      "signals": [],
-      "final_score": 15.0,
-      "positives": 1,
-      "negatives": 1,
-      "action": "中性觀望",
-      "action_color": "#888",
-      "price": 179.5,
-      "rsi": 43.8,
-      "vol_ratio": 0.6,
-      "chg_pct": -3.75,
-      "ma20": 203.47,
-      "support": 179.5,
-      "chg5": -12.7,
-      "chg20": -16.3,
-      "above_ma20": false,
-      "pe": 15.5,
-      "buy_price": null,
-      "stop_suggest": null,
-      "tf_scores": {
-        "short": {
-          "weighted": -50.0,
-          "final_score": -30.0,
-          "action": "賣出/避開",
-          "action_color": "#dc2626",
-          "buy_price": null,
-          "stop_suggest": null
-        },
-        "medium": {
-          "weighted": 25.0,
-          "final_score": 15.0,
-          "action": "中性觀望",
-          "action_color": "#888",
-          "buy_price": null,
-          "stop_suggest": null
-        },
-        "long": {
-          "weighted": 50.0,
-          "final_score": 30.0,
-          "action": "觀察候選",
-          "action_color": "#f59e0b",
-          "buy_price": 174.12,
-          "stop_suggest": 160.19
-        }
-      },
-      "earnings_date": "2027-01-26",
-      "sector": "先進封裝",
-      "streak_days": 0,
-      "in_strong_sector": false
-    },
-    {
-      "stock_id": "6147",
-      "name": "頎邦",
-      "market": "TW",
-      "votes": {
-        "fundamental": 1,
-        "chip": 0,
-        "technical": -1
-      },
-      "vote_notes": {
-        "fundamental": "四維89分(A 體質優)｜強成長 YoY+112%·加速中｜毛利31.1%｜ROE12.3%",
-        "chip": "查無此股當日法人資料",
-        "technical": "跌破MA20（弱勢）"
-      },
-      "weighted": 25.0,
-      "strategy_score": 0,
-      "signals": [],
-      "final_score": 15.0,
-      "positives": 1,
-      "negatives": 1,
-      "action": "中性觀望",
-      "action_color": "#888",
-      "price": 119.5,
-      "rsi": 47.8,
-      "vol_ratio": 0.81,
-      "chg_pct": -4.02,
-      "ma20": 132.7,
-      "support": 116.0,
-      "chg5": -7.0,
-      "chg20": -15.5,
-      "above_ma20": false,
-      "pe": 21.9,
-      "buy_price": null,
-      "stop_suggest": null,
-      "tf_scores": {
-        "short": {
-          "weighted": -50.0,
-          "final_score": -30.0,
-          "action": "賣出/避開",
-          "action_color": "#dc2626",
-          "buy_price": null,
-          "stop_suggest": null
-        },
-        "medium": {
-          "weighted": 25.0,
-          "final_score": 15.0,
-          "action": "中性觀望",
-          "action_color": "#888",
-          "buy_price": null,
-          "stop_suggest": null
-        },
-        "long": {
-          "weighted": 50.0,
-          "final_score": 30.0,
-          "action": "觀察候選",
-          "action_color": "#f59e0b",
-          "buy_price": 116.0,
-          "stop_suggest": 106.72
-        }
-      },
-      "earnings_date": null,
-      "sector": "先進封裝",
-      "streak_days": 0,
-      "in_strong_sector": false
-    },
-    {
-      "stock_id": "6187",
-      "name": "萬潤",
-      "market": "TW",
-      "votes": {
-        "fundamental": 1,
-        "chip": 0,
-        "technical": -1
-      },
-      "vote_notes": {
-        "fundamental": "四維100分(A 體質優)｜強成長 YoY+235%·加速中｜毛利48.5%｜ROE30.0%",
-        "chip": "查無此股當日法人資料",
-        "technical": "跌破MA20（弱勢）"
-      },
-      "weighted": 25.0,
-      "strategy_score": 0,
-      "signals": [],
-      "final_score": 15.0,
-      "positives": 1,
-      "negatives": 1,
-      "action": "中性觀望",
-      "action_color": "#888",
-      "price": 672.0,
-      "rsi": 48.8,
-      "vol_ratio": 0.88,
-      "chg_pct": -1.61,
-      "ma20": 737.6,
-      "support": 625.0,
-      "chg5": -10.5,
-      "chg20": -13.1,
-      "above_ma20": false,
-      "pe": 28.4,
-      "buy_price": null,
-      "stop_suggest": null,
-      "tf_scores": {
-        "short": {
-          "weighted": -50.0,
-          "final_score": -30.0,
-          "action": "賣出/避開",
-          "action_color": "#dc2626",
-          "buy_price": null,
-          "stop_suggest": null
-        },
-        "medium": {
-          "weighted": 25.0,
-          "final_score": 15.0,
-          "action": "中性觀望",
-          "action_color": "#888",
-          "buy_price": null,
-          "stop_suggest": null
-        },
-        "long": {
-          "weighted": 50.0,
-          "final_score": 30.0,
-          "action": "觀察候選",
-          "action_color": "#f59e0b",
-          "buy_price": 638.4,
-          "stop_suggest": 612.5
-        }
-      },
-      "earnings_date": "2027-02-09",
-      "sector": "半導體設備",
-      "streak_days": 0,
-      "in_strong_sector": false
+      "in_strong_sector": true
     },
     {
       "stock_id": "3583",
@@ -1575,7 +2300,7 @@
       },
       "vote_notes": {
         "fundamental": "四維80分(A 體質優)｜強成長 YoY+43%·加速中｜毛利41.3%｜ROE16.6%",
-        "chip": "外資-12張(中性)",
+        "chip": "外資+508張(中性)",
         "technical": "跌破MA20（弱勢）"
       },
       "weighted": 25.0,
@@ -1588,7 +2313,7 @@
       "action_color": "#888",
       "price": 350.5,
       "rsi": 44.9,
-      "vol_ratio": 0.91,
+      "vol_ratio": 0.89,
       "chg_pct": -3.44,
       "ma20": 409.98,
       "support": 350.5,
@@ -1635,13 +2360,13 @@
       "market": "TW",
       "votes": {
         "fundamental": 1,
-        "chip": 0,
+        "chip": 0.0,
         "technical": -1
       },
       "vote_notes": {
         "fundamental": "四維78分(B 體質良)｜強成長 YoY+130%｜毛利18.8%｜ROE37.9%",
-        "chip": "查無此股當日法人資料",
-        "technical": "跌破MA20（弱勢）｜量比0.6x量縮"
+        "chip": "外資+601張(中性)｜(TWSE暫無→FinMind備援)",
+        "technical": "跌破MA20（弱勢）｜量比0.59x量縮"
       },
       "weighted": 25.0,
       "strategy_score": 0,
@@ -1653,7 +2378,7 @@
       "action_color": "#888",
       "price": 75.5,
       "rsi": 50.1,
-      "vol_ratio": 0.6,
+      "vol_ratio": 0.59,
       "chg_pct": -0.92,
       "ma20": 79.71,
       "support": 70.0,
@@ -1695,136 +2420,6 @@
       "in_strong_sector": false
     },
     {
-      "stock_id": "2492",
-      "name": "華新科",
-      "market": "TW",
-      "votes": {
-        "fundamental": 1,
-        "chip": 0.0,
-        "technical": -1
-      },
-      "vote_notes": {
-        "fundamental": "四維94分(A 體質優)｜強成長 YoY+117%·加速中｜毛利27.8%｜ROE15.7%",
-        "chip": "外資+199張(中性)",
-        "technical": "跌破MA20（弱勢）"
-      },
-      "weighted": 25.0,
-      "strategy_score": 0,
-      "signals": [],
-      "final_score": 15.0,
-      "positives": 1,
-      "negatives": 1,
-      "action": "中性觀望",
-      "action_color": "#888",
-      "price": 212.5,
-      "rsi": 56.1,
-      "vol_ratio": 0.95,
-      "chg_pct": 2.41,
-      "ma20": 223.15,
-      "support": 187.5,
-      "chg5": -8.0,
-      "chg20": -8.4,
-      "above_ma20": false,
-      "pe": 18.6,
-      "buy_price": null,
-      "stop_suggest": null,
-      "tf_scores": {
-        "short": {
-          "weighted": -50.0,
-          "final_score": -30.0,
-          "action": "賣出/避開",
-          "action_color": "#dc2626",
-          "buy_price": null,
-          "stop_suggest": null
-        },
-        "medium": {
-          "weighted": 25.0,
-          "final_score": 15.0,
-          "action": "中性觀望",
-          "action_color": "#888",
-          "buy_price": null,
-          "stop_suggest": null
-        },
-        "long": {
-          "weighted": 50.0,
-          "final_score": 30.0,
-          "action": "觀察候選",
-          "action_color": "#f59e0b",
-          "buy_price": 201.88,
-          "stop_suggest": 185.73
-        }
-      },
-      "earnings_date": "2027-02-24",
-      "sector": "被動元件",
-      "streak_days": 0,
-      "in_strong_sector": true
-    },
-    {
-      "stock_id": "8299",
-      "name": "群聯",
-      "market": "TW",
-      "votes": {
-        "fundamental": 1,
-        "chip": 0,
-        "technical": -1
-      },
-      "vote_notes": {
-        "fundamental": "四維82分(A 體質優)｜強成長 YoY+1184%·加速中｜毛利59.9%｜ROE102.3%",
-        "chip": "查無此股當日法人資料",
-        "technical": "跌破MA20（弱勢）｜量比0.65x量縮"
-      },
-      "weighted": 25.0,
-      "strategy_score": 0,
-      "signals": [],
-      "final_score": 15.0,
-      "positives": 1,
-      "negatives": 1,
-      "action": "中性觀望",
-      "action_color": "#888",
-      "price": 1420.0,
-      "rsi": 49.7,
-      "vol_ratio": 0.65,
-      "chg_pct": -1.01,
-      "ma20": 1544.87,
-      "support": 1266.61,
-      "chg5": -10.9,
-      "chg20": -3.6,
-      "above_ma20": false,
-      "pe": 4.1,
-      "buy_price": null,
-      "stop_suggest": null,
-      "tf_scores": {
-        "short": {
-          "weighted": -50.0,
-          "final_score": -30.0,
-          "action": "賣出/避開",
-          "action_color": "#dc2626",
-          "buy_price": null,
-          "stop_suggest": null
-        },
-        "medium": {
-          "weighted": 25.0,
-          "final_score": 15.0,
-          "action": "中性觀望",
-          "action_color": "#888",
-          "buy_price": null,
-          "stop_suggest": null
-        },
-        "long": {
-          "weighted": 50.0,
-          "final_score": 30.0,
-          "action": "觀察候選",
-          "action_color": "#f59e0b",
-          "buy_price": 1349.0,
-          "stop_suggest": 1241.28
-        }
-      },
-      "earnings_date": null,
-      "sector": "記憶體",
-      "streak_days": 0,
-      "in_strong_sector": false
-    },
-    {
       "stock_id": "3019",
       "name": "亞光",
       "market": "TW",
@@ -1835,7 +2430,7 @@
       },
       "vote_notes": {
         "fundamental": "四維90分(A 體質優)｜強成長 YoY+61%｜毛利23.2%｜ROE23.3%",
-        "chip": "外資-195張(中性)",
+        "chip": "外資-233張(中性)",
         "technical": "跌破MA20（弱勢）｜量比0.51x量縮"
       },
       "weighted": 25.0,
@@ -1890,73 +2485,8 @@
       "in_strong_sector": false
     },
     {
-      "stock_id": "5536",
-      "name": "聖暉",
-      "market": "TW",
-      "votes": {
-        "fundamental": 1,
-        "chip": 0,
-        "technical": -1
-      },
-      "vote_notes": {
-        "fundamental": "四維84分(A 體質優)｜強成長 YoY+134%·加速中｜毛利24.3%｜ROE47.2%",
-        "chip": "查無此股當日法人資料",
-        "technical": "跌破MA20（弱勢）｜量比0.55x量縮"
-      },
-      "weighted": 25.0,
-      "strategy_score": 0,
-      "signals": [],
-      "final_score": 15.0,
-      "positives": 1,
-      "negatives": 1,
-      "action": "中性觀望",
-      "action_color": "#888",
-      "price": 634.0,
-      "rsi": 54.1,
-      "vol_ratio": 0.55,
-      "chg_pct": 1.44,
-      "ma20": 654.5,
-      "support": 591.0,
-      "chg5": -6.5,
-      "chg20": -6.9,
-      "above_ma20": false,
-      "pe": 14.2,
-      "buy_price": null,
-      "stop_suggest": null,
-      "tf_scores": {
-        "short": {
-          "weighted": -50.0,
-          "final_score": -30.0,
-          "action": "賣出/避開",
-          "action_color": "#dc2626",
-          "buy_price": null,
-          "stop_suggest": null
-        },
-        "medium": {
-          "weighted": 25.0,
-          "final_score": 15.0,
-          "action": "中性觀望",
-          "action_color": "#888",
-          "buy_price": null,
-          "stop_suggest": null
-        },
-        "long": {
-          "weighted": 50.0,
-          "final_score": 30.0,
-          "action": "觀察候選",
-          "action_color": "#f59e0b",
-          "buy_price": 602.3,
-          "stop_suggest": 579.18
-        }
-      },
-      "earnings_date": null,
-      "sector": "重電廠務",
-      "streak_days": 0,
-      "in_strong_sector": false
-    },
-    {
-      "stock_id": "2404",
-      "name": "漢唐",
+      "stock_id": "2352",
+      "name": "佳世達",
       "market": "TW",
       "votes": {
         "fundamental": 1,
@@ -1964,9 +2494,9 @@
         "technical": -1
       },
       "vote_notes": {
-        "fundamental": "四維78分(B 體質良)｜強成長 YoY+50%｜毛利26.2%｜ROE81.0%",
-        "chip": "外資-1張(中性)",
-        "technical": "跌破MA20（弱勢）｜量比0.6x量縮"
+        "fundamental": "四維46分(C 體質中)｜強成長 YoY+133%·加速中｜毛利17.3%｜ROE11.7%",
+        "chip": "外資+417張(中性)",
+        "technical": "跌破MA20（弱勢）｜量比0.77x量縮"
       },
       "weighted": 25.0,
       "strategy_score": 0,
@@ -1976,16 +2506,16 @@
       "negatives": 1,
       "action": "中性觀望",
       "action_color": "#888",
-      "price": 847.0,
-      "rsi": 47.1,
-      "vol_ratio": 0.6,
-      "chg_pct": 0.12,
-      "ma20": 923.35,
-      "support": 817.0,
-      "chg5": -13.3,
-      "chg20": -8.7,
+      "price": 24.5,
+      "rsi": 51.7,
+      "vol_ratio": 0.77,
+      "chg_pct": -1.61,
+      "ma20": 25.28,
+      "support": 23.6,
+      "chg5": -5.0,
+      "chg20": -6.0,
       "above_ma20": false,
-      "pe": 11.4,
+      "pe": 25.0,
       "buy_price": null,
       "stop_suggest": null,
       "tf_scores": {
@@ -2010,148 +2540,18 @@
           "final_score": 30.0,
           "action": "觀察候選",
           "action_color": "#f59e0b",
-          "buy_price": 817.0,
-          "stop_suggest": 751.64
-        }
-      },
-      "earnings_date": null,
-      "sector": "重電廠務",
-      "streak_days": 0,
-      "in_strong_sector": false
-    },
-    {
-      "stock_id": "1519",
-      "name": "華城",
-      "market": "TW",
-      "votes": {
-        "fundamental": 1,
-        "chip": -0.0,
-        "technical": -1
-      },
-      "vote_notes": {
-        "fundamental": "四維88分(A 體質優)｜強成長 YoY+33%·加速中｜毛利45.0%｜ROE58.8%",
-        "chip": "外資-263張(中性)",
-        "technical": "跌破MA20（弱勢）"
-      },
-      "weighted": 25.0,
-      "strategy_score": 0,
-      "signals": [],
-      "final_score": 15.0,
-      "positives": 1,
-      "negatives": 1,
-      "action": "中性觀望",
-      "action_color": "#888",
-      "price": 483.0,
-      "rsi": 59.0,
-      "vol_ratio": 1.12,
-      "chg_pct": -0.51,
-      "ma20": 491.82,
-      "support": 421.5,
-      "chg5": -5.1,
-      "chg20": 3.3,
-      "above_ma20": false,
-      "pe": 29.5,
-      "buy_price": null,
-      "stop_suggest": null,
-      "tf_scores": {
-        "short": {
-          "weighted": -50.0,
-          "final_score": -30.0,
-          "action": "賣出/避開",
-          "action_color": "#dc2626",
-          "buy_price": null,
-          "stop_suggest": null
-        },
-        "medium": {
-          "weighted": 25.0,
-          "final_score": 15.0,
-          "action": "中性觀望",
-          "action_color": "#888",
-          "buy_price": null,
-          "stop_suggest": null
-        },
-        "long": {
-          "weighted": 50.0,
-          "final_score": 30.0,
-          "action": "觀察候選",
-          "action_color": "#f59e0b",
-          "buy_price": 458.85,
-          "stop_suggest": 422.14
-        }
-      },
-      "earnings_date": null,
-      "sector": "重電廠務",
-      "streak_days": 0,
-      "in_strong_sector": false
-    },
-    {
-      "stock_id": "2615",
-      "name": "萬海",
-      "market": "TW",
-      "votes": {
-        "fundamental": 1,
-        "chip": -0.0,
-        "technical": -1
-      },
-      "vote_notes": {
-        "fundamental": "四維100分(A 體質優)｜強成長 YoY+113%·加速中｜毛利47.6%｜ROE28.2%",
-        "chip": "外資-431張(中性)",
-        "technical": "跌破MA20（弱勢）｜量比0.54x量縮"
-      },
-      "weighted": 25.0,
-      "strategy_score": 0,
-      "signals": [],
-      "final_score": 15.0,
-      "positives": 1,
-      "negatives": 1,
-      "action": "中性觀望",
-      "action_color": "#888",
-      "price": 97.9,
-      "rsi": 45.5,
-      "vol_ratio": 0.54,
-      "chg_pct": -2.1,
-      "ma20": 101.01,
-      "support": 95.0,
-      "chg5": -4.5,
-      "chg20": -8.1,
-      "above_ma20": false,
-      "pe": 5.4,
-      "buy_price": null,
-      "stop_suggest": null,
-      "tf_scores": {
-        "short": {
-          "weighted": -50.0,
-          "final_score": -30.0,
-          "action": "賣出/避開",
-          "action_color": "#dc2626",
-          "buy_price": null,
-          "stop_suggest": null
-        },
-        "medium": {
-          "weighted": 25.0,
-          "final_score": 15.0,
-          "action": "中性觀望",
-          "action_color": "#888",
-          "buy_price": null,
-          "stop_suggest": null
-        },
-        "long": {
-          "weighted": 50.0,
-          "final_score": 30.0,
-          "action": "觀察候選",
-          "action_color": "#f59e0b",
-          "buy_price": 95.0,
-          "stop_suggest": 87.4
+          "buy_price": 23.6,
+          "stop_suggest": 21.71
         }
       },
       "earnings_date": "2027-03-09",
-      "sector": "航運",
+      "sector": "網通設備",
       "streak_days": 0,
       "in_strong_sector": false
     },
     {
-      "stock_id": "2353",
-      "name": "宏碁",
+      "stock_id": "2383",
+      "name": "台光電",
       "market": "TW",
       "votes": {
         "fundamental": 1,
@@ -2159,9 +2559,9 @@
         "technical": -1
       },
       "vote_notes": {
-        "fundamental": "四維47分(C 體質中)｜強成長 YoY+92%｜毛利11.9%｜ROE14.7%",
-        "chip": "外資-434張(中性)",
-        "technical": "跌破MA20（弱勢）｜量比0.65x量縮"
+        "fundamental": "四維82分(A 體質優)｜強成長 YoY+262%·加速中｜毛利37.7%｜ROE78.9%",
+        "chip": "外資-468張(中性)",
+        "technical": "跌破MA20（弱勢）｜量比0.56x量縮"
       },
       "weighted": 24.8,
       "strategy_score": 0,
@@ -2171,16 +2571,16 @@
       "negatives": 2,
       "action": "中性觀望",
       "action_color": "#888",
-      "price": 26.7,
-      "rsi": 45.2,
-      "vol_ratio": 0.65,
-      "chg_pct": -2.02,
-      "ma20": 27.79,
-      "support": 26.65,
-      "chg5": -5.2,
-      "chg20": -8.4,
+      "price": 3550.0,
+      "rsi": 53.7,
+      "vol_ratio": 0.56,
+      "chg_pct": -3.01,
+      "ma20": 3727.5,
+      "support": 2810.0,
+      "chg5": -10.8,
+      "chg20": 0.3,
       "above_ma20": false,
-      "pe": 13.2,
+      "pe": 38.0,
       "buy_price": null,
       "stop_suggest": null,
       "tf_scores": {
@@ -2209,138 +2609,268 @@
           "stop_suggest": null
         }
       },
-      "earnings_date": "2027-03-11",
-      "sector": "PC品牌系統",
-      "streak_days": 0,
-      "in_strong_sector": false
-    },
-    {
-      "stock_id": "2383",
-      "name": "台光電",
-      "market": "TW",
-      "votes": {
-        "fundamental": 1,
-        "chip": -0.02,
-        "technical": -1
-      },
-      "vote_notes": {
-        "fundamental": "四維82分(A 體質優)｜強成長 YoY+262%·加速中｜毛利37.7%｜ROE78.9%",
-        "chip": "外資+40張(中性)",
-        "technical": "跌破MA20（弱勢）｜量比0.58x量縮"
-      },
-      "weighted": 24.5,
-      "strategy_score": 0,
-      "signals": [],
-      "final_score": 14.7,
-      "positives": 1,
-      "negatives": 2,
-      "action": "中性觀望",
-      "action_color": "#888",
-      "price": 3550.0,
-      "rsi": 53.7,
-      "vol_ratio": 0.58,
-      "chg_pct": -3.01,
-      "ma20": 3727.5,
-      "support": 2810.0,
-      "chg5": -10.8,
-      "chg20": 0.3,
-      "above_ma20": false,
-      "pe": 38.0,
-      "buy_price": null,
-      "stop_suggest": null,
-      "tf_scores": {
-        "short": {
-          "weighted": -51.0,
-          "final_score": -30.6,
-          "action": "賣出/避開",
-          "action_color": "#dc2626",
-          "buy_price": null,
-          "stop_suggest": null
-        },
-        "medium": {
-          "weighted": 24.5,
-          "final_score": 14.7,
-          "action": "中性觀望",
-          "action_color": "#888",
-          "buy_price": null,
-          "stop_suggest": null
-        },
-        "long": {
-          "weighted": 49.6,
-          "final_score": 29.8,
-          "action": "中性觀望",
-          "action_color": "#888",
-          "buy_price": null,
-          "stop_suggest": null
-        }
-      },
       "earnings_date": "2027-03-10",
-      "sector": "ABF載板",
+      "sector": "ABF材料/CCL",
       "streak_days": 0,
       "in_strong_sector": false
     },
     {
-      "stock_id": "7769",
-      "name": "鴻勁",
+      "stock_id": "3131",
+      "name": "弘塑",
       "market": "TW",
       "votes": {
         "fundamental": 1,
-        "chip": -0.02,
+        "chip": -0.01,
         "technical": -1
       },
       "vote_notes": {
-        "fundamental": "四維100分(A 體質優)｜強成長 YoY+98%｜毛利56.9%｜ROE42.5%",
-        "chip": "外資+282張(中性)",
+        "fundamental": "四維78分(B 體質良)｜強成長 YoY+49%·加速中｜毛利36.6%｜ROE34.4%",
+        "chip": "外資+120張(中性)｜(TWSE暫無→FinMind備援)",
         "technical": "跌破MA20（弱勢）"
       },
-      "weighted": 24.5,
+      "weighted": 24.8,
       "strategy_score": 0,
       "signals": [],
-      "final_score": 14.7,
+      "final_score": 14.8,
       "positives": 1,
       "negatives": 2,
       "action": "中性觀望",
       "action_color": "#888",
-      "price": 2585.0,
-      "rsi": 39.3,
-      "vol_ratio": 1.31,
-      "chg_pct": -3.72,
-      "ma20": 3122.5,
-      "support": 2585.0,
-      "chg5": -14.4,
-      "chg20": -26.2,
+      "price": 1170.0,
+      "rsi": 41.9,
+      "vol_ratio": 1.24,
+      "chg_pct": -6.4,
+      "ma20": 1471.0,
+      "support": 1170.0,
+      "chg5": -19.6,
+      "chg20": -20.7,
       "above_ma20": false,
-      "pe": 22.4,
+      "pe": 19.5,
       "buy_price": null,
       "stop_suggest": null,
       "tf_scores": {
         "short": {
-          "weighted": -51.0,
-          "final_score": -30.6,
+          "weighted": -50.5,
+          "final_score": -30.3,
           "action": "賣出/避開",
           "action_color": "#dc2626",
           "buy_price": null,
           "stop_suggest": null
         },
         "medium": {
-          "weighted": 24.5,
-          "final_score": 14.7,
+          "weighted": 24.8,
+          "final_score": 14.8,
           "action": "中性觀望",
           "action_color": "#888",
           "buy_price": null,
           "stop_suggest": null
         },
         "long": {
-          "weighted": 49.6,
-          "final_score": 29.8,
+          "weighted": 49.8,
+          "final_score": 29.9,
           "action": "中性觀望",
           "action_color": "#888",
           "buy_price": null,
           "stop_suggest": null
         }
       },
-      "earnings_date": "2027-03-11",
+      "earnings_date": null,
       "sector": "半導體設備",
+      "streak_days": 0,
+      "in_strong_sector": false
+    },
+    {
+      "stock_id": "6187",
+      "name": "萬潤",
+      "market": "TW",
+      "votes": {
+        "fundamental": 1,
+        "chip": -0.01,
+        "technical": -1
+      },
+      "vote_notes": {
+        "fundamental": "四維100分(A 體質優)｜強成長 YoY+235%·加速中｜毛利48.5%｜ROE30.0%",
+        "chip": "外資+17張(中性)｜(TWSE暫無→FinMind備援)",
+        "technical": "跌破MA20（弱勢）"
+      },
+      "weighted": 24.8,
+      "strategy_score": 0,
+      "signals": [],
+      "final_score": 14.8,
+      "positives": 1,
+      "negatives": 2,
+      "action": "中性觀望",
+      "action_color": "#888",
+      "price": 672.0,
+      "rsi": 48.8,
+      "vol_ratio": 0.87,
+      "chg_pct": -1.61,
+      "ma20": 737.6,
+      "support": 625.0,
+      "chg5": -10.5,
+      "chg20": -13.1,
+      "above_ma20": false,
+      "pe": 28.4,
+      "buy_price": null,
+      "stop_suggest": null,
+      "tf_scores": {
+        "short": {
+          "weighted": -50.5,
+          "final_score": -30.3,
+          "action": "賣出/避開",
+          "action_color": "#dc2626",
+          "buy_price": null,
+          "stop_suggest": null
+        },
+        "medium": {
+          "weighted": 24.8,
+          "final_score": 14.8,
+          "action": "中性觀望",
+          "action_color": "#888",
+          "buy_price": null,
+          "stop_suggest": null
+        },
+        "long": {
+          "weighted": 49.8,
+          "final_score": 29.9,
+          "action": "中性觀望",
+          "action_color": "#888",
+          "buy_price": null,
+          "stop_suggest": null
+        }
+      },
+      "earnings_date": "2027-02-09",
+      "sector": "半導體設備",
+      "streak_days": 0,
+      "in_strong_sector": false
+    },
+    {
+      "stock_id": "2404",
+      "name": "漢唐",
+      "market": "TW",
+      "votes": {
+        "fundamental": 1,
+        "chip": -0.01,
+        "technical": -1
+      },
+      "vote_notes": {
+        "fundamental": "四維78分(B 體質良)｜強成長 YoY+50%｜毛利26.2%｜ROE81.0%",
+        "chip": "外資+36張(中性)",
+        "technical": "跌破MA20（弱勢）｜量比0.58x量縮"
+      },
+      "weighted": 24.8,
+      "strategy_score": 0,
+      "signals": [],
+      "final_score": 14.8,
+      "positives": 1,
+      "negatives": 2,
+      "action": "中性觀望",
+      "action_color": "#888",
+      "price": 847.0,
+      "rsi": 47.1,
+      "vol_ratio": 0.58,
+      "chg_pct": 0.12,
+      "ma20": 923.35,
+      "support": 817.0,
+      "chg5": -13.3,
+      "chg20": -8.7,
+      "above_ma20": false,
+      "pe": 11.4,
+      "buy_price": null,
+      "stop_suggest": null,
+      "tf_scores": {
+        "short": {
+          "weighted": -50.5,
+          "final_score": -30.3,
+          "action": "賣出/避開",
+          "action_color": "#dc2626",
+          "buy_price": null,
+          "stop_suggest": null
+        },
+        "medium": {
+          "weighted": 24.8,
+          "final_score": 14.8,
+          "action": "中性觀望",
+          "action_color": "#888",
+          "buy_price": null,
+          "stop_suggest": null
+        },
+        "long": {
+          "weighted": 49.8,
+          "final_score": 29.9,
+          "action": "中性觀望",
+          "action_color": "#888",
+          "buy_price": null,
+          "stop_suggest": null
+        }
+      },
+      "earnings_date": null,
+      "sector": "重電廠務",
+      "streak_days": 0,
+      "in_strong_sector": false
+    },
+    {
+      "stock_id": "6239",
+      "name": "力成",
+      "market": "TW",
+      "votes": {
+        "fundamental": 1,
+        "chip": -0.03,
+        "technical": -1
+      },
+      "vote_notes": {
+        "fundamental": "四維84分(A 體質優)｜強成長 YoY+71%｜毛利24.0%｜ROE25.1%",
+        "chip": "外資+678張(中性)",
+        "technical": "跌破MA20（弱勢）｜量比0.59x量縮"
+      },
+      "weighted": 24.2,
+      "strategy_score": 0,
+      "signals": [],
+      "final_score": 14.5,
+      "positives": 1,
+      "negatives": 2,
+      "action": "中性觀望",
+      "action_color": "#888",
+      "price": 179.5,
+      "rsi": 43.8,
+      "vol_ratio": 0.59,
+      "chg_pct": -3.75,
+      "ma20": 203.47,
+      "support": 179.5,
+      "chg5": -12.7,
+      "chg20": -16.3,
+      "above_ma20": false,
+      "pe": 15.5,
+      "buy_price": null,
+      "stop_suggest": null,
+      "tf_scores": {
+        "short": {
+          "weighted": -51.5,
+          "final_score": -30.9,
+          "action": "賣出/避開",
+          "action_color": "#dc2626",
+          "buy_price": null,
+          "stop_suggest": null
+        },
+        "medium": {
+          "weighted": 24.2,
+          "final_score": 14.5,
+          "action": "中性觀望",
+          "action_color": "#888",
+          "buy_price": null,
+          "stop_suggest": null
+        },
+        "long": {
+          "weighted": 49.4,
+          "final_score": 29.6,
+          "action": "中性觀望",
+          "action_color": "#888",
+          "buy_price": null,
+          "stop_suggest": null
+        }
+      },
+      "earnings_date": "2027-01-26",
+      "sector": "先進封裝",
       "streak_days": 0,
       "in_strong_sector": false
     },
@@ -2350,207 +2880,12 @@
       "market": "TW",
       "votes": {
         "fundamental": 1,
-        "chip": -0.03,
-        "technical": -1
-      },
-      "vote_notes": {
-        "fundamental": "四維100分(A 體質優)｜強成長 YoY+101%·加速中｜毛利57.3%｜ROE20.7%",
-        "chip": "外資+126張(中性)｜(TWSE暫無→FinMind備援)",
-        "technical": "跌破MA20（弱勢）"
-      },
-      "weighted": 24.2,
-      "strategy_score": 0,
-      "signals": [],
-      "final_score": 14.5,
-      "positives": 1,
-      "negatives": 2,
-      "action": "中性觀望",
-      "action_color": "#888",
-      "price": 2040.0,
-      "rsi": 44.6,
-      "vol_ratio": 1.15,
-      "chg_pct": -2.39,
-      "ma20": 2446.75,
-      "support": 2040.0,
-      "chg5": -13.0,
-      "chg20": -25.3,
-      "above_ma20": false,
-      "pe": 40.1,
-      "buy_price": null,
-      "stop_suggest": null,
-      "tf_scores": {
-        "short": {
-          "weighted": -51.5,
-          "final_score": -30.9,
-          "action": "賣出/避開",
-          "action_color": "#dc2626",
-          "buy_price": null,
-          "stop_suggest": null
-        },
-        "medium": {
-          "weighted": 24.2,
-          "final_score": 14.5,
-          "action": "中性觀望",
-          "action_color": "#888",
-          "buy_price": null,
-          "stop_suggest": null
-        },
-        "long": {
-          "weighted": 49.4,
-          "final_score": 29.6,
-          "action": "中性觀望",
-          "action_color": "#888",
-          "buy_price": null,
-          "stop_suggest": null
-        }
-      },
-      "earnings_date": null,
-      "sector": "IC測試",
-      "streak_days": 0,
-      "in_strong_sector": false
-    },
-    {
-      "stock_id": "2455",
-      "name": "全新",
-      "market": "TW",
-      "votes": {
-        "fundamental": 1,
-        "chip": -0.03,
-        "technical": -1
-      },
-      "vote_notes": {
-        "fundamental": "四維100分(A 體質優)｜強成長 YoY+109%·加速中｜毛利44.9%｜ROE31.5%",
-        "chip": "外資+298張(中性)",
-        "technical": "跌破MA20（弱勢）｜量比0.61x量縮"
-      },
-      "weighted": 24.2,
-      "strategy_score": 0,
-      "signals": [],
-      "final_score": 14.5,
-      "positives": 1,
-      "negatives": 2,
-      "action": "中性觀望",
-      "action_color": "#888",
-      "price": 284.5,
-      "rsi": 50.4,
-      "vol_ratio": 0.61,
-      "chg_pct": -3.72,
-      "ma20": 310.48,
-      "support": 265.0,
-      "chg5": -14.4,
-      "chg20": -12.2,
-      "above_ma20": false,
-      "pe": 56.2,
-      "buy_price": null,
-      "stop_suggest": null,
-      "tf_scores": {
-        "short": {
-          "weighted": -51.5,
-          "final_score": -30.9,
-          "action": "賣出/避開",
-          "action_color": "#dc2626",
-          "buy_price": null,
-          "stop_suggest": null
-        },
-        "medium": {
-          "weighted": 24.2,
-          "final_score": 14.5,
-          "action": "中性觀望",
-          "action_color": "#888",
-          "buy_price": null,
-          "stop_suggest": null
-        },
-        "long": {
-          "weighted": 49.4,
-          "final_score": 29.6,
-          "action": "中性觀望",
-          "action_color": "#888",
-          "buy_price": null,
-          "stop_suggest": null
-        }
-      },
-      "earnings_date": null,
-      "sector": "CPO光通訊",
-      "streak_days": 0,
-      "in_strong_sector": false
-    },
-    {
-      "stock_id": "2352",
-      "name": "佳世達",
-      "market": "TW",
-      "votes": {
-        "fundamental": 1,
-        "chip": -0.03,
-        "technical": -1
-      },
-      "vote_notes": {
-        "fundamental": "四維46分(C 體質中)｜強成長 YoY+133%·加速中｜毛利17.3%｜ROE11.7%",
-        "chip": "外資+260張(中性)",
-        "technical": "跌破MA20（弱勢）｜量比0.77x量縮"
-      },
-      "weighted": 24.2,
-      "strategy_score": 0,
-      "signals": [],
-      "final_score": 14.5,
-      "positives": 1,
-      "negatives": 2,
-      "action": "中性觀望",
-      "action_color": "#888",
-      "price": 24.5,
-      "rsi": 51.7,
-      "vol_ratio": 0.77,
-      "chg_pct": -1.61,
-      "ma20": 25.28,
-      "support": 23.6,
-      "chg5": -5.0,
-      "chg20": -6.0,
-      "above_ma20": false,
-      "pe": 25.0,
-      "buy_price": null,
-      "stop_suggest": null,
-      "tf_scores": {
-        "short": {
-          "weighted": -51.5,
-          "final_score": -30.9,
-          "action": "賣出/避開",
-          "action_color": "#dc2626",
-          "buy_price": null,
-          "stop_suggest": null
-        },
-        "medium": {
-          "weighted": 24.2,
-          "final_score": 14.5,
-          "action": "中性觀望",
-          "action_color": "#888",
-          "buy_price": null,
-          "stop_suggest": null
-        },
-        "long": {
-          "weighted": 49.4,
-          "final_score": 29.6,
-          "action": "中性觀望",
-          "action_color": "#888",
-          "buy_price": null,
-          "stop_suggest": null
-        }
-      },
-      "earnings_date": "2027-03-09",
-      "sector": "網通設備",
-      "streak_days": 0,
-      "in_strong_sector": false
-    },
-    {
-      "stock_id": "6515",
-      "name": "穎崴",
-      "market": "TW",
-      "votes": {
-        "fundamental": 1,
         "chip": -0.04,
         "technical": -1
       },
       "vote_notes": {
-        "fundamental": "四維100分(A 體質優)｜強成長 YoY+174%·加速中｜毛利40.5%｜ROE42.3%",
-        "chip": "外資+192張(中性)",
+        "fundamental": "四維100分(A 體質優)｜強成長 YoY+101%·加速中｜毛利57.3%｜ROE20.7%",
+        "chip": "外資+181張(中性)｜(TWSE暫無→FinMind備援)",
         "technical": "跌破MA20（弱勢）"
       },
       "weighted": 24.0,
@@ -2561,16 +2896,16 @@
       "negatives": 2,
       "action": "中性觀望",
       "action_color": "#888",
-      "price": 2940.0,
-      "rsi": 48.7,
-      "vol_ratio": 1.13,
-      "chg_pct": -4.55,
-      "ma20": 3385.0,
-      "support": 2885.0,
-      "chg5": -15.6,
-      "chg20": -14.7,
+      "price": 2040.0,
+      "rsi": 44.6,
+      "vol_ratio": 1.12,
+      "chg_pct": -2.39,
+      "ma20": 2446.75,
+      "support": 2040.0,
+      "chg5": -13.0,
+      "chg20": -25.3,
       "above_ma20": false,
-      "pe": 36.6,
+      "pe": 40.1,
       "buy_price": null,
       "stop_suggest": null,
       "tf_scores": {
@@ -2602,202 +2937,7 @@
       "earnings_date": null,
       "sector": "IC測試",
       "streak_days": 0,
-      "in_strong_sector": false
-    },
-    {
-      "stock_id": "2449",
-      "name": "京元電子",
-      "market": "TW",
-      "votes": {
-        "fundamental": 1,
-        "chip": -0.05,
-        "technical": -1
-      },
-      "vote_notes": {
-        "fundamental": "四維84分(A 體質優)｜強成長 YoY+36%｜毛利37.6%｜ROE16.1%",
-        "chip": "外資-612張(中性)",
-        "technical": "跌破MA20（弱勢）｜量比0.5x量縮"
-      },
-      "weighted": 23.8,
-      "strategy_score": 0,
-      "signals": [],
-      "final_score": 14.2,
-      "positives": 1,
-      "negatives": 2,
-      "action": "中性觀望",
-      "action_color": "#888",
-      "price": 151.0,
-      "rsi": 40.8,
-      "vol_ratio": 0.5,
-      "chg_pct": -5.03,
-      "ma20": 179.38,
-      "support": 151.0,
-      "chg5": -14.4,
-      "chg20": -14.4,
-      "above_ma20": false,
-      "pe": 19.3,
-      "buy_price": null,
-      "stop_suggest": null,
-      "tf_scores": {
-        "short": {
-          "weighted": -52.5,
-          "final_score": -31.5,
-          "action": "賣出/避開",
-          "action_color": "#dc2626",
-          "buy_price": null,
-          "stop_suggest": null
-        },
-        "medium": {
-          "weighted": 23.8,
-          "final_score": 14.2,
-          "action": "中性觀望",
-          "action_color": "#888",
-          "buy_price": null,
-          "stop_suggest": null
-        },
-        "long": {
-          "weighted": 49.0,
-          "final_score": 29.4,
-          "action": "中性觀望",
-          "action_color": "#888",
-          "buy_price": null,
-          "stop_suggest": null
-        }
-      },
-      "earnings_date": "2027-03-05",
-      "sector": "IC測試",
-      "streak_days": 0,
-      "in_strong_sector": false
-    },
-    {
-      "stock_id": "3665",
-      "name": "貿聯",
-      "market": "TW",
-      "votes": {
-        "fundamental": 1,
-        "chip": -0.05,
-        "technical": -1
-      },
-      "vote_notes": {
-        "fundamental": "四維88分(A 體質優)｜強成長 YoY+69%·加速中｜毛利32.5%｜ROE25.6%",
-        "chip": "外資+889張(中性)",
-        "technical": "跌破MA20（弱勢）｜量比0.76x量縮"
-      },
-      "weighted": 23.8,
-      "strategy_score": 0,
-      "signals": [],
-      "final_score": 14.2,
-      "positives": 1,
-      "negatives": 2,
-      "action": "中性觀望",
-      "action_color": "#888",
-      "price": 1230.0,
-      "rsi": 34.0,
-      "vol_ratio": 0.76,
-      "chg_pct": -6.46,
-      "ma20": 1542.5,
-      "support": 1230.0,
-      "chg5": -14.6,
-      "chg20": -12.8,
-      "above_ma20": false,
-      "pe": 19.5,
-      "buy_price": null,
-      "stop_suggest": null,
-      "tf_scores": {
-        "short": {
-          "weighted": -52.5,
-          "final_score": -31.5,
-          "action": "賣出/避開",
-          "action_color": "#dc2626",
-          "buy_price": null,
-          "stop_suggest": null
-        },
-        "medium": {
-          "weighted": 23.8,
-          "final_score": 14.2,
-          "action": "中性觀望",
-          "action_color": "#888",
-          "buy_price": null,
-          "stop_suggest": null
-        },
-        "long": {
-          "weighted": 49.0,
-          "final_score": 29.4,
-          "action": "中性觀望",
-          "action_color": "#888",
-          "buy_price": null,
-          "stop_suggest": null
-        }
-      },
-      "earnings_date": "2027-03-12",
-      "sector": "AI連接器",
-      "streak_days": 0,
-      "in_strong_sector": false
-    },
-    {
-      "stock_id": "8996",
-      "name": "高力",
-      "market": "TW",
-      "votes": {
-        "fundamental": 1,
-        "chip": -0.06,
-        "technical": -1
-      },
-      "vote_notes": {
-        "fundamental": "四維74分(B 體質良)｜強成長 YoY+159%·加速中｜毛利28.3%｜ROE37.6%",
-        "chip": "外資+383張(中性)",
-        "technical": "跌破MA20（弱勢）"
-      },
-      "weighted": 23.5,
-      "strategy_score": 0,
-      "signals": [],
-      "final_score": 14.1,
-      "positives": 1,
-      "negatives": 2,
-      "action": "中性觀望",
-      "action_color": "#888",
-      "price": 1100.0,
-      "rsi": 61.7,
-      "vol_ratio": 1.31,
-      "chg_pct": -5.58,
-      "ma20": 1100.05,
-      "support": 858.0,
-      "chg5": -8.7,
-      "chg20": -6.0,
-      "above_ma20": false,
-      "pe": 61.6,
-      "buy_price": null,
-      "stop_suggest": null,
-      "tf_scores": {
-        "short": {
-          "weighted": -53.0,
-          "final_score": -31.8,
-          "action": "賣出/避開",
-          "action_color": "#dc2626",
-          "buy_price": null,
-          "stop_suggest": null
-        },
-        "medium": {
-          "weighted": 23.5,
-          "final_score": 14.1,
-          "action": "中性觀望",
-          "action_color": "#888",
-          "buy_price": null,
-          "stop_suggest": null
-        },
-        "long": {
-          "weighted": 48.8,
-          "final_score": 29.3,
-          "action": "中性觀望",
-          "action_color": "#888",
-          "buy_price": null,
-          "stop_suggest": null
-        }
-      },
-      "earnings_date": null,
-      "sector": "散熱電源",
-      "streak_days": 0,
-      "in_strong_sector": false
+      "in_strong_sector": true
     },
     {
       "stock_id": "3081",
@@ -2805,25 +2945,25 @@
       "market": "TW",
       "votes": {
         "fundamental": 1,
-        "chip": -0.12,
+        "chip": -0.24,
         "technical": -1
       },
       "vote_notes": {
         "fundamental": "四維94分(A 體質優)｜強成長 YoY+467%·加速中｜毛利58.6%｜ROE42.1%",
-        "chip": "外資+922張(中性)｜投信賣超613張｜(TWSE暫無→FinMind備援)",
+        "chip": "外資+593張(中性)｜投信賣超1,206張｜(TWSE暫無→FinMind備援)",
         "technical": "跌破MA20（弱勢）"
       },
-      "weighted": 22.0,
+      "weighted": 19.0,
       "strategy_score": 0,
       "signals": [],
-      "final_score": 13.2,
+      "final_score": 11.4,
       "positives": 1,
       "negatives": 2,
       "action": "中性觀望",
       "action_color": "#888",
       "price": 1365.0,
       "rsi": 48.3,
-      "vol_ratio": 1.41,
+      "vol_ratio": 1.38,
       "chg_pct": -3.87,
       "ma20": 1553.25,
       "support": 1365.0,
@@ -2835,24 +2975,24 @@
       "stop_suggest": null,
       "tf_scores": {
         "short": {
-          "weighted": -56.0,
-          "final_score": -33.6,
+          "weighted": -62.0,
+          "final_score": -37.2,
           "action": "賣出/避開",
           "action_color": "#dc2626",
           "buy_price": null,
           "stop_suggest": null
         },
         "medium": {
-          "weighted": 22.0,
-          "final_score": 13.2,
+          "weighted": 19.0,
+          "final_score": 11.4,
           "action": "中性觀望",
           "action_color": "#888",
           "buy_price": null,
           "stop_suggest": null
         },
         "long": {
-          "weighted": 47.6,
-          "final_score": 28.6,
+          "weighted": 45.2,
+          "final_score": 27.1,
           "action": "中性觀望",
           "action_color": "#888",
           "buy_price": null,
@@ -2862,69 +3002,69 @@
       "earnings_date": null,
       "sector": "CPO光通訊",
       "streak_days": 0,
-      "in_strong_sector": false
+      "in_strong_sector": true
     },
     {
-      "stock_id": "2317",
-      "name": "鴻海",
+      "stock_id": "6669",
+      "name": "緯穎",
       "market": "TW",
       "votes": {
         "fundamental": 1,
-        "chip": -0.26,
+        "chip": -0.62,
         "technical": -1
       },
       "vote_notes": {
-        "fundamental": "四維52分(C 體質中)｜強成長 YoY+49%·加速中｜毛利6.0%｜ROE18.4%",
-        "chip": "外資-953張(中性)｜投信賣超1,287張",
-        "technical": "跌破MA20（弱勢）｜量比0.65x量縮"
+        "fundamental": "四維56分(C 體質中)｜強成長 YoY+77%·加速中｜毛利8.9%｜ROE49.7%",
+        "chip": "外資賣超1,628張｜投信買超1,885張",
+        "technical": "跌破MA20（弱勢）｜量比0.6x量縮"
       },
-      "weighted": 18.5,
+      "weighted": 9.5,
       "strategy_score": 0,
       "signals": [],
-      "final_score": 11.1,
+      "final_score": 5.7,
       "positives": 1,
       "negatives": 2,
       "action": "中性觀望",
       "action_color": "#888",
-      "price": 206.0,
-      "rsi": 49.6,
-      "vol_ratio": 0.65,
-      "chg_pct": -1.44,
-      "ma20": 216.78,
-      "support": 206.0,
-      "chg5": -5.1,
-      "chg20": -5.9,
+      "price": 1370.0,
+      "rsi": 46.9,
+      "vol_ratio": 0.6,
+      "chg_pct": -1.79,
+      "ma20": 1499.0,
+      "support": 1325.0,
+      "chg5": -9.0,
+      "chg20": -5.5,
       "above_ma20": false,
-      "pe": 12.4,
+      "pe": 5.0,
       "buy_price": null,
       "stop_suggest": null,
       "tf_scores": {
         "short": {
-          "weighted": -63.0,
-          "final_score": -37.8,
+          "weighted": -81.0,
+          "final_score": -48.6,
           "action": "賣出/避開",
           "action_color": "#dc2626",
           "buy_price": null,
           "stop_suggest": null
         },
         "medium": {
-          "weighted": 18.5,
-          "final_score": 11.1,
+          "weighted": 9.5,
+          "final_score": 5.7,
           "action": "中性觀望",
           "action_color": "#888",
           "buy_price": null,
           "stop_suggest": null
         },
         "long": {
-          "weighted": 44.8,
-          "final_score": 26.9,
+          "weighted": 37.6,
+          "final_score": 22.6,
           "action": "中性觀望",
           "action_color": "#888",
           "buy_price": null,
           "stop_suggest": null
         }
       },
-      "earnings_date": "2027-03-16",
+      "earnings_date": "2027-02-25",
       "sector": "AI伺服器",
       "streak_days": 0,
       "in_strong_sector": false
@@ -2935,25 +3075,25 @@
       "market": "TW",
       "votes": {
         "fundamental": 1,
-        "chip": -1.0,
+        "chip": -0.9,
         "technical": -1
       },
       "vote_notes": {
         "fundamental": "四維100分(A 體質優)｜強成長 YoY+69%·加速中｜毛利66.4%｜ROE43.6%",
-        "chip": "外資賣超9,502張｜投信賣超1,111張｜外資重倒貨封頂",
+        "chip": "外資賣超3,230張",
         "technical": "跌破MA20（弱勢）"
       },
-      "weighted": 0.0,
+      "weighted": 2.5,
       "strategy_score": 0,
       "signals": [],
-      "final_score": 0.0,
+      "final_score": 1.5,
       "positives": 1,
       "negatives": 2,
       "action": "中性觀望",
       "action_color": "#888",
       "price": 2000.0,
       "rsi": 37.3,
-      "vol_ratio": 0.89,
+      "vol_ratio": 0.82,
       "chg_pct": -2.44,
       "ma20": 2145.0,
       "support": 1993.4,
@@ -2965,24 +3105,24 @@
       "stop_suggest": null,
       "tf_scores": {
         "short": {
-          "weighted": -100.0,
-          "final_score": -60.0,
+          "weighted": -95.0,
+          "final_score": -57.0,
           "action": "賣出/避開",
           "action_color": "#dc2626",
           "buy_price": null,
           "stop_suggest": null
         },
         "medium": {
-          "weighted": 0.0,
-          "final_score": 0.0,
+          "weighted": 2.5,
+          "final_score": 1.5,
           "action": "中性觀望",
           "action_color": "#888",
           "buy_price": null,
           "stop_suggest": null
         },
         "long": {
-          "weighted": 30.0,
-          "final_score": 18.0,
+          "weighted": 32.0,
+          "final_score": 19.2,
           "action": "中性觀望",
           "action_color": "#888",
           "buy_price": null,
@@ -2995,8 +3135,8 @@
       "in_strong_sector": false
     },
     {
-      "stock_id": "6770",
-      "name": "力積電",
+      "stock_id": "2492",
+      "name": "華新科",
       "market": "TW",
       "votes": {
         "fundamental": 1,
@@ -3004,8 +3144,73 @@
         "technical": -1
       },
       "vote_notes": {
-        "fundamental": "四維100分(A 體質優)｜強成長 YoY+312%·加速中｜毛利47.6%｜ROE19.3%",
-        "chip": "外資賣超1,403張｜投信賣超656張",
+        "fundamental": "四維94分(A 體質優)｜強成長 YoY+117%·加速中｜毛利27.8%｜ROE15.7%",
+        "chip": "外資賣超1,632張",
+        "technical": "跌破MA20（弱勢）"
+      },
+      "weighted": 0.0,
+      "strategy_score": 0,
+      "signals": [],
+      "final_score": 0.0,
+      "positives": 1,
+      "negatives": 2,
+      "action": "中性觀望",
+      "action_color": "#888",
+      "price": 212.5,
+      "rsi": 56.1,
+      "vol_ratio": 0.94,
+      "chg_pct": 2.41,
+      "ma20": 223.15,
+      "support": 187.5,
+      "chg5": -8.0,
+      "chg20": -8.4,
+      "above_ma20": false,
+      "pe": 18.6,
+      "buy_price": null,
+      "stop_suggest": null,
+      "tf_scores": {
+        "short": {
+          "weighted": -100.0,
+          "final_score": -60.0,
+          "action": "賣出/避開",
+          "action_color": "#dc2626",
+          "buy_price": null,
+          "stop_suggest": null
+        },
+        "medium": {
+          "weighted": 0.0,
+          "final_score": 0.0,
+          "action": "中性觀望",
+          "action_color": "#888",
+          "buy_price": null,
+          "stop_suggest": null
+        },
+        "long": {
+          "weighted": 30.0,
+          "final_score": 18.0,
+          "action": "中性觀望",
+          "action_color": "#888",
+          "buy_price": null,
+          "stop_suggest": null
+        }
+      },
+      "earnings_date": "2027-02-24",
+      "sector": "被動元件",
+      "streak_days": 0,
+      "in_strong_sector": false
+    },
+    {
+      "stock_id": "2408",
+      "name": "南亞科",
+      "market": "TW",
+      "votes": {
+        "fundamental": 1,
+        "chip": -1.0,
+        "technical": -1
+      },
+      "vote_notes": {
+        "fundamental": "四維100分(A 體質優)｜強成長 YoY+4980%｜毛利85.7%｜ROE85.4%",
+        "chip": "外資賣超3,057張｜融資暴增(散戶追)",
         "technical": "跌破MA20（弱勢）｜量比0.68x量縮"
       },
       "weighted": 0.0,
@@ -3016,16 +3221,16 @@
       "negatives": 2,
       "action": "中性觀望",
       "action_color": "#888",
-      "price": 44.2,
-      "rsi": 43.4,
+      "price": 278.5,
+      "rsi": 50.0,
       "vol_ratio": 0.68,
-      "chg_pct": -3.91,
-      "ma20": 50.26,
-      "support": 44.1,
-      "chg5": -13.7,
-      "chg20": -14.2,
+      "chg_pct": -2.79,
+      "ma20": 316.4,
+      "support": 264.5,
+      "chg5": -15.2,
+      "chg20": -15.3,
       "above_ma20": false,
-      "pe": 8.3,
+      "pe": 5.4,
       "buy_price": null,
       "stop_suggest": null,
       "tf_scores": {
@@ -3054,268 +3259,138 @@
           "stop_suggest": null
         }
       },
-      "earnings_date": null,
-      "sector": "晶圓代工",
-      "streak_days": 0,
-      "in_strong_sector": false
-    },
-    {
-      "stock_id": "2356",
-      "name": "英業達",
-      "market": "TW",
-      "votes": {
-        "fundamental": 1,
-        "chip": -1.0,
-        "technical": -1
-      },
-      "vote_notes": {
-        "fundamental": "四維46分(C 體質中)｜強成長 YoY+63%·加速中｜毛利4.2%｜ROE12.6%",
-        "chip": "外資賣超1,693張",
-        "technical": "跌破MA20（弱勢）｜量比0.45x量縮"
-      },
-      "weighted": 0.0,
-      "strategy_score": 0,
-      "signals": [],
-      "final_score": 0.0,
-      "positives": 1,
-      "negatives": 2,
-      "action": "中性觀望",
-      "action_color": "#888",
-      "price": 38.7,
-      "rsi": 47.8,
-      "vol_ratio": 0.45,
-      "chg_pct": -1.9,
-      "ma20": 40.89,
-      "support": 38.7,
-      "chg5": -5.8,
-      "chg20": -9.5,
-      "above_ma20": false,
-      "pe": 12.7,
-      "buy_price": null,
-      "stop_suggest": null,
-      "tf_scores": {
-        "short": {
-          "weighted": -100.0,
-          "final_score": -60.0,
-          "action": "賣出/避開",
-          "action_color": "#dc2626",
-          "buy_price": null,
-          "stop_suggest": null
-        },
-        "medium": {
-          "weighted": 0.0,
-          "final_score": 0.0,
-          "action": "中性觀望",
-          "action_color": "#888",
-          "buy_price": null,
-          "stop_suggest": null
-        },
-        "long": {
-          "weighted": 30.0,
-          "final_score": 18.0,
-          "action": "中性觀望",
-          "action_color": "#888",
-          "buy_price": null,
-          "stop_suggest": null
-        }
-      },
-      "earnings_date": null,
-      "sector": "AI伺服器",
-      "streak_days": 0,
-      "in_strong_sector": false
-    },
-    {
-      "stock_id": "2337",
-      "name": "旺宏",
-      "market": "TW",
-      "votes": {
-        "fundamental": 1,
-        "chip": -1.0,
-        "technical": -1
-      },
-      "vote_notes": {
-        "fundamental": "四維100分(A 體質優)｜強成長 YoY+1274%·加速中｜毛利70.5%｜ROE59.7%",
-        "chip": "外資賣超4,932張",
-        "technical": "跌破MA20（弱勢）"
-      },
-      "weighted": 0.0,
-      "strategy_score": 0,
-      "signals": [],
-      "final_score": 0.0,
-      "positives": 1,
-      "negatives": 2,
-      "action": "中性觀望",
-      "action_color": "#888",
-      "price": 56.6,
-      "rsi": 44.2,
-      "vol_ratio": 0.91,
-      "chg_pct": -2.58,
-      "ma20": 65.94,
-      "support": 56.6,
-      "chg5": -15.9,
-      "chg20": -21.3,
-      "above_ma20": false,
-      "pe": 5.6,
-      "buy_price": null,
-      "stop_suggest": null,
-      "tf_scores": {
-        "short": {
-          "weighted": -100.0,
-          "final_score": -60.0,
-          "action": "賣出/避開",
-          "action_color": "#dc2626",
-          "buy_price": null,
-          "stop_suggest": null
-        },
-        "medium": {
-          "weighted": 0.0,
-          "final_score": 0.0,
-          "action": "中性觀望",
-          "action_color": "#888",
-          "buy_price": null,
-          "stop_suggest": null
-        },
-        "long": {
-          "weighted": 30.0,
-          "final_score": 18.0,
-          "action": "中性觀望",
-          "action_color": "#888",
-          "buy_price": null,
-          "stop_suggest": null
-        }
-      },
-      "earnings_date": "2027-01-26",
+      "earnings_date": "2027-01-13",
       "sector": "記憶體",
       "streak_days": 0,
       "in_strong_sector": false
     },
     {
-      "stock_id": "5483",
-      "name": "中美晶",
+      "stock_id": "2615",
+      "name": "萬海",
       "market": "TW",
       "votes": {
-        "fundamental": 0,
-        "chip": 0,
+        "fundamental": 1,
+        "chip": -1.0,
         "technical": -1
       },
       "vote_notes": {
-        "fundamental": "四維79分(B 體質良)｜成長平緩 YoY+13%·加速中｜毛利22.0%｜ROE14.7%",
-        "chip": "查無此股當日法人資料",
-        "technical": "跌破MA20（弱勢）｜量比0.41x量縮"
+        "fundamental": "四維100分(A 體質優)｜強成長 YoY+113%·加速中｜毛利47.6%｜ROE28.2%",
+        "chip": "外資賣超3,391張｜投信買超712張｜融資暴增(散戶追)",
+        "technical": "跌破MA20（弱勢）｜量比0.54x量縮"
       },
-      "weighted": -25.0,
+      "weighted": 0.0,
       "strategy_score": 0,
       "signals": [],
-      "final_score": -15.0,
-      "positives": 0,
-      "negatives": 1,
+      "final_score": 0.0,
+      "positives": 1,
+      "negatives": 2,
       "action": "中性觀望",
       "action_color": "#888",
-      "price": 131.0,
-      "rsi": 48.3,
-      "vol_ratio": 0.41,
-      "chg_pct": -1.5,
-      "ma20": 140.15,
-      "support": 117.0,
-      "chg5": -8.4,
-      "chg20": -9.0,
+      "price": 97.9,
+      "rsi": 45.5,
+      "vol_ratio": 0.54,
+      "chg_pct": -2.1,
+      "ma20": 101.01,
+      "support": 95.0,
+      "chg5": -4.5,
+      "chg20": -8.1,
       "above_ma20": false,
-      "pe": 14.2,
+      "pe": 5.4,
       "buy_price": null,
       "stop_suggest": null,
       "tf_scores": {
         "short": {
-          "weighted": -50.0,
-          "final_score": -30.0,
+          "weighted": -100.0,
+          "final_score": -60.0,
           "action": "賣出/避開",
           "action_color": "#dc2626",
           "buy_price": null,
           "stop_suggest": null
         },
         "medium": {
-          "weighted": -25.0,
-          "final_score": -15.0,
+          "weighted": 0.0,
+          "final_score": 0.0,
           "action": "中性觀望",
           "action_color": "#888",
           "buy_price": null,
           "stop_suggest": null
         },
         "long": {
-          "weighted": -15.0,
-          "final_score": -9.0,
+          "weighted": 30.0,
+          "final_score": 18.0,
           "action": "中性觀望",
           "action_color": "#888",
           "buy_price": null,
           "stop_suggest": null
         }
       },
-      "earnings_date": null,
-      "sector": "半導體材料",
+      "earnings_date": "2027-03-09",
+      "sector": "航運",
       "streak_days": 0,
       "in_strong_sector": false
     },
     {
-      "stock_id": "6488",
-      "name": "環球晶",
+      "stock_id": "2303",
+      "name": "聯電",
       "market": "TW",
       "votes": {
         "fundamental": 0,
-        "chip": 0,
+        "chip": 0.74,
         "technical": -1
       },
       "vote_notes": {
-        "fundamental": "四維64分(B 體質良)｜成長平緩 YoY+7%·加速中｜毛利20.0%｜ROE4.1%",
-        "chip": "查無此股當日法人資料",
-        "technical": "跌破MA20（弱勢）"
+        "fundamental": "四維89分(A 體質優)｜成長平緩 YoY+26%·加速中｜毛利34.0%｜ROE13.9%",
+        "chip": "外資買超17,683張｜投信賣超2,818張｜融資大減(籌碼沉澱)",
+        "technical": "跌破MA20（弱勢）｜量比0.54x量縮"
       },
-      "weighted": -25.0,
+      "weighted": -6.5,
       "strategy_score": 0,
       "signals": [],
-      "final_score": -15.0,
-      "positives": 0,
+      "final_score": -3.9,
+      "positives": 1,
       "negatives": 1,
       "action": "中性觀望",
       "action_color": "#888",
-      "price": 473.0,
-      "rsi": 49.5,
-      "vol_ratio": 0.87,
-      "chg_pct": -3.67,
-      "ma20": 524.75,
-      "support": 441.5,
-      "chg5": -12.6,
-      "chg20": -13.4,
+      "price": 79.7,
+      "rsi": 39.2,
+      "vol_ratio": 0.54,
+      "chg_pct": -3.39,
+      "ma20": 88.62,
+      "support": 79.7,
+      "chg5": -10.3,
+      "chg20": -13.7,
       "above_ma20": false,
-      "pe": 24.1,
+      "pe": 11.7,
       "buy_price": null,
       "stop_suggest": null,
       "tf_scores": {
         "short": {
-          "weighted": -50.0,
-          "final_score": -30.0,
-          "action": "賣出/避開",
-          "action_color": "#dc2626",
+          "weighted": -13.0,
+          "final_score": -7.8,
+          "action": "中性觀望",
+          "action_color": "#888",
           "buy_price": null,
           "stop_suggest": null
         },
         "medium": {
-          "weighted": -25.0,
-          "final_score": -15.0,
+          "weighted": -6.5,
+          "final_score": -3.9,
           "action": "中性觀望",
           "action_color": "#888",
           "buy_price": null,
           "stop_suggest": null
         },
         "long": {
-          "weighted": -15.0,
-          "final_score": -9.0,
+          "weighted": -0.2,
+          "final_score": -0.1,
           "action": "中性觀望",
           "action_color": "#888",
           "buy_price": null,
           "stop_suggest": null
         }
       },
-      "earnings_date": null,
-      "sector": "半導體材料",
+      "earnings_date": "2027-01-27",
+      "sector": "晶圓代工",
       "streak_days": 0,
       "in_strong_sector": false
     },
@@ -3325,20 +3400,20 @@
       "market": "TW",
       "votes": {
         "fundamental": 0,
-        "chip": -0.04,
+        "chip": 0.21,
         "technical": -1
       },
       "vote_notes": {
         "fundamental": "四維90分(A 體質優)｜成長平緩 YoY+1%｜毛利33.0%｜ROE15.4%",
-        "chip": "外資+232張(中性)",
+        "chip": "外資-38張(中性)｜券資比5.7%(軋空潛力)",
         "technical": "跌破MA20（弱勢）｜量比0.46x量縮"
       },
-      "weighted": -26.0,
+      "weighted": -19.8,
       "strategy_score": 0,
       "signals": [],
-      "final_score": -15.6,
-      "positives": 0,
-      "negatives": 2,
+      "final_score": -11.8,
+      "positives": 1,
+      "negatives": 1,
       "action": "中性觀望",
       "action_color": "#888",
       "price": 618.0,
@@ -3355,24 +3430,24 @@
       "stop_suggest": null,
       "tf_scores": {
         "short": {
-          "weighted": -52.0,
-          "final_score": -31.2,
-          "action": "賣出/避開",
-          "action_color": "#dc2626",
+          "weighted": -39.5,
+          "final_score": -23.7,
+          "action": "中性觀望",
+          "action_color": "#888",
           "buy_price": null,
           "stop_suggest": null
         },
         "medium": {
-          "weighted": -26.0,
-          "final_score": -15.6,
+          "weighted": -19.8,
+          "final_score": -11.8,
           "action": "中性觀望",
           "action_color": "#888",
           "buy_price": null,
           "stop_suggest": null
         },
         "long": {
-          "weighted": -15.8,
-          "final_score": -9.5,
+          "weighted": -10.8,
+          "final_score": -6.5,
           "action": "中性觀望",
           "action_color": "#888",
           "buy_price": null,
@@ -3385,49 +3460,106 @@
       "in_strong_sector": false
     },
     {
-      "stock_id": "2303",
-      "name": "聯電",
+      "stock_id": "5483",
+      "name": "中美晶",
       "market": "TW",
       "votes": {
         "fundamental": 0,
-        "chip": -1.0,
+        "chip": 0.08,
         "technical": -1
       },
       "vote_notes": {
-        "fundamental": "四維89分(A 體質優)｜成長平緩 YoY+26%·加速中｜毛利34.0%｜ROE13.9%",
-        "chip": "外資賣超4,243張｜投信賣超3,883張",
-        "technical": "跌破MA20（弱勢）｜量比0.54x量縮"
+        "fundamental": "四維79分(B 體質良)｜成長平緩 YoY+13%·加速中｜毛利22.0%｜ROE14.7%",
+        "chip": "外資-660張(中性)｜(TWSE暫無→FinMind備援)",
+        "technical": "跌破MA20（弱勢）｜量比0.4x量縮"
       },
-      "weighted": -50.0,
+      "weighted": -23.0,
       "strategy_score": 0,
       "signals": [],
-      "final_score": -30.0,
-      "positives": 0,
-      "negatives": 2,
-      "action": "賣出/避開",
-      "action_color": "#dc2626",
-      "price": 79.7,
-      "rsi": 39.2,
-      "vol_ratio": 0.54,
-      "chg_pct": -3.39,
-      "ma20": 88.62,
-      "support": 79.7,
-      "chg5": -10.3,
-      "chg20": -13.7,
+      "final_score": -13.8,
+      "positives": 1,
+      "negatives": 1,
+      "action": "中性觀望",
+      "action_color": "#888",
+      "price": 131.0,
+      "rsi": 48.3,
+      "vol_ratio": 0.4,
+      "chg_pct": -1.5,
+      "ma20": 140.15,
+      "support": 117.0,
+      "chg5": -8.4,
+      "chg20": -9.0,
       "above_ma20": false,
-      "pe": 11.7,
+      "pe": 14.2,
       "buy_price": null,
       "stop_suggest": null,
       "tf_scores": {
         "short": {
-          "weighted": -100.0,
-          "final_score": -60.0,
-          "action": "賣出/避開",
-          "action_color": "#dc2626",
+          "weighted": -46.0,
+          "final_score": -27.6,
+          "action": "中性觀望",
+          "action_color": "#888",
           "buy_price": null,
           "stop_suggest": null
         },
         "medium": {
+          "weighted": -23.0,
+          "final_score": -13.8,
+          "action": "中性觀望",
+          "action_color": "#888",
+          "buy_price": null,
+          "stop_suggest": null
+        },
+        "long": {
+          "weighted": -13.4,
+          "final_score": -8.0,
+          "action": "中性觀望",
+          "action_color": "#888",
+          "buy_price": null,
+          "stop_suggest": null
+        }
+      },
+      "earnings_date": null,
+      "sector": "半導體材料",
+      "streak_days": 0,
+      "in_strong_sector": false
+    },
+    {
+      "stock_id": "1513",
+      "name": "中興電",
+      "market": "TW",
+      "votes": {
+        "fundamental": 0,
+        "chip": 0.0,
+        "technical": -1
+      },
+      "vote_notes": {
+        "fundamental": "四維84分(A 體質優)｜成長平緩 YoY+13%·加速中｜毛利27.6%｜ROE23.6%",
+        "chip": "外資+210張(中性)",
+        "technical": "跌破MA20（弱勢）｜量比0.51x量縮"
+      },
+      "weighted": -25.0,
+      "strategy_score": 0,
+      "signals": [],
+      "final_score": -15.0,
+      "positives": 0,
+      "negatives": 1,
+      "action": "中性觀望",
+      "action_color": "#888",
+      "price": 131.5,
+      "rsi": 48.1,
+      "vol_ratio": 0.51,
+      "chg_pct": -1.87,
+      "ma20": 137.25,
+      "support": 127.5,
+      "chg5": -5.1,
+      "chg20": -7.1,
+      "above_ma20": false,
+      "pe": 14.3,
+      "buy_price": null,
+      "stop_suggest": null,
+      "tf_scores": {
+        "short": {
           "weighted": -50.0,
           "final_score": -30.0,
           "action": "賣出/避開",
@@ -3435,23 +3567,96 @@
           "buy_price": null,
           "stop_suggest": null
         },
+        "medium": {
+          "weighted": -25.0,
+          "final_score": -15.0,
+          "action": "中性觀望",
+          "action_color": "#888",
+          "buy_price": null,
+          "stop_suggest": null
+        },
         "long": {
-          "weighted": -35.0,
-          "final_score": -21.0,
+          "weighted": -15.0,
+          "final_score": -9.0,
           "action": "中性觀望",
           "action_color": "#888",
           "buy_price": null,
           "stop_suggest": null
         }
       },
-      "earnings_date": "2027-01-27",
-      "sector": "晶圓代工",
+      "earnings_date": null,
+      "sector": "重電廠務",
       "streak_days": 0,
       "in_strong_sector": false
     },
     {
-      "stock_id": "2891",
-      "name": "中信金",
+      "stock_id": "6488",
+      "name": "環球晶",
+      "market": "TW",
+      "votes": {
+        "fundamental": 0,
+        "chip": -0.85,
+        "technical": -1
+      },
+      "vote_notes": {
+        "fundamental": "四維64分(B 體質良)｜成長平緩 YoY+7%·加速中｜毛利20.0%｜ROE4.1%",
+        "chip": "外資賣超1,350張｜投信買超751張｜(TWSE暫無→FinMind備援)",
+        "technical": "跌破MA20（弱勢）"
+      },
+      "weighted": -46.2,
+      "strategy_score": 0,
+      "signals": [],
+      "final_score": -27.8,
+      "positives": 0,
+      "negatives": 2,
+      "action": "中性觀望",
+      "action_color": "#888",
+      "price": 473.0,
+      "rsi": 49.5,
+      "vol_ratio": 0.85,
+      "chg_pct": -3.67,
+      "ma20": 524.75,
+      "support": 441.5,
+      "chg5": -12.6,
+      "chg20": -13.4,
+      "above_ma20": false,
+      "pe": 24.1,
+      "buy_price": null,
+      "stop_suggest": null,
+      "tf_scores": {
+        "short": {
+          "weighted": -92.5,
+          "final_score": -55.5,
+          "action": "賣出/避開",
+          "action_color": "#dc2626",
+          "buy_price": null,
+          "stop_suggest": null
+        },
+        "medium": {
+          "weighted": -46.2,
+          "final_score": -27.8,
+          "action": "中性觀望",
+          "action_color": "#888",
+          "buy_price": null,
+          "stop_suggest": null
+        },
+        "long": {
+          "weighted": -32.0,
+          "final_score": -19.2,
+          "action": "中性觀望",
+          "action_color": "#888",
+          "buy_price": null,
+          "stop_suggest": null
+        }
+      },
+      "earnings_date": null,
+      "sector": "半導體材料",
+      "streak_days": 0,
+      "in_strong_sector": false
+    },
+    {
+      "stock_id": "2886",
+      "name": "兆豐金",
       "market": "TW",
       "votes": {
         "fundamental": -1,
@@ -3459,9 +3664,9 @@
         "technical": -1
       },
       "vote_notes": {
-        "fundamental": "四維18分(D 體質弱)｜成長平緩 YoY-1%",
-        "chip": "外資買超3,892張｜投信賣超13,776張",
-        "technical": "跌破MA20（弱勢）｜RSI 19.5 超賣"
+        "fundamental": "四維18分(D 體質弱)｜成長平緩 YoY+15%",
+        "chip": "外資賣超4,812張｜投信買超2,550張｜券資比11.1%(軋空潛力)｜投信領先卡位",
+        "technical": "跌破MA20（弱勢）｜量比0.48x量縮"
       },
       "weighted": -67.5,
       "strategy_score": 0,
@@ -3471,16 +3676,16 @@
       "negatives": 2,
       "action": "賣出/避開",
       "action_color": "#dc2626",
-      "price": 55.3,
-      "rsi": 19.5,
-      "vol_ratio": 0.83,
-      "chg_pct": -3.32,
-      "ma20": 64.86,
-      "support": 55.3,
-      "chg5": -10.4,
-      "chg20": -28.6,
+      "price": 47.0,
+      "rsi": 38.3,
+      "vol_ratio": 0.48,
+      "chg_pct": -0.21,
+      "ma20": 48.74,
+      "support": 45.5,
+      "chg5": 3.3,
+      "chg20": -14.1,
       "above_ma20": false,
-      "pe": 13.2,
+      "pe": 17.7,
       "buy_price": null,
       "stop_suggest": null,
       "tf_scores": {
@@ -3509,79 +3714,79 @@
           "stop_suggest": null
         }
       },
-      "earnings_date": "2027-03-12",
+      "earnings_date": "2027-03-16",
       "sector": "金融保險",
       "streak_days": 0,
       "in_strong_sector": false
     },
     {
-      "stock_id": "8039",
-      "name": "台虹",
+      "stock_id": "2891",
+      "name": "中信金",
       "market": "TW",
       "votes": {
         "fundamental": -1,
-        "chip": 0.1,
+        "chip": 0.2,
         "technical": -1
       },
       "vote_notes": {
-        "fundamental": "四維74分(B 體質良)｜營收衰退 YoY-13%｜毛利22.8%｜ROE7.4%",
-        "chip": "外資+377張(中性)",
-        "technical": "跌破MA20（弱勢）"
+        "fundamental": "四維18分(D 體質弱)｜成長平緩 YoY-1%",
+        "chip": "外資買超28,268張｜投信賣超47,763張｜融資暴增(散戶追)｜券資比10.2%(軋空潛力)",
+        "technical": "跌破MA20（弱勢）｜RSI 19.5 超賣"
       },
-      "weighted": -72.5,
+      "weighted": -70.0,
       "strategy_score": 0,
       "signals": [],
-      "final_score": -43.5,
+      "final_score": -42.0,
       "positives": 1,
       "negatives": 2,
       "action": "賣出/避開",
       "action_color": "#dc2626",
-      "price": 125.5,
-      "rsi": 44.7,
-      "vol_ratio": 0.95,
-      "chg_pct": -0.79,
-      "ma20": 149.82,
-      "support": 125.5,
-      "chg5": -16.3,
-      "chg20": -28.3,
+      "price": 55.3,
+      "rsi": 19.5,
+      "vol_ratio": 0.83,
+      "chg_pct": -3.32,
+      "ma20": 64.86,
+      "support": 55.3,
+      "chg5": -10.4,
+      "chg20": -28.6,
       "above_ma20": false,
-      "pe": 40.9,
+      "pe": 13.2,
       "buy_price": null,
       "stop_suggest": null,
       "tf_scores": {
         "short": {
-          "weighted": -45.0,
-          "final_score": -27.0,
+          "weighted": -40.0,
+          "final_score": -24.0,
           "action": "中性觀望",
           "action_color": "#888",
           "buy_price": null,
           "stop_suggest": null
         },
         "medium": {
-          "weighted": -72.5,
-          "final_score": -43.5,
+          "weighted": -70.0,
+          "final_score": -42.0,
           "action": "賣出/避開",
           "action_color": "#dc2626",
           "buy_price": null,
           "stop_suggest": null
         },
         "long": {
-          "weighted": -78.0,
-          "final_score": -46.8,
+          "weighted": -76.0,
+          "final_score": -45.6,
           "action": "賣出/避開",
           "action_color": "#dc2626",
           "buy_price": null,
           "stop_suggest": null
         }
       },
-      "earnings_date": null,
-      "sector": "ABF載板",
+      "earnings_date": "2027-03-12",
+      "sector": "金融保險",
       "streak_days": 0,
       "in_strong_sector": false
     },
     {
-      "stock_id": "5269",
-      "name": "祥碩",
+      "stock_id": "3008",
+      "name": "大立光",
       "market": "TW",
       "votes": {
         "fundamental": -1,
@@ -3589,9 +3794,9 @@
         "technical": -1
       },
       "vote_notes": {
-        "fundamental": "四維100分(A 體質優)｜營收衰退 YoY-33%｜毛利51.5%｜ROE20.2%",
-        "chip": "外資+95張(中性)",
-        "technical": "跌破MA20（弱勢）"
+        "fundamental": "四維95分(A 體質優)｜營收衰退 YoY-12%｜毛利42.2%｜ROE11.0%",
+        "chip": "外資+24張(中性)",
+        "technical": "跌破MA20（弱勢）｜量比0.56x量縮"
       },
       "weighted": -75.0,
       "strategy_score": 0,
@@ -3601,16 +3806,16 @@
       "negatives": 2,
       "action": "賣出/避開",
       "action_color": "#dc2626",
-      "price": 1070.0,
-      "rsi": 50.5,
-      "vol_ratio": 0.85,
-      "chg_pct": 0.0,
-      "ma20": 1119.0,
-      "support": 1025.0,
-      "chg5": -7.4,
-      "chg20": -5.7,
+      "price": 3875.0,
+      "rsi": 47.4,
+      "vol_ratio": 0.56,
+      "chg_pct": -1.02,
+      "ma20": 4187.75,
+      "support": 3620.0,
+      "chg5": -8.4,
+      "chg20": -14.2,
       "above_ma20": false,
-      "pe": 10.8,
+      "pe": 22.5,
       "buy_price": null,
       "stop_suggest": null,
       "tf_scores": {
@@ -3639,71 +3844,6 @@
           "stop_suggest": null
         }
       },
-      "earnings_date": "2027-03-04",
-      "sector": "IC設計",
-      "streak_days": 0,
-      "in_strong_sector": false
-    },
-    {
-      "stock_id": "3008",
-      "name": "大立光",
-      "market": "TW",
-      "votes": {
-        "fundamental": -1,
-        "chip": -0.01,
-        "technical": -1
-      },
-      "vote_notes": {
-        "fundamental": "四維95分(A 體質優)｜營收衰退 YoY-12%｜毛利42.2%｜ROE11.0%",
-        "chip": "外資+77張(中性)",
-        "technical": "跌破MA20（弱勢）｜量比0.58x量縮"
-      },
-      "weighted": -75.2,
-      "strategy_score": 0,
-      "signals": [],
-      "final_score": -45.1,
-      "positives": 0,
-      "negatives": 3,
-      "action": "賣出/避開",
-      "action_color": "#dc2626",
-      "price": 3875.0,
-      "rsi": 47.4,
-      "vol_ratio": 0.58,
-      "chg_pct": -1.02,
-      "ma20": 4187.75,
-      "support": 3620.0,
-      "chg5": -8.4,
-      "chg20": -14.2,
-      "above_ma20": false,
-      "pe": 22.5,
-      "buy_price": null,
-      "stop_suggest": null,
-      "tf_scores": {
-        "short": {
-          "weighted": -50.5,
-          "final_score": -30.3,
-          "action": "賣出/避開",
-          "action_color": "#dc2626",
-          "buy_price": null,
-          "stop_suggest": null
-        },
-        "medium": {
-          "weighted": -75.2,
-          "final_score": -45.1,
-          "action": "賣出/避開",
-          "action_color": "#dc2626",
-          "buy_price": null,
-          "stop_suggest": null
-        },
-        "long": {
-          "weighted": -80.2,
-          "final_score": -48.1,
-          "action": "賣出/避開",
-          "action_color": "#dc2626",
-          "buy_price": null,
-          "stop_suggest": null
-        }
-      },
       "earnings_date": "2027-01-27",
       "sector": "光學鏡頭",
       "streak_days": 0,
@@ -3715,18 +3855,18 @@
       "market": "TW",
       "votes": {
         "fundamental": -1,
-        "chip": -0.98,
+        "chip": -1.0,
         "technical": -1
       },
       "vote_notes": {
         "fundamental": "四維6分(D 體質弱)｜營收衰退 YoY-37%",
-        "chip": "外資賣超5,426張",
+        "chip": "外資賣超3,711張｜投信賣超668張",
         "technical": "跌破MA20（弱勢）｜量比0.52x量縮"
       },
-      "weighted": -99.5,
+      "weighted": -100.0,
       "strategy_score": 0,
       "signals": [],
-      "final_score": -59.7,
+      "final_score": -60.0,
       "positives": 0,
       "negatives": 3,
       "action": "賣出/避開",
@@ -3745,24 +3885,24 @@
       "stop_suggest": null,
       "tf_scores": {
         "short": {
-          "weighted": -99.0,
-          "final_score": -59.4,
+          "weighted": -100.0,
+          "final_score": -60.0,
           "action": "賣出/避開",
           "action_color": "#dc2626",
           "buy_price": null,
           "stop_suggest": null
         },
         "medium": {
-          "weighted": -99.5,
-          "final_score": -59.7,
+          "weighted": -100.0,
+          "final_score": -60.0,
           "action": "賣出/避開",
           "action_color": "#dc2626",
           "buy_price": null,
           "stop_suggest": null
         },
         "long": {
-          "weighted": -99.6,
-          "final_score": -59.8,
+          "weighted": -100.0,
+          "final_score": -60.0,
           "action": "賣出/避開",
           "action_color": "#dc2626",
           "buy_price": null,
@@ -3770,71 +3910,6 @@
         }
       },
       "earnings_date": "2027-04-02",
-      "sector": "金融保險",
-      "streak_days": 0,
-      "in_strong_sector": false
-    },
-    {
-      "stock_id": "2886",
-      "name": "兆豐金",
-      "market": "TW",
-      "votes": {
-        "fundamental": -1,
-        "chip": -1.0,
-        "technical": -1
-      },
-      "vote_notes": {
-        "fundamental": "四維18分(D 體質弱)｜成長平緩 YoY+15%",
-        "chip": "外資賣超2,066張｜投信賣超1,366張",
-        "technical": "跌破MA20（弱勢）｜量比0.48x量縮"
-      },
-      "weighted": -100.0,
-      "strategy_score": 0,
-      "signals": [],
-      "final_score": -60.0,
-      "positives": 0,
-      "negatives": 3,
-      "action": "賣出/避開",
-      "action_color": "#dc2626",
-      "price": 47.0,
-      "rsi": 38.3,
-      "vol_ratio": 0.48,
-      "chg_pct": -0.21,
-      "ma20": 48.74,
-      "support": 45.5,
-      "chg5": 3.3,
-      "chg20": -14.1,
-      "above_ma20": false,
-      "pe": 17.7,
-      "buy_price": null,
-      "stop_suggest": null,
-      "tf_scores": {
-        "short": {
-          "weighted": -100.0,
-          "final_score": -60.0,
-          "action": "賣出/避開",
-          "action_color": "#dc2626",
-          "buy_price": null,
-          "stop_suggest": null
-        },
-        "medium": {
-          "weighted": -100.0,
-          "final_score": -60.0,
-          "action": "賣出/避開",
-          "action_color": "#dc2626",
-          "buy_price": null,
-          "stop_suggest": null
-        },
-        "long": {
-          "weighted": -100.0,
-          "final_score": -60.0,
-          "action": "賣出/避開",
-          "action_color": "#dc2626",
-          "buy_price": null,
-          "stop_suggest": null
-        }
-      },
-      "earnings_date": "2027-03-16",
       "sector": "金融保險",
       "streak_days": 0,
       "in_strong_sector": false
@@ -3847,15 +3922,15 @@
       "market": "TW",
       "votes": {
         "fundamental": 1,
-        "chip": 0.02,
+        "chip": 0.01,
         "technical": 1
       },
       "vote_notes": {
         "fundamental": "四維72分(B 體質良)｜強成長 YoY+521%·加速中｜毛利18.0%｜ROE20.4%",
-        "chip": "外資+19張(中性)",
+        "chip": "外資-159張(中性)",
         "technical": "站上MA20+MA60（多頭排列）"
       },
-      "weighted": 75.5,
+      "weighted": 75.2,
       "strategy_score": 6,
       "signals": [
         "📊 MA20>MA60多頭",
@@ -3863,14 +3938,14 @@
         "📐 上升趨勢",
         "🎯 雙線多頭排列"
       ],
-      "final_score": 75.3,
+      "final_score": 75.2,
       "positives": 3,
       "negatives": 0,
       "action": "強力買進",
       "action_color": "#16a34a",
       "price": 4090.0,
       "rsi": 59.2,
-      "vol_ratio": 1.22,
+      "vol_ratio": 1.17,
       "chg_pct": 1.24,
       "ma20": 3903.5,
       "support": 3240.0,
@@ -3882,24 +3957,24 @@
       "stop_suggest": 3591.22,
       "tf_scores": {
         "short": {
-          "weighted": 51.0,
-          "final_score": 60.6,
+          "weighted": 50.5,
+          "final_score": 60.3,
           "action": "強力買進",
           "action_color": "#16a34a",
           "buy_price": 3903.5,
           "stop_suggest": 3591.22
         },
         "medium": {
-          "weighted": 75.5,
-          "final_score": 75.3,
+          "weighted": 75.2,
+          "final_score": 75.2,
           "action": "強力買進",
           "action_color": "#16a34a",
           "buy_price": 3903.5,
           "stop_suggest": 3591.22
         },
         "long": {
-          "weighted": 80.4,
-          "final_score": 78.2,
+          "weighted": 80.2,
+          "final_score": 78.1,
           "action": "強力買進",
           "action_color": "#16a34a",
           "buy_price": 3903.5,
@@ -3908,74 +3983,7 @@
       },
       "earnings_date": "2027-03-05",
       "sector": "IC設計",
-      "streak_days": 2,
-      "in_strong_sector": false
-    },
-    {
-      "stock_id": "5388",
-      "name": "中磊",
-      "market": "TW",
-      "votes": {
-        "fundamental": 1,
-        "chip": -0.0,
-        "technical": 1
-      },
-      "vote_notes": {
-        "fundamental": "四維47分(C 體質中)｜強成長 YoY+75%｜毛利12.8%｜ROE12.6%",
-        "chip": "外資-104張(中性)",
-        "technical": "站上MA20+MA60（多頭排列）"
-      },
-      "weighted": 75.0,
-      "strategy_score": 2,
-      "signals": [
-        "🔢 扣抵有利"
-      ],
-      "final_score": 55.0,
-      "positives": 2,
-      "negatives": 0,
-      "action": "買進",
-      "action_color": "#16a34a",
-      "price": 72.0,
-      "rsi": 66.0,
-      "vol_ratio": 1.27,
-      "chg_pct": 0.0,
-      "ma20": 69.45,
-      "support": 65.8,
-      "chg5": 4.8,
-      "chg20": 2.3,
-      "above_ma20": true,
-      "pe": 13.8,
-      "buy_price": 69.45,
-      "stop_suggest": 64.48,
-      "tf_scores": {
-        "short": {
-          "weighted": 50.0,
-          "final_score": 40.0,
-          "action": "中性偏多觀望",
-          "action_color": "#84cc16",
-          "buy_price": 69.45,
-          "stop_suggest": 64.48
-        },
-        "medium": {
-          "weighted": 75.0,
-          "final_score": 55.0,
-          "action": "買進",
-          "action_color": "#16a34a",
-          "buy_price": 69.45,
-          "stop_suggest": 64.48
-        },
-        "long": {
-          "weighted": 80.0,
-          "final_score": 58.0,
-          "action": "買進",
-          "action_color": "#16a34a",
-          "buy_price": 69.45,
-          "stop_suggest": 64.48
-        }
-      },
-      "earnings_date": null,
-      "sector": "低軌衛星",
-      "streak_days": 2,
+      "streak_days": 3,
       "in_strong_sector": false
     }
   ],
@@ -3984,101 +3992,36 @@
       {
         "stock_id": "6285",
         "name": "啟碁",
-        "score": 49.9
+        "score": 51.4
       }
     ]
   },
   "watch_top": [
-    {
-      "stock_id": "3653",
-      "name": "健策",
-      "market": "TW",
-      "votes": {
-        "fundamental": 1,
-        "chip": 0.09,
-        "technical": 0
-      },
-      "vote_notes": {
-        "fundamental": "四維100分(A 體質優)｜強成長 YoY+108%·加速中｜毛利50.0%｜ROE43.0%",
-        "chip": "外資-418張(中性)",
-        "technical": "站上MA20但未站MA60（中性偏多）"
-      },
-      "weighted": 52.2,
-      "strategy_score": 0,
-      "signals": [],
-      "final_score": 31.3,
-      "positives": 2,
-      "negatives": 0,
-      "action": "觀察候選",
-      "action_color": "#f59e0b",
-      "price": 4800.0,
-      "rsi": 57.4,
-      "vol_ratio": 0.94,
-      "chg_pct": -4.48,
-      "ma20": 4685.25,
-      "support": 3685.0,
-      "chg5": -1.6,
-      "chg20": 10.7,
-      "above_ma20": true,
-      "pe": 87.5,
-      "buy_price": 4685.25,
-      "stop_suggest": 4310.43,
-      "tf_scores": {
-        "short": {
-          "weighted": 4.5,
-          "final_score": 2.7,
-          "action": "中性觀望",
-          "action_color": "#888",
-          "buy_price": null,
-          "stop_suggest": null
-        },
-        "medium": {
-          "weighted": 52.2,
-          "final_score": 31.3,
-          "action": "觀察候選",
-          "action_color": "#f59e0b",
-          "buy_price": 4685.25,
-          "stop_suggest": 4310.43
-        },
-        "long": {
-          "weighted": 66.8,
-          "final_score": 40.1,
-          "action": "觀察候選",
-          "action_color": "#f59e0b",
-          "buy_price": 4685.25,
-          "stop_suggest": 4310.43
-        }
-      },
-      "earnings_date": "2027-03-10",
-      "sector": "散熱電源",
-      "streak_days": 0,
-      "in_strong_sector": false
-    },
     {
       "stock_id": "3443",
       "name": "創意",
       "market": "TW",
       "votes": {
         "fundamental": 1,
-        "chip": 0.02,
+        "chip": 0.24,
         "technical": 0
       },
       "vote_notes": {
         "fundamental": "四維74分(B 體質良)｜強成長 YoY+162%｜毛利20.6%｜ROE57.8%",
-        "chip": "外資+194張(中性)",
+        "chip": "外資-70張(中性)｜券資比6.5%(軋空潛力)",
         "technical": "站上MA20但未站MA60（中性偏多）"
       },
-      "weighted": 50.5,
+      "weighted": 56.0,
       "strategy_score": 0,
       "signals": [],
-      "final_score": 30.3,
+      "final_score": 33.6,
       "positives": 2,
       "negatives": 0,
       "action": "觀察候選",
       "action_color": "#f59e0b",
       "price": 6005.0,
       "rsi": 62.4,
-      "vol_ratio": 1.06,
+      "vol_ratio": 1.03,
       "chg_pct": 0.33,
       "ma20": 5993.0,
       "support": 5070.0,
@@ -4090,24 +4033,24 @@
       "stop_suggest": 5513.56,
       "tf_scores": {
         "short": {
-          "weighted": 1.0,
-          "final_score": 0.6,
+          "weighted": 12.0,
+          "final_score": 7.2,
           "action": "中性觀望",
           "action_color": "#888",
           "buy_price": null,
           "stop_suggest": null
         },
         "medium": {
-          "weighted": 50.5,
-          "final_score": 30.3,
+          "weighted": 56.0,
+          "final_score": 33.6,
           "action": "觀察候選",
           "action_color": "#f59e0b",
           "buy_price": 5993.0,
           "stop_suggest": 5513.56
         },
         "long": {
-          "weighted": 65.4,
-          "final_score": 39.2,
+          "weighted": 69.8,
+          "final_score": 41.9,
           "action": "觀察候選",
           "action_color": "#f59e0b",
           "buy_price": 5993.0,
@@ -4120,8 +4063,73 @@
       "in_strong_sector": false
     },
     {
-      "stock_id": "2327",
-      "name": "國巨",
+      "stock_id": "3653",
+      "name": "健策",
+      "market": "TW",
+      "votes": {
+        "fundamental": 1,
+        "chip": 0.05,
+        "technical": 0
+      },
+      "vote_notes": {
+        "fundamental": "四維100分(A 體質優)｜強成長 YoY+108%·加速中｜毛利50.0%｜ROE43.0%",
+        "chip": "外資-569張(中性)",
+        "technical": "站上MA20但未站MA60（中性偏多）"
+      },
+      "weighted": 51.2,
+      "strategy_score": 0,
+      "signals": [],
+      "final_score": 30.7,
+      "positives": 2,
+      "negatives": 0,
+      "action": "觀察候選",
+      "action_color": "#f59e0b",
+      "price": 4800.0,
+      "rsi": 57.4,
+      "vol_ratio": 0.92,
+      "chg_pct": -4.48,
+      "ma20": 4685.25,
+      "support": 3685.0,
+      "chg5": -1.6,
+      "chg20": 10.7,
+      "above_ma20": true,
+      "pe": 87.5,
+      "buy_price": 4685.25,
+      "stop_suggest": 4310.43,
+      "tf_scores": {
+        "short": {
+          "weighted": 2.5,
+          "final_score": 1.5,
+          "action": "中性觀望",
+          "action_color": "#888",
+          "buy_price": null,
+          "stop_suggest": null
+        },
+        "medium": {
+          "weighted": 51.2,
+          "final_score": 30.7,
+          "action": "觀察候選",
+          "action_color": "#f59e0b",
+          "buy_price": 4685.25,
+          "stop_suggest": 4310.43
+        },
+        "long": {
+          "weighted": 66.0,
+          "final_score": 39.6,
+          "action": "觀察候選",
+          "action_color": "#f59e0b",
+          "buy_price": 4685.25,
+          "stop_suggest": 4310.43
+        }
+      },
+      "earnings_date": "2027-03-10",
+      "sector": "散熱電源",
+      "streak_days": 0,
+      "in_strong_sector": false
+    },
+    {
+      "stock_id": "6770",
+      "name": "力積電",
       "market": "TW",
       "votes": {
         "fundamental": 1,
@@ -4129,9 +4137,9 @@
         "technical": -1
       },
       "vote_notes": {
-        "fundamental": "四維90分(A 體質優)｜強成長 YoY+88%·加速中｜毛利41.0%｜ROE25.3%",
-        "chip": "外資買超1,577張",
-        "technical": "跌破MA20（弱勢）"
+        "fundamental": "四維100分(A 體質優)｜強成長 YoY+312%·加速中｜毛利47.6%｜ROE19.3%",
+        "chip": "外資買超12,510張｜融資大減(籌碼沉澱)",
+        "technical": "跌破MA20（弱勢）｜量比0.68x量縮"
       },
       "weighted": 50.0,
       "strategy_score": 0,
@@ -4141,18 +4149,18 @@
       "negatives": 1,
       "action": "觀察候選",
       "action_color": "#f59e0b",
-      "price": 330.0,
-      "rsi": 54.8,
-      "vol_ratio": 0.82,
-      "chg_pct": 1.85,
-      "ma20": 347.93,
-      "support": 296.0,
-      "chg5": -7.8,
-      "chg20": -8.6,
+      "price": 44.2,
+      "rsi": 43.4,
+      "vol_ratio": 0.68,
+      "chg_pct": -3.91,
+      "ma20": 50.26,
+      "support": 44.1,
+      "chg5": -13.7,
+      "chg20": -14.2,
       "above_ma20": false,
-      "pe": 18.7,
-      "buy_price": 313.5,
-      "stop_suggest": 290.08,
+      "pe": 8.3,
+      "buy_price": 44.1,
+      "stop_suggest": 40.57,
       "tf_scores": {
         "short": {
           "weighted": 0.0,
@@ -4167,93 +4175,353 @@
           "final_score": 30.0,
           "action": "觀察候選",
           "action_color": "#f59e0b",
-          "buy_price": 313.5,
-          "stop_suggest": 290.08
+          "buy_price": 44.1,
+          "stop_suggest": 40.57
         },
         "long": {
           "weighted": 70.0,
           "final_score": 42.0,
           "action": "觀察候選",
           "action_color": "#f59e0b",
-          "buy_price": 313.5,
-          "stop_suggest": 290.08
+          "buy_price": 44.1,
+          "stop_suggest": 40.57
         }
       },
-      "earnings_date": "2027-02-25",
-      "sector": "被動元件",
-      "streak_days": 0,
-      "in_strong_sector": true
-    }
-  ],
-  "sell_top": [
-    {
-      "stock_id": "2303",
-      "name": "聯電",
-      "market": "TW",
-      "votes": {
-        "fundamental": 0,
-        "chip": -1.0,
-        "technical": -1
-      },
-      "vote_notes": {
-        "fundamental": "四維89分(A 體質優)｜成長平緩 YoY+26%·加速中｜毛利34.0%｜ROE13.9%",
-        "chip": "外資賣超4,243張｜投信賣超3,883張",
-        "technical": "跌破MA20（弱勢）｜量比0.54x量縮"
-      },
-      "weighted": -50.0,
-      "strategy_score": 0,
-      "signals": [],
-      "final_score": -30.0,
-      "positives": 0,
-      "negatives": 2,
-      "action": "賣出/避開",
-      "action_color": "#dc2626",
-      "price": 79.7,
-      "rsi": 39.2,
-      "vol_ratio": 0.54,
-      "chg_pct": -3.39,
-      "ma20": 88.62,
-      "support": 79.7,
-      "chg5": -10.3,
-      "chg20": -13.7,
-      "above_ma20": false,
-      "pe": 11.7,
-      "buy_price": null,
-      "stop_suggest": null,
-      "tf_scores": {
-        "short": {
-          "weighted": -100.0,
-          "final_score": -60.0,
-          "action": "賣出/避開",
-          "action_color": "#dc2626",
-          "buy_price": null,
-          "stop_suggest": null
-        },
-        "medium": {
-          "weighted": -50.0,
-          "final_score": -30.0,
-          "action": "賣出/避開",
-          "action_color": "#dc2626",
-          "buy_price": null,
-          "stop_suggest": null
-        },
-        "long": {
-          "weighted": -35.0,
-          "final_score": -21.0,
-          "action": "中性觀望",
-          "action_color": "#888",
-          "buy_price": null,
-          "stop_suggest": null
-        }
-      },
-      "earnings_date": "2027-01-27",
+      "earnings_date": null,
       "sector": "晶圓代工",
       "streak_days": 0,
       "in_strong_sector": false
     },
     {
-      "stock_id": "2891",
-      "name": "中信金",
+      "stock_id": "3037",
+      "name": "欣興",
+      "market": "TW",
+      "votes": {
+        "fundamental": 1,
+        "chip": 1.0,
+        "technical": -1
+      },
+      "vote_notes": {
+        "fundamental": "四維88分(A 體質優)｜強成長 YoY+342%·加速中｜毛利28.8%｜ROE23.4%",
+        "chip": "外資買超1,362張｜投信賣超1,510張｜融資大減(籌碼沉澱)",
+        "technical": "跌破MA20（弱勢）"
+      },
+      "weighted": 50.0,
+      "strategy_score": 0,
+      "signals": [],
+      "final_score": 30.0,
+      "positives": 2,
+      "negatives": 1,
+      "action": "觀察候選",
+      "action_color": "#f59e0b",
+      "price": 564.0,
+      "rsi": 48.1,
+      "vol_ratio": 0.92,
+      "chg_pct": -6.78,
+      "ma20": 660.25,
+      "support": 537.0,
+      "chg5": -16.7,
+      "chg20": -11.5,
+      "above_ma20": false,
+      "pe": 27.6,
+      "buy_price": 537.0,
+      "stop_suggest": 494.04,
+      "tf_scores": {
+        "short": {
+          "weighted": 0.0,
+          "final_score": 0.0,
+          "action": "中性觀望",
+          "action_color": "#888",
+          "buy_price": null,
+          "stop_suggest": null
+        },
+        "medium": {
+          "weighted": 50.0,
+          "final_score": 30.0,
+          "action": "觀察候選",
+          "action_color": "#f59e0b",
+          "buy_price": 537.0,
+          "stop_suggest": 494.04
+        },
+        "long": {
+          "weighted": 70.0,
+          "final_score": 42.0,
+          "action": "觀察候選",
+          "action_color": "#f59e0b",
+          "buy_price": 537.0,
+          "stop_suggest": 494.04
+        }
+      },
+      "earnings_date": "2027-02-23",
+      "sector": "ABF載板",
+      "streak_days": 0,
+      "in_strong_sector": false
+    },
+    {
+      "stock_id": "4958",
+      "name": "臻鼎-KY",
+      "market": "TW",
+      "votes": {
+        "fundamental": 1,
+        "chip": 1.0,
+        "technical": -1
+      },
+      "vote_notes": {
+        "fundamental": "四維84分(A 體質優)｜強成長 YoY+63%·加速中｜毛利27.7%｜ROE16.5%",
+        "chip": "外資買超2,977張｜投信賣超564張｜融資大減(籌碼沉澱)",
+        "technical": "跌破MA20（弱勢）"
+      },
+      "weighted": 50.0,
+      "strategy_score": 0,
+      "signals": [],
+      "final_score": 30.0,
+      "positives": 2,
+      "negatives": 1,
+      "action": "觀察候選",
+      "action_color": "#f59e0b",
+      "price": 269.5,
+      "rsi": 39.1,
+      "vol_ratio": 1.35,
+      "chg_pct": -5.93,
+      "ma20": 354.35,
+      "support": 269.5,
+      "chg5": -26.4,
+      "chg20": -27.3,
+      "above_ma20": false,
+      "pe": 25.3,
+      "buy_price": 261.42,
+      "stop_suggest": 240.51,
+      "tf_scores": {
+        "short": {
+          "weighted": 0.0,
+          "final_score": 0.0,
+          "action": "中性觀望",
+          "action_color": "#888",
+          "buy_price": null,
+          "stop_suggest": null
+        },
+        "medium": {
+          "weighted": 50.0,
+          "final_score": 30.0,
+          "action": "觀察候選",
+          "action_color": "#f59e0b",
+          "buy_price": 261.42,
+          "stop_suggest": 240.51
+        },
+        "long": {
+          "weighted": 70.0,
+          "final_score": 42.0,
+          "action": "觀察候選",
+          "action_color": "#f59e0b",
+          "buy_price": 261.42,
+          "stop_suggest": 240.51
+        }
+      },
+      "earnings_date": "2027-03-09",
+      "sector": "ABF材料/CCL",
+      "streak_days": 0,
+      "in_strong_sector": false
+    },
+    {
+      "stock_id": "2308",
+      "name": "台達電",
+      "market": "TW",
+      "votes": {
+        "fundamental": 1,
+        "chip": 1.0,
+        "technical": -1
+      },
+      "vote_notes": {
+        "fundamental": "四維84分(A 體質優)｜強成長 YoY+42%｜毛利34.1%｜ROE32.8%",
+        "chip": "外資買超1,755張",
+        "technical": "跌破MA20（弱勢）｜量比0.79x量縮"
+      },
+      "weighted": 50.0,
+      "strategy_score": 0,
+      "signals": [],
+      "final_score": 30.0,
+      "positives": 2,
+      "negatives": 1,
+      "action": "觀察候選",
+      "action_color": "#f59e0b",
+      "price": 919.0,
+      "rsi": 38.4,
+      "vol_ratio": 0.79,
+      "chg_pct": -2.23,
+      "ma20": 1063.95,
+      "support": 900.0,
+      "chg5": -14.5,
+      "chg20": -12.9,
+      "above_ma20": false,
+      "pe": 27.6,
+      "buy_price": 900.0,
+      "stop_suggest": 828.0,
+      "tf_scores": {
+        "short": {
+          "weighted": 0.0,
+          "final_score": 0.0,
+          "action": "中性觀望",
+          "action_color": "#888",
+          "buy_price": null,
+          "stop_suggest": null
+        },
+        "medium": {
+          "weighted": 50.0,
+          "final_score": 30.0,
+          "action": "觀察候選",
+          "action_color": "#f59e0b",
+          "buy_price": 900.0,
+          "stop_suggest": 828.0
+        },
+        "long": {
+          "weighted": 70.0,
+          "final_score": 42.0,
+          "action": "觀察候選",
+          "action_color": "#f59e0b",
+          "buy_price": 900.0,
+          "stop_suggest": 828.0
+        }
+      },
+      "earnings_date": "2027-02-24",
+      "sector": "散熱電源",
+      "streak_days": 0,
+      "in_strong_sector": false
+    },
+    {
+      "stock_id": "2337",
+      "name": "旺宏",
+      "market": "TW",
+      "votes": {
+        "fundamental": 1,
+        "chip": 1.0,
+        "technical": -1
+      },
+      "vote_notes": {
+        "fundamental": "四維100分(A 體質優)｜強成長 YoY+1274%·加速中｜毛利70.5%｜ROE59.7%",
+        "chip": "外資買超4,364張",
+        "technical": "跌破MA20（弱勢）"
+      },
+      "weighted": 50.0,
+      "strategy_score": 0,
+      "signals": [],
+      "final_score": 30.0,
+      "positives": 2,
+      "negatives": 1,
+      "action": "觀察候選",
+      "action_color": "#f59e0b",
+      "price": 56.6,
+      "rsi": 44.2,
+      "vol_ratio": 0.91,
+      "chg_pct": -2.58,
+      "ma20": 65.94,
+      "support": 56.6,
+      "chg5": -15.9,
+      "chg20": -21.3,
+      "above_ma20": false,
+      "pe": 5.6,
+      "buy_price": 54.9,
+      "stop_suggest": 50.51,
+      "tf_scores": {
+        "short": {
+          "weighted": 0.0,
+          "final_score": 0.0,
+          "action": "中性觀望",
+          "action_color": "#888",
+          "buy_price": null,
+          "stop_suggest": null
+        },
+        "medium": {
+          "weighted": 50.0,
+          "final_score": 30.0,
+          "action": "觀察候選",
+          "action_color": "#f59e0b",
+          "buy_price": 54.9,
+          "stop_suggest": 50.51
+        },
+        "long": {
+          "weighted": 70.0,
+          "final_score": 42.0,
+          "action": "觀察候選",
+          "action_color": "#f59e0b",
+          "buy_price": 54.9,
+          "stop_suggest": 50.51
+        }
+      },
+      "earnings_date": "2027-01-26",
+      "sector": "記憶體",
+      "streak_days": 0,
+      "in_strong_sector": false
+    },
+    {
+      "stock_id": "2353",
+      "name": "宏碁",
+      "market": "TW",
+      "votes": {
+        "fundamental": 1,
+        "chip": 1.0,
+        "technical": -1
+      },
+      "vote_notes": {
+        "fundamental": "四維47分(C 體質中)｜強成長 YoY+92%｜毛利11.9%｜ROE14.7%",
+        "chip": "外資買超2,508張｜投信買超2,608張｜融資大減(籌碼沉澱)｜投信領先卡位",
+        "technical": "跌破MA20（弱勢）｜量比0.64x量縮"
+      },
+      "weighted": 50.0,
+      "strategy_score": 0,
+      "signals": [],
+      "final_score": 30.0,
+      "positives": 2,
+      "negatives": 1,
+      "action": "觀察候選",
+      "action_color": "#f59e0b",
+      "price": 26.7,
+      "rsi": 45.2,
+      "vol_ratio": 0.64,
+      "chg_pct": -2.02,
+      "ma20": 27.79,
+      "support": 26.65,
+      "chg5": -5.2,
+      "chg20": -8.4,
+      "above_ma20": false,
+      "pe": 13.2,
+      "buy_price": 26.65,
+      "stop_suggest": 24.52,
+      "tf_scores": {
+        "short": {
+          "weighted": 0.0,
+          "final_score": 0.0,
+          "action": "中性觀望",
+          "action_color": "#888",
+          "buy_price": null,
+          "stop_suggest": null
+        },
+        "medium": {
+          "weighted": 50.0,
+          "final_score": 30.0,
+          "action": "觀察候選",
+          "action_color": "#f59e0b",
+          "buy_price": 26.65,
+          "stop_suggest": 24.52
+        },
+        "long": {
+          "weighted": 70.0,
+          "final_score": 42.0,
+          "action": "觀察候選",
+          "action_color": "#f59e0b",
+          "buy_price": 26.65,
+          "stop_suggest": 24.52
+        }
+      },
+      "earnings_date": "2027-03-11",
+      "sector": "PC品牌系統",
+      "streak_days": 0,
+      "in_strong_sector": false
+    }
+  ],
+  "sell_top": [
+    {
+      "stock_id": "2886",
+      "name": "兆豐金",
       "market": "TW",
       "votes": {
         "fundamental": -1,
@@ -4261,9 +4529,9 @@
         "technical": -1
       },
       "vote_notes": {
-        "fundamental": "四維18分(D 體質弱)｜成長平緩 YoY-1%",
-        "chip": "外資買超3,892張｜投信賣超13,776張",
-        "technical": "跌破MA20（弱勢）｜RSI 19.5 超賣"
+        "fundamental": "四維18分(D 體質弱)｜成長平緩 YoY+15%",
+        "chip": "外資賣超4,812張｜投信買超2,550張｜券資比11.1%(軋空潛力)｜投信領先卡位",
+        "technical": "跌破MA20（弱勢）｜量比0.48x量縮"
       },
       "weighted": -67.5,
       "strategy_score": 0,
@@ -4273,16 +4541,16 @@
       "negatives": 2,
       "action": "賣出/避開",
       "action_color": "#dc2626",
-      "price": 55.3,
-      "rsi": 19.5,
-      "vol_ratio": 0.83,
-      "chg_pct": -3.32,
-      "ma20": 64.86,
-      "support": 55.3,
-      "chg5": -10.4,
-      "chg20": -28.6,
+      "price": 47.0,
+      "rsi": 38.3,
+      "vol_ratio": 0.48,
+      "chg_pct": -0.21,
+      "ma20": 48.74,
+      "support": 45.5,
+      "chg5": 3.3,
+      "chg20": -14.1,
       "above_ma20": false,
-      "pe": 13.2,
+      "pe": 17.7,
       "buy_price": null,
       "stop_suggest": null,
       "tf_scores": {
@@ -4311,79 +4579,79 @@
           "stop_suggest": null
         }
       },
-      "earnings_date": "2027-03-12",
+      "earnings_date": "2027-03-16",
       "sector": "金融保險",
       "streak_days": 0,
       "in_strong_sector": false
     },
     {
-      "stock_id": "8039",
-      "name": "台虹",
+      "stock_id": "2891",
+      "name": "中信金",
       "market": "TW",
       "votes": {
         "fundamental": -1,
-        "chip": 0.1,
+        "chip": 0.2,
         "technical": -1
       },
       "vote_notes": {
-        "fundamental": "四維74分(B 體質良)｜營收衰退 YoY-13%｜毛利22.8%｜ROE7.4%",
-        "chip": "外資+377張(中性)",
-        "technical": "跌破MA20（弱勢）"
+        "fundamental": "四維18分(D 體質弱)｜成長平緩 YoY-1%",
+        "chip": "外資買超28,268張｜投信賣超47,763張｜融資暴增(散戶追)｜券資比10.2%(軋空潛力)",
+        "technical": "跌破MA20（弱勢）｜RSI 19.5 超賣"
       },
-      "weighted": -72.5,
+      "weighted": -70.0,
       "strategy_score": 0,
       "signals": [],
-      "final_score": -43.5,
+      "final_score": -42.0,
       "positives": 1,
       "negatives": 2,
       "action": "賣出/避開",
       "action_color": "#dc2626",
-      "price": 125.5,
-      "rsi": 44.7,
-      "vol_ratio": 0.95,
-      "chg_pct": -0.79,
-      "ma20": 149.82,
-      "support": 125.5,
-      "chg5": -16.3,
-      "chg20": -28.3,
+      "price": 55.3,
+      "rsi": 19.5,
+      "vol_ratio": 0.83,
+      "chg_pct": -3.32,
+      "ma20": 64.86,
+      "support": 55.3,
+      "chg5": -10.4,
+      "chg20": -28.6,
       "above_ma20": false,
-      "pe": 40.9,
+      "pe": 13.2,
       "buy_price": null,
       "stop_suggest": null,
       "tf_scores": {
         "short": {
-          "weighted": -45.0,
-          "final_score": -27.0,
+          "weighted": -40.0,
+          "final_score": -24.0,
           "action": "中性觀望",
           "action_color": "#888",
           "buy_price": null,
           "stop_suggest": null
         },
         "medium": {
-          "weighted": -72.5,
-          "final_score": -43.5,
+          "weighted": -70.0,
+          "final_score": -42.0,
           "action": "賣出/避開",
           "action_color": "#dc2626",
           "buy_price": null,
           "stop_suggest": null
         },
         "long": {
-          "weighted": -78.0,
-          "final_score": -46.8,
+          "weighted": -76.0,
+          "final_score": -45.6,
           "action": "賣出/避開",
           "action_color": "#dc2626",
           "buy_price": null,
           "stop_suggest": null
         }
       },
-      "earnings_date": null,
-      "sector": "ABF載板",
+      "earnings_date": "2027-03-12",
+      "sector": "金融保險",
       "streak_days": 0,
       "in_strong_sector": false
     },
     {
-      "stock_id": "5269",
-      "name": "祥碩",
+      "stock_id": "3008",
+      "name": "大立光",
       "market": "TW",
       "votes": {
         "fundamental": -1,
@@ -4391,9 +4659,9 @@
         "technical": -1
       },
       "vote_notes": {
-        "fundamental": "四維100分(A 體質優)｜營收衰退 YoY-33%｜毛利51.5%｜ROE20.2%",
-        "chip": "外資+95張(中性)",
-        "technical": "跌破MA20（弱勢）"
+        "fundamental": "四維95分(A 體質優)｜營收衰退 YoY-12%｜毛利42.2%｜ROE11.0%",
+        "chip": "外資+24張(中性)",
+        "technical": "跌破MA20（弱勢）｜量比0.56x量縮"
       },
       "weighted": -75.0,
       "strategy_score": 0,
@@ -4403,16 +4671,16 @@
       "negatives": 2,
       "action": "賣出/避開",
       "action_color": "#dc2626",
-      "price": 1070.0,
-      "rsi": 50.5,
-      "vol_ratio": 0.85,
-      "chg_pct": 0.0,
-      "ma20": 1119.0,
-      "support": 1025.0,
-      "chg5": -7.4,
-      "chg20": -5.7,
+      "price": 3875.0,
+      "rsi": 47.4,
+      "vol_ratio": 0.56,
+      "chg_pct": -1.02,
+      "ma20": 4187.75,
+      "support": 3620.0,
+      "chg5": -8.4,
+      "chg20": -14.2,
       "above_ma20": false,
-      "pe": 10.8,
+      "pe": 22.5,
       "buy_price": null,
       "stop_suggest": null,
       "tf_scores": {
@@ -4441,73 +4709,73 @@
           "stop_suggest": null
         }
       },
-      "earnings_date": "2027-03-04",
-      "sector": "IC設計",
+      "earnings_date": "2027-01-27",
+      "sector": "光學鏡頭",
       "streak_days": 0,
       "in_strong_sector": false
     },
     {
-      "stock_id": "3008",
-      "name": "大立光",
+      "stock_id": "2882",
+      "name": "國泰金",
       "market": "TW",
       "votes": {
         "fundamental": -1,
-        "chip": -0.01,
+        "chip": -1.0,
         "technical": -1
       },
       "vote_notes": {
-        "fundamental": "四維95分(A 體質優)｜營收衰退 YoY-12%｜毛利42.2%｜ROE11.0%",
-        "chip": "外資+77張(中性)",
-        "technical": "跌破MA20（弱勢）｜量比0.58x量縮"
+        "fundamental": "四維6分(D 體質弱)｜營收衰退 YoY-37%",
+        "chip": "外資賣超3,711張｜投信賣超668張",
+        "technical": "跌破MA20（弱勢）｜量比0.52x量縮"
       },
-      "weighted": -75.2,
+      "weighted": -100.0,
       "strategy_score": 0,
       "signals": [],
-      "final_score": -45.1,
+      "final_score": -60.0,
       "positives": 0,
       "negatives": 3,
       "action": "賣出/避開",
       "action_color": "#dc2626",
-      "price": 3875.0,
-      "rsi": 47.4,
-      "vol_ratio": 0.58,
-      "chg_pct": -1.02,
-      "ma20": 4187.75,
-      "support": 3620.0,
-      "chg5": -8.4,
-      "chg20": -14.2,
+      "price": 90.6,
+      "rsi": 33.8,
+      "vol_ratio": 0.52,
+      "chg_pct": -3.1,
+      "ma20": 99.0,
+      "support": 90.6,
+      "chg5": -4.9,
+      "chg20": -18.4,
       "above_ma20": false,
-      "pe": 22.5,
+      "pe": 9.9,
       "buy_price": null,
       "stop_suggest": null,
       "tf_scores": {
         "short": {
-          "weighted": -50.5,
-          "final_score": -30.3,
+          "weighted": -100.0,
+          "final_score": -60.0,
           "action": "賣出/避開",
           "action_color": "#dc2626",
           "buy_price": null,
           "stop_suggest": null
         },
         "medium": {
-          "weighted": -75.2,
-          "final_score": -45.1,
+          "weighted": -100.0,
+          "final_score": -60.0,
           "action": "賣出/避開",
           "action_color": "#dc2626",
           "buy_price": null,
           "stop_suggest": null
         },
         "long": {
-          "weighted": -80.2,
-          "final_score": -48.1,
+          "weighted": -100.0,
+          "final_score": -60.0,
           "action": "賣出/避開",
           "action_color": "#dc2626",
           "buy_price": null,
           "stop_suggest": null
         }
       },
-      "earnings_date": "2027-01-27",
-      "sector": "光學鏡頭",
+      "earnings_date": "2027-04-02",
+      "sector": "金融保險",
       "streak_days": 0,
       "in_strong_sector": false
     }
@@ -4520,75 +4788,71 @@
       "buy_folded": {},
       "watch_ids": [],
       "sell_ids": [
-        "2492",
-        "6274",
         "4977",
-        "2481",
-        "6239"
+        "6442",
+        "6510",
+        "3081",
+        "6274"
       ],
       "vetoed_ids": []
     },
     "medium": {
       "buy_ids": [
-        "3661",
-        "5388"
+        "3661"
       ],
       "buy_folded": {
         "低軌衛星": [
           {
             "stock_id": "6285",
             "name": "啟碁",
-            "score": 49.9
+            "score": 51.4
           }
         ]
       },
       "watch_ids": [
-        "2327",
+        "3443",
         "3653",
-        "3443"
+        "6770",
+        "3037",
+        "4958",
+        "2308",
+        "2337",
+        "2353"
       ],
       "sell_ids": [
-        "2303",
+        "2886",
         "2891",
-        "8039",
-        "5269",
-        "3008"
+        "3008",
+        "2882"
       ],
       "vetoed_ids": []
     },
     "long": {
       "buy_ids": [
-        "3661",
-        "5388"
+        "3661"
       ],
       "buy_folded": {
         "低軌衛星": [
           {
             "stock_id": "6285",
             "name": "啟碁",
-            "score": 56.9
-          },
-          {
-            "stock_id": "3491",
-            "name": "昇達科",
-            "score": 45.0
+            "score": 58.1
           }
         ]
       },
       "watch_ids": [
-        "2327",
-        "2492",
-        "2408",
-        "3653",
-        "3443",
-        "2603",
-        "2308",
-        "2609"
+        "6223",
+        "6515",
+        "4977",
+        "6442",
+        "6770",
+        "3037",
+        "4958",
+        "2308"
       ],
       "sell_ids": [
+        "2886",
         "2891",
-        "8039",
-        "5269",
         "3008",
         "2882"
       ],
